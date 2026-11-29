@@ -1,5 +1,18 @@
 {
-  "generatedAt": "2026-11-29T06:18:08.840Z",
-  "newCount": 0,
-  "items": []
+  "generatedAt": "2026-11-29T14:40:07.393Z",
+  "newCount": 1,
+  "items": [
+    {
+      "id": "seoul:dgedu:10350",
+      "schoolId": null,
+      "schoolName": "서울봉천초",
+      "schoolHomepage": null,
+      "boardLabel": "서울 동작관악 구인",
+      "boardUrl": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do",
+      "postedAt": null,
+      "deadline": "2026-12-01T00:00:00+09:00",
+      "title": "(봉천초)11.30.(월) 6학년 담임수업(2호선 서울대입구역 부근) (강사)",
+      "url": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do"
+    }
+  ]
 }
