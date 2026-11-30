@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:40:07.393Z",
+  "generatedAt": "2026-11-30T06:58:53.773Z",
   "hitCount": 52,
   "errors": [],
   "items": [
@@ -14,6 +14,18 @@
       "deadline": "2026-11-30T00:00:00+09:00",
       "title": "미술 및 체육 (시간제)",
       "url": "https://gdspedu.sen.go.kr/FUS/JO/JOL11.do"
+    },
+    {
+      "id": "seoul:dgedu:10346",
+      "schoolId": null,
+      "schoolName": "봉천초등학교",
+      "schoolHomepage": null,
+      "boardLabel": "서울 동작관악 구인",
+      "boardUrl": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do",
+      "postedAt": null,
+      "deadline": "2026-11-30T00:00:00+09:00",
+      "title": "봉천초등학교 시간강사",
+      "url": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
       "id": "seoul:dgedu:10350",
@@ -64,18 +76,6 @@
       "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
-      "id": "seoul:dgedu:10346",
-      "schoolId": null,
-      "schoolName": "봉천초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 동작관악 구인",
-      "boardUrl": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-07T00:00:00+09:00",
-      "title": "봉천초등학교 시간강사",
-      "url": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
       "id": "seoul:nbedu:11513",
       "schoolId": null,
       "schoolName": "서울매봉초등학교병설유치원",
@@ -110,6 +110,18 @@
       "deadline": "2027-02-28T00:00:00+09:00",
       "title": "현장체험학습 보조인력",
       "url": "https://sbedu.sen.go.kr/FUS/JO/JOL11.do"
+    },
+    {
+      "id": "seoul:jbedu:3457",
+      "schoolId": "sen-7061058",
+      "schoolName": "서울교동초등학교",
+      "schoolHomepage": null,
+      "boardLabel": "서울 중부(종로·중구·용산) 구인",
+      "boardUrl": "https://jbedu.sen.go.kr/FUS/JO/JOL11.do",
+      "postedAt": null,
+      "deadline": null,
+      "title": "3D펜아트/창의보드게임/독서 논술",
+      "url": "https://jbedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
       "id": "seoul:jbedu:3446",
@@ -364,16 +376,16 @@
       "url": "https://jbedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
-      "id": "seoul:jbedu:3395",
-      "schoolId": null,
-      "schoolName": "서울혜화초등학교병설유치원",
+      "id": "seoul:gsycedu:15262",
+      "schoolId": "sen-7081453",
+      "schoolName": "서울신목초등학교",
       "schoolHomepage": null,
-      "boardLabel": "서울 중부(종로·중구·용산) 구인",
-      "boardUrl": "https://jbedu.sen.go.kr/FUS/JO/JOL11.do",
+      "boardLabel": "서울 강서양천 구인",
+      "boardUrl": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do",
       "postedAt": null,
       "deadline": null,
-      "title": "방과후과정반 육아시간 대체강사",
-      "url": "https://jbedu.sen.go.kr/FUS/JO/JOL11.do"
+      "title": "돌봄교실 특별활동",
+      "url": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
       "id": "seoul:gsycedu:15257",
@@ -505,18 +517,6 @@
       "postedAt": null,
       "deadline": null,
       "title": "방과후과정 학년말 방학중 운영인력",
-      "url": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
-      "id": "seoul:gsycedu:15193",
-      "schoolId": "sen-7081459",
-      "schoolName": "서울양동초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 강서양천 구인",
-      "boardUrl": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": null,
-      "title": "시간제돌봄전담사 돌봄",
       "url": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
