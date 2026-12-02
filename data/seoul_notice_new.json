@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-02T00:34:29.916Z",
+  "generatedAt": "2026-12-02T20:43:11.296Z",
   "newCount": 1,
   "items": [
     {
-      "id": "seoul:jbedu:3459",
-      "schoolId": "sen-7061058",
-      "schoolName": "서울교동초등학교",
+      "id": "seoul:gdspedu:8423",
+      "schoolId": "sen-7130106",
+      "schoolName": "서울강동초등학교",
       "schoolHomepage": null,
-      "boardLabel": "서울 중부(종로·중구·용산) 구인",
-      "boardUrl": "https://jbedu.sen.go.kr/FUS/JO/JOL11.do",
+      "boardLabel": "서울 강동송파 구인",
+      "boardUrl": "https://gdspedu.sen.go.kr/FUS/JO/JOL11.do",
       "postedAt": null,
-      "deadline": null,
-      "title": "교과 수학 보충 및 심화과정 지도",
-      "url": "https://jbedu.sen.go.kr/FUS/JO/JOL11.do"
+      "deadline": "2026-12-08T00:00:00+09:00",
+      "title": "생활체육, 동요악기, 보드게임 (기간제)",
+      "url": "https://gdspedu.sen.go.kr/FUS/JO/JOL11.do"
     }
   ]
 }

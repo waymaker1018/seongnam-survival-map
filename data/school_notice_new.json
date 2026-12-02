@@ -1,9 +1,81 @@
 {
-  "generatedAt": "2026-12-02T00:33:03.731Z",
-  "newCount": 3,
+  "generatedAt": "2026-12-02T20:39:17.541Z",
+  "newCount": 10,
   "items": [
     {
-      "id": "office:goesn:1973226",
+      "id": "daeil-e:daeil-e:1973295",
+      "schoolId": "daeil-e",
+      "schoolName": "대일초등학교",
+      "schoolHomepage": "https://daeil-e.goesn.kr",
+      "boardLabel": "공지사항",
+      "boardUrl": "https://daeil-e.goesn.kr/daeil-e/na/ntt/selectNttList.do?mi=11836&bbsId=10965&listCo=50&currPage=1",
+      "postedAt": "2026-12-01T15:00:00.000Z",
+      "deadline": null,
+      "title": "2027학년도 수익자 방과후 개인위탁 외부강사 재공고(로봇과학)",
+      "url": "https://daeil-e.goesn.kr/daeil-e/na/ntt/selectNttInfo.do?mi=11836&bbsId=10965&nttSn=1973295"
+    },
+    {
+      "id": "bulgok-e:bulgok-e:1973314",
+      "schoolId": "bulgok-e",
+      "schoolName": "불곡초등학교",
+      "schoolHomepage": "https://bulgok-e.goesn.kr",
+      "boardLabel": "방과후,돌봄",
+      "boardUrl": "https://bulgok-e.goesn.kr/bulgok-e/na/ntt/selectNttList.do?mi=12318&bbsId=11218&listCo=50&currPage=1",
+      "postedAt": "2026-12-01T15:00:00.000Z",
+      "deadline": null,
+      "title": "2027 불곡초 방과후강사 채용 공고 안내(2차)",
+      "url": "https://bulgok-e.goesn.kr/bulgok-e/na/ntt/selectNttInfo.do?mi=12318&bbsId=11218&nttSn=1973314"
+    },
+    {
+      "id": "office:goesn:1973503",
+      "schoolId": null,
+      "schoolName": "성남교육지원청 구인",
+      "schoolHomepage": "https://www.goesn.kr",
+      "boardLabel": "성남교육지원청 구인",
+      "boardUrl": "https://www.goesn.kr/goesn/na/ntt/selectNttList.do?bbsId=17872&mi=23603&listCo=50&currPage=1",
+      "postedAt": "2026-12-01T15:00:00.000Z",
+      "deadline": "2026-12-08T15:00:00.000Z",
+      "title": "2027학년도 오후돌봄교실 프로그램 강사 모집 공고",
+      "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1973503"
+    },
+    {
+      "id": "office:goesn:1973431",
+      "schoolId": null,
+      "schoolName": "성남교육지원청 구인",
+      "schoolHomepage": "https://www.goesn.kr",
+      "boardLabel": "성남교육지원청 구인",
+      "boardUrl": "https://www.goesn.kr/goesn/na/ntt/selectNttList.do?bbsId=17872&mi=23603&listCo=50&currPage=1",
+      "postedAt": "2026-12-01T15:00:00.000Z",
+      "deadline": "2026-12-08T15:00:00.000Z",
+      "title": "[불곡초]2027학년도 방과후(초1~2, 방과후) 외부강사 모집 공고",
+      "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1973431"
+    },
+    {
+      "id": "office:goesn:1973401",
+      "schoolId": null,
+      "schoolName": "성남교육지원청 구인",
+      "schoolHomepage": "https://www.goesn.kr",
+      "boardLabel": "성남교육지원청 구인",
+      "boardUrl": "https://www.goesn.kr/goesn/na/ntt/selectNttList.do?bbsId=17872&mi=23603&listCo=50&currPage=1",
+      "postedAt": "2026-12-01T15:00:00.000Z",
+      "deadline": "2026-12-08T15:00:00.000Z",
+      "title": "2027학년도 초림초 초등돌봄교실 프로그램강사 채용공고",
+      "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1973401"
+    },
+    {
+      "id": "office:goesn:1973316",
+      "schoolId": null,
+      "schoolName": "성남교육지원청 구인",
+      "schoolHomepage": "https://www.goesn.kr",
+      "boardLabel": "성남교육지원청 구인",
+      "boardUrl": "https://www.goesn.kr/goesn/na/ntt/selectNttList.do?bbsId=17872&mi=23603&listCo=50&currPage=1",
+      "postedAt": "2026-12-01T15:00:00.000Z",
+      "deadline": "2026-12-08T15:00:00.000Z",
+      "title": "[초림초] 2027 방과후·돌봄 개인위탁 외부강사 채용 공고",
+      "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1973316"
+    },
+    {
+      "id": "office:goesn:1973305",
       "schoolId": null,
       "schoolName": "성남교육지원청 구인",
       "schoolHomepage": "https://www.goesn.kr",
@@ -11,23 +83,11 @@
       "boardUrl": "https://www.goesn.kr/goesn/na/ntt/selectNttList.do?bbsId=17872&mi=23603&listCo=50&currPage=1",
       "postedAt": "2026-12-01T15:00:00.000Z",
       "deadline": "2026-12-06T15:00:00.000Z",
-      "title": "[운중초] 방과후(초1~2맞춤형) 개인위탁 외부강사 공고",
-      "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1973226"
+      "title": "[대일초등학교] 2027학년도 방과후 로봇과학 외부강사 재공고",
+      "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1973305"
     },
     {
-      "id": "office:goesn:1973223",
-      "schoolId": null,
-      "schoolName": "성남교육지원청 구인",
-      "schoolHomepage": "https://www.goesn.kr",
-      "boardLabel": "성남교육지원청 구인",
-      "boardUrl": "https://www.goesn.kr/goesn/na/ntt/selectNttList.do?bbsId=17872&mi=23603&listCo=50&currPage=1",
-      "postedAt": "2026-12-01T15:00:00.000Z",
-      "deadline": "2026-12-06T15:00:00.000Z",
-      "title": "[운중초] 방과후(수익자 방과후) 개인위탁 외부강사 공고",
-      "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1973223"
-    },
-    {
-      "id": "uj-e:uj-e:1973240",
+      "id": "uj-e:uj-e:1973251",
       "schoolId": "uj-e",
       "schoolName": "운중초등학교",
       "schoolHomepage": "https://uj-e.goesn.kr",
@@ -35,8 +95,32 @@
       "boardUrl": "https://uj-e.goesn.kr/uj-e/na/ntt/selectNttList.do?mi=16488&bbsId=13574&listCo=50&currPage=1",
       "postedAt": "2026-12-01T15:00:00.000Z",
       "deadline": null,
-      "title": "2027년 방과후(수익자 방과후) 개인위탁 외부강사 공고",
-      "url": "https://uj-e.goesn.kr/uj-e/na/ntt/selectNttInfo.do?mi=16488&bbsId=13574&nttSn=1973240"
+      "title": "2027년 방과후(초1~2맞춤형) 개인위탁 외부강사 공고문",
+      "url": "https://uj-e.goesn.kr/uj-e/na/ntt/selectNttInfo.do?mi=16488&bbsId=13574&nttSn=1973251"
+    },
+    {
+      "id": "chorim-e:chorim-e:1973418",
+      "schoolId": "chorim-e",
+      "schoolName": "초림초등학교",
+      "schoolHomepage": "https://chorim-e.goesn.kr",
+      "boardLabel": "공지사항",
+      "boardUrl": "https://chorim-e.goesn.kr/chorim-e/na/ntt/selectNttList.do?mi=16882&bbsId=13780&listCo=50&currPage=1",
+      "postedAt": "2026-12-01T15:00:00.000Z",
+      "deadline": null,
+      "title": "2027학년도 초림초 초등돌봄교실 프로그램 강사 채용 공고",
+      "url": "https://chorim-e.goesn.kr/chorim-e/na/ntt/selectNttInfo.do?mi=16882&bbsId=13780&nttSn=1973418"
+    },
+    {
+      "id": "chorim-e:chorim-e:1973334",
+      "schoolId": "chorim-e",
+      "schoolName": "초림초등학교",
+      "schoolHomepage": "https://chorim-e.goesn.kr",
+      "boardLabel": "공지사항",
+      "boardUrl": "https://chorim-e.goesn.kr/chorim-e/na/ntt/selectNttList.do?mi=16882&bbsId=13780&listCo=50&currPage=1",
+      "postedAt": "2026-12-01T15:00:00.000Z",
+      "deadline": null,
+      "title": "2027 방과후·돌봄 개인위탁 외부강사 채용 공고",
+      "url": "https://chorim-e.goesn.kr/chorim-e/na/ntt/selectNttInfo.do?mi=16882&bbsId=13780&nttSn=1973334"
     }
   ]
 }

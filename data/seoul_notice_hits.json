@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T00:34:29.916Z",
-  "hitCount": 48,
+  "generatedAt": "2026-12-02T20:43:11.296Z",
+  "hitCount": 49,
   "errors": [],
   "items": [
     {
@@ -62,6 +62,18 @@
       "deadline": "2026-12-07T00:00:00+09:00",
       "title": "(고척초)2026 맞춤형(키성장요가&체조_월수) 개인위탁 외부강사 모집 공고",
       "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
+    },
+    {
+      "id": "seoul:gdspedu:8423",
+      "schoolId": "sen-7130106",
+      "schoolName": "서울강동초등학교",
+      "schoolHomepage": null,
+      "boardLabel": "서울 강동송파 구인",
+      "boardUrl": "https://gdspedu.sen.go.kr/FUS/JO/JOL11.do",
+      "postedAt": null,
+      "deadline": "2026-12-08T00:00:00+09:00",
+      "title": "생활체육, 동요악기, 보드게임 (기간제)",
+      "url": "https://gdspedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
       "id": "seoul:nbedu:11513",
