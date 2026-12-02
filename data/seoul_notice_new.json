@@ -1,42 +1,18 @@
 {
-  "generatedAt": "2026-12-01T14:59:59.909Z",
-  "newCount": 3,
+  "generatedAt": "2026-12-02T00:34:29.916Z",
+  "newCount": 1,
   "items": [
     {
-      "id": "seoul:gdspedu:8421",
-      "schoolId": "sen-7130152",
-      "schoolName": "서울잠실초등학교",
+      "id": "seoul:jbedu:3459",
+      "schoolId": "sen-7061058",
+      "schoolName": "서울교동초등학교",
       "schoolHomepage": null,
-      "boardLabel": "서울 강동송파 구인",
-      "boardUrl": "https://gdspedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-06T00:00:00+09:00",
-      "title": "지방공무원 대체직원(행정) (기간제)",
-      "url": "https://gdspedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
-      "id": "seoul:dgedu:10356",
-      "schoolId": "sen-7132117",
-      "schoolName": "서울인헌초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 동작관악 구인",
-      "boardUrl": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-06T00:00:00+09:00",
-      "title": "(인헌초) 야구부 보조코치 채용 공고 (기타)",
-      "url": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
-      "id": "seoul:gsycedu:15267",
-      "schoolId": null,
-      "schoolName": "서울염경초등학교병설유치원",
-      "schoolHomepage": null,
-      "boardLabel": "서울 강서양천 구인",
-      "boardUrl": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do",
+      "boardLabel": "서울 중부(종로·중구·용산) 구인",
+      "boardUrl": "https://jbedu.sen.go.kr/FUS/JO/JOL11.do",
       "postedAt": null,
       "deadline": null,
-      "title": "방학 중 에듀케어 대체강사 에듀케어 대체강사",
-      "url": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do"
+      "title": "교과 수학 보충 및 심화과정 지도",
+      "url": "https://jbedu.sen.go.kr/FUS/JO/JOL11.do"
     }
   ]
 }

@@ -1,20 +1,8 @@
 {
-  "generatedAt": "2026-12-01T14:59:59.909Z",
+  "generatedAt": "2026-12-02T00:34:29.916Z",
   "hitCount": 48,
   "errors": [],
   "items": [
-    {
-      "id": "seoul:dgedu:10354",
-      "schoolId": null,
-      "schoolName": "서울봉천초",
-      "schoolHomepage": null,
-      "boardLabel": "서울 동작관악 구인",
-      "boardUrl": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-01T00:00:00+09:00",
-      "title": "(봉천초)12.1.(화) 3학년 담임수업(2호선 서울대입구역 부근) (강사)",
-      "url": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
     {
       "id": "seoul:dgedu:10349",
       "schoolId": "sen-7132104",
@@ -98,6 +86,18 @@
       "deadline": "2027-02-28T00:00:00+09:00",
       "title": "현장체험학습 보조인력",
       "url": "https://sbedu.sen.go.kr/FUS/JO/JOL11.do"
+    },
+    {
+      "id": "seoul:jbedu:3459",
+      "schoolId": "sen-7061058",
+      "schoolName": "서울교동초등학교",
+      "schoolHomepage": null,
+      "boardLabel": "서울 중부(종로·중구·용산) 구인",
+      "boardUrl": "https://jbedu.sen.go.kr/FUS/JO/JOL11.do",
+      "postedAt": null,
+      "deadline": null,
+      "title": "교과 수학 보충 및 심화과정 지도",
+      "url": "https://jbedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
       "id": "seoul:jbedu:3457",
