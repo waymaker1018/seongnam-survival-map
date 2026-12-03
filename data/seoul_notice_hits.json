@@ -1,32 +1,8 @@
 {
-  "generatedAt": "2026-12-02T20:43:11.296Z",
-  "hitCount": 49,
+  "generatedAt": "2026-12-03T05:45:35.600Z",
+  "hitCount": 48,
   "errors": [],
   "items": [
-    {
-      "id": "seoul:dgedu:10349",
-      "schoolId": "sen-7132104",
-      "schoolName": "서울신길초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 동작관악 구인",
-      "boardUrl": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-02T00:00:00+09:00",
-      "title": "(신길초) 2027학년도 초등돌봄교실 봉사인력 위촉 공고 (교육공무직원)",
-      "url": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
-      "id": "seoul:dgedu:10348",
-      "schoolId": "sen-7132104",
-      "schoolName": "서울신길초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 동작관악 구인",
-      "boardUrl": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-02T00:00:00+09:00",
-      "title": "(신길초) 2027학년도 초등돌봄교실 대체전담사 채용 공고 (교육공무직원)",
-      "url": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
     {
       "id": "seoul:gdspedu:8421",
       "schoolId": "sen-7130152",
@@ -64,6 +40,18 @@
       "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
+      "id": "seoul:nbedu:11609",
+      "schoolId": "sen-7041100",
+      "schoolName": "서울가산초등학교",
+      "schoolHomepage": null,
+      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
+      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
+      "postedAt": null,
+      "deadline": "2026-12-08T00:00:00+09:00",
+      "title": "(서울가산초) 2027학년도 방과후교실 프로그램 개인위탁 외부강사 모집 공고",
+      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
+    },
+    {
       "id": "seoul:gdspedu:8423",
       "schoolId": "sen-7130106",
       "schoolName": "서울강동초등학교",
@@ -76,15 +64,15 @@
       "url": "https://gdspedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
-      "id": "seoul:nbedu:11513",
-      "schoolId": null,
-      "schoolName": "서울매봉초등학교병설유치원",
+      "id": "seoul:nbedu:11616",
+      "schoolId": "sen-7041138",
+      "schoolName": "서울신도림초등학교",
       "schoolHomepage": null,
       "boardLabel": "서울 남부(영등포·구로·금천) 구인",
       "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
       "postedAt": null,
-      "deadline": "2026-12-16T00:00:00+09:00",
-      "title": "(매봉병유) 2026년 학년말 방학 중 에듀케어 강사 채용",
+      "deadline": "2026-12-10T00:00:00+09:00",
+      "title": "(신도림초)겨울방학 맞춤형프로그램 강사 모집 공고",
       "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
@@ -364,6 +352,18 @@
       "url": "https://jbedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
+      "id": "seoul:gsycedu:15269",
+      "schoolId": null,
+      "schoolName": "서울서진학교",
+      "schoolHomepage": null,
+      "boardLabel": "서울 강서양천 구인",
+      "boardUrl": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do",
+      "postedAt": null,
+      "deadline": null,
+      "title": "방과후교실 맞춤형교실 (초1-2)",
+      "url": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do"
+    },
+    {
       "id": "seoul:gsycedu:15267",
       "schoolId": null,
       "schoolName": "서울염경초등학교병설유치원",
@@ -469,18 +469,6 @@
       "postedAt": null,
       "deadline": null,
       "title": "수업지원 순회 시간강사",
-      "url": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
-      "id": "seoul:gsycedu:15196",
-      "schoolId": null,
-      "schoolName": "서울강신초등학교병설유치원",
-      "schoolHomepage": null,
-      "boardLabel": "서울 강서양천 구인",
-      "boardUrl": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": null,
-      "title": "방학중 오후에듀케어강사",
       "url": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
