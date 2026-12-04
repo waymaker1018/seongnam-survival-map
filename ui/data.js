@@ -1,6 +1,7 @@
 import { seoulDate, safeUrl, CATEGORIES } from './core.js?v=20261123-school-links';
 import { establishmentInfo } from './school-info.js';
-import { privatePosts } from './private-jobs.js?v=20261204-private';
+import { limitPrivateScan } from './job-region.js';
+import { privatePosts } from './private-jobs.js?v=20261204-seoul-gyeonggi';
 
 export function dateOnly(value) {
   if (!value) return null;
@@ -103,7 +104,7 @@ export async function loadData() {
   }
   const input = await Promise.all([read('schools',[]),read('recruitments',[]),read('school_notice_hits',{items:[]}),read('training_hits',{items:[]}),read('meta',{}),read('seongnam_digital_tutor_2026',[]),read('school_establishments',[]),read('digital_tutor_schools',[])]);
   const data = adaptData(...input);
-  data.privateScan=await read('private_jobs',{items:[],searches:[]});
+  data.privateScan=limitPrivateScan(await read('private_jobs',{items:[],searches:[]}));
   data.privateJobs=privatePosts(data.privateScan);
   try {
     const response=await fetch('./data/attachment_previews.json',{cache:'no-store'});

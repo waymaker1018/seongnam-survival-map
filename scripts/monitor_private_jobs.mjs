@@ -1,6 +1,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { resolve } from 'node:path';
+import { limitPrivateScan } from '../ui/job-region.js';
 
 export const SEARCHES = ['saramin','jobkorea'].flatMap(provider => ['방과후','코딩강사'].map(keyword => ({
   id:`${provider}:${keyword}`, provider, name:provider==='saramin'?'사람인':'잡코리아', keyword,
@@ -87,7 +88,7 @@ export async function collect(previous={}, fetchPage=async url=>{
       searches.push({...search,status:'error',checkedAt,lastSuccessAt:old?.lastSuccessAt || null,pages:old?.pages || 0,error:String(error.message),items:old?.items || []});
     }
   }
-  return {generatedAt:checkedAt,scope:'전국 키워드 검색 결과의 앞 3페이지까지 수집합니다. 전체 공고 목록이 아니며 광고·유사 키워드 공고가 포함될 수 있습니다.',searches,items:mergeResults(searches)};
+  return limitPrivateScan({generatedAt:checkedAt,searches,items:mergeResults(searches)});
 }
 
 if(process.argv[1] && resolve(process.argv[1])===fileURLToPath(import.meta.url)) {

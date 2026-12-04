@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs';
 import { SEARCHES,parseSearch,collect,mergeResults } from './monitor_private_jobs.mjs';
 import { privatePosts,privateRegionMatches,privateDetail,privateSearchPanel } from '../ui/private-jobs.js';
 import { filteredPosts,statusOf } from '../ui/core.js';
+import { isSeoulGyeonggi,limitPrivateScan } from '../ui/job-region.js';
 const html=provider=>readFileSync(new URL(`./fixtures/private-${provider}.html`,import.meta.url),'utf8');
 const checked='2026-12-04T07:00:00.000Z';
 
@@ -58,4 +59,25 @@ test('운영직을 보존하고 지역·출처·키워드 검색과 안전한 �
   assert.equal(privateRegionMatches({...row,location:'부산',company:'부산교육',title:'강사'},'capital'),false);
   assert.match(privateDetail(row),/이전에 확인한 공고/);
   assert.doesNotMatch(privateDetail({...row,title:'<script>alert(1)</script>',url:'javascript:alert(1)'}),/<script>|href="javascript:/);
+});
+
+test('서울·경기 제한은 제목의 지역명과 무관하며 초기화·이전 자료에도 적용된다',async()=>{
+  const base=parseSearch(html('saramin'),SEARCHES[0],checked)[0];
+  for(const location of ['서울 강남구','서울특별시 마포구','경기 성남시','경기도 수원시','경기전체']) {
+    assert.equal(isSeoulGyeonggi({...base,location}),true,location);
+  }
+  for(const location of ['인천 서구','부산 강서구','경남 창원시','전국','']) {
+    assert.equal(isSeoulGyeonggi({...base,location,title:'서울 코딩강사 재택 모집'}),false,location);
+  }
+  const rows=[base,{...base,id:'outside',location:'인천 서구'},{...base,id:'unknown',location:''}];
+  const old={items:rows,searches:[{...SEARCHES[0],items:rows,lastSuccessAt:checked}]};
+  assert.equal(limitPrivateScan(old).searches[0].items.length,1);
+  assert.equal(privatePosts(old).length,1);
+  assert.equal(filteredPosts(privatePosts(old),[],{}).length,1);
+  const failed=await collect(old,async()=>{throw Error('network failure');});
+  assert.equal(failed.items.length,1);
+  assert.equal(failed.items[0].id,base.id);
+  assert.equal(privateRegionMatches({...base,location:'인천 서구'},'capital'),false);
+  assert.equal(privateRegionMatches(base,'seoul'),true);
+  assert.equal(privateRegionMatches(base,'gyeonggi'),false);
 });
