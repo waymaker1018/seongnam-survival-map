@@ -16,3 +16,5 @@
 .tag.establishment{font-weight:700;border:1px solid #d6ded7;background:#f4f5f2;color:#526259}.tag.establishment.public{background:#edf4ef;color:#246044;border-color:#b9d3c2}.tag.establishment.private{background:#f2edfa;color:#70439b;border-color:#d8c8e8}.school-tile .establishment{display:inline-block;margin-top:5px}
 
 .attachment-actions{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.attachment-actions a{text-align:center;text-decoration:none}
+
+.private-intro{margin-bottom:22px}.private-searches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}.private-searches>div{padding:12px;border:1px solid var(--line);border-radius:8px}.private-searches a{font-size:13px;font-weight:700}.private-searches small{display:block;margin-top:7px;line-height:1.7}.private-region-label{display:flex;align-items:center;gap:12px;font-size:13px}.private-region-label select{padding:8px;border:1px solid var(--line);border-radius:5px}.tabs{flex-wrap:wrap}@media(max-width:500px){.private-searches{grid-template-columns:1fr}.private-region-label{flex-wrap:wrap}}

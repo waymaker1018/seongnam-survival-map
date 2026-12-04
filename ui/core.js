@@ -24,7 +24,7 @@ export function filteredPosts(posts, schools, filters, favorites = []) {
   return posts.filter(p => {
     const school = index.get(p.schoolId);
     const status = statusOf(p);
-    return (!query || [p.title, p.schoolName, ...(p.schoolNames || []), school?.address, school?.dong, ...(p.categories || [])].join(' ').toLocaleLowerCase('ko').includes(query))
+    return (!query || [p.title, p.schoolName, p.company, p.location, ...(p.conditions || []), ...(p.schoolNames || []), school?.address, school?.dong, ...(p.categories || [])].join(' ').toLocaleLowerCase('ko').includes(query))
       && (!filters.district || school?.district === filters.district)
       && (!filters.dong || (school?.dong || '동 미상') === filters.dong)
       && (!filters.year || String(p.year) === filters.year)
