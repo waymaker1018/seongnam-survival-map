@@ -1,42 +1,5 @@
 {
-  "generatedAt": "2026-12-03T05:45:35.600Z",
-  "newCount": 3,
-  "items": [
-    {
-      "id": "seoul:nbedu:11609",
-      "schoolId": "sen-7041100",
-      "schoolName": "서울가산초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
-      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-08T00:00:00+09:00",
-      "title": "(서울가산초) 2027학년도 방과후교실 프로그램 개인위탁 외부강사 모집 공고",
-      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
-      "id": "seoul:nbedu:11616",
-      "schoolId": "sen-7041138",
-      "schoolName": "서울신도림초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
-      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-10T00:00:00+09:00",
-      "title": "(신도림초)겨울방학 맞춤형프로그램 강사 모집 공고",
-      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
-      "id": "seoul:gsycedu:15269",
-      "schoolId": null,
-      "schoolName": "서울서진학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 강서양천 구인",
-      "boardUrl": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": null,
-      "title": "방과후교실 맞춤형교실 (초1-2)",
-      "url": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do"
-    }
-  ]
+  "generatedAt": "2026-12-04T00:18:51.027Z",
+  "newCount": 0,
+  "items": []
 }
