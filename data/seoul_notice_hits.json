@@ -1,32 +1,8 @@
 {
-  "generatedAt": "2026-12-06T14:47:58.348Z",
+  "generatedAt": "2026-12-07T06:59:48.465Z",
   "hitCount": 45,
   "errors": [],
   "items": [
-    {
-      "id": "seoul:gdspedu:8421",
-      "schoolId": "sen-7130152",
-      "schoolName": "서울잠실초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 강동송파 구인",
-      "boardUrl": "https://gdspedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-06T00:00:00+09:00",
-      "title": "지방공무원 대체직원(행정) (기간제)",
-      "url": "https://gdspedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
-      "id": "seoul:dgedu:10356",
-      "schoolId": "sen-7132117",
-      "schoolName": "서울인헌초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 동작관악 구인",
-      "boardUrl": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-06T00:00:00+09:00",
-      "title": "(인헌초) 야구부 보조코치 채용 공고 (기타)",
-      "url": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
     {
       "id": "seoul:nbedu:11447",
       "schoolId": "sen-7041106",
@@ -73,6 +49,18 @@
       "postedAt": null,
       "deadline": "2026-12-10T00:00:00+09:00",
       "title": "(신도림초)겨울방학 맞춤형프로그램 강사 모집 공고",
+      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
+    },
+    {
+      "id": "seoul:nbedu:11623",
+      "schoolId": "sen-7041152",
+      "schoolName": "서울영일초등학교",
+      "schoolHomepage": null,
+      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
+      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
+      "postedAt": null,
+      "deadline": "2026-12-11T00:00:00+09:00",
+      "title": "(서울영일초)2027학년도 놀이체육 강사 채용 공고 (기타)",
       "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
@@ -338,6 +326,18 @@
       "deadline": null,
       "title": "학습비타민지원가 한글, 수학, 영어, 학습전략, 기초학습관련 심리 · 정서",
       "url": "https://jbedu.sen.go.kr/FUS/JO/JOL11.do"
+    },
+    {
+      "id": "seoul:gsycedu:15276",
+      "schoolId": null,
+      "schoolName": "서울내발산초등학교병설유치원",
+      "schoolHomepage": null,
+      "boardLabel": "서울 강서양천 구인",
+      "boardUrl": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do",
+      "postedAt": null,
+      "deadline": null,
+      "title": "방학중 에듀케어 대체강사",
+      "url": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
       "id": "seoul:gsycedu:15269",
