@@ -1,20 +1,8 @@
 {
-  "generatedAt": "2026-12-07T06:59:48.465Z",
-  "hitCount": 45,
+  "generatedAt": "2026-12-07T17:43:10.565Z",
+  "hitCount": 44,
   "errors": [],
   "items": [
-    {
-      "id": "seoul:nbedu:11447",
-      "schoolId": "sen-7041106",
-      "schoolName": "서울고척초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
-      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-07T00:00:00+09:00",
-      "title": "(고척초)2026 맞춤형(키성장요가&체조_월수) 개인위탁 외부강사 모집 공고",
-      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
     {
       "id": "seoul:nbedu:11609",
       "schoolId": "sen-7041100",
