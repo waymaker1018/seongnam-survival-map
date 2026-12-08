@@ -1,8 +1,16 @@
 {
-  "generatedAt": "2026-12-07T17:42:13.930Z",
-  "hitCount": 3,
+  "generatedAt": "2026-12-08T10:15:22.908Z",
+  "hitCount": 4,
   "errors": [],
   "items": [
+    {
+      "id": "dtboard:366",
+      "source": "디지털튜터 포털 공지",
+      "title": "디지털튜터 교육자료 안내",
+      "postedAt": "2026-12-08T00:00:00+09:00",
+      "deadline": null,
+      "url": "https://dt.kosac.re.kr/brd/board/450/L/menu/458?brdType=R&thisPage=1&bbsSn=366&brdCodeValue="
+    },
     {
       "id": "dtjob:https://www.goebc.kr/puchon-m/na/ntt/selectNttInfo.do?mi=7998&bbsId=4420&nttSn=1234962",
       "source": "전국 디지털튜터 채용",
