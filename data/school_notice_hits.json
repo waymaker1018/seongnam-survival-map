@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-09T10:15:31.994Z",
+  "generatedAt": "2026-12-09T19:30:38.246Z",
   "lookbackDays": 14,
   "schoolCount": 73,
-  "hitCount": 79,
+  "hitCount": 76,
   "keywords": [
     "AI",
     "인공지능",
@@ -949,42 +949,6 @@
       "deadline": null,
       "title": "27 영어회화 전문강사 선발 공고",
       "url": "https://imae-e.goesn.kr/imae-e/na/ntt/selectNttInfo.do?mi=16495&bbsId=13578&nttSn=1971932"
-    },
-    {
-      "id": "dolma-e:dolma-e:1971561",
-      "schoolId": "dolma-e",
-      "schoolName": "돌마초등학교",
-      "schoolHomepage": "https://dolma-e.goesn.kr",
-      "boardLabel": "공지사항",
-      "boardUrl": "https://dolma-e.goesn.kr/dolma-e/na/ntt/selectNttList.do?mi=11963&bbsId=11024&listCo=50&currPage=1",
-      "postedAt": "2026-11-25T15:00:00.000Z",
-      "deadline": null,
-      "title": "2027학년도 돌봄교실 프로그램 강사 채용 공고",
-      "url": "https://dolma-e.goesn.kr/dolma-e/na/ntt/selectNttInfo.do?mi=11963&bbsId=11024&nttSn=1971561"
-    },
-    {
-      "id": "snjungang-e:snjungang-e:1971508",
-      "schoolId": "snjungang-e",
-      "schoolName": "성남중앙초등학교",
-      "schoolHomepage": "https://snjungang-e.goesn.kr",
-      "boardLabel": "공지사항",
-      "boardUrl": "https://snjungang-e.goesn.kr/snjungang-e/na/ntt/selectNttList.do?mi=14719&bbsId=12583&listCo=50&currPage=1",
-      "postedAt": "2026-11-25T15:00:00.000Z",
-      "deadline": null,
-      "title": "2027학년도 성남중앙초 수익자 방과후 강사 채용 공고문",
-      "url": "https://snjungang-e.goesn.kr/snjungang-e/na/ntt/selectNttInfo.do?mi=14719&bbsId=12583&nttSn=1971508"
-    },
-    {
-      "id": "snjungang-e:snjungang-e:1971505",
-      "schoolId": "snjungang-e",
-      "schoolName": "성남중앙초등학교",
-      "schoolHomepage": "https://snjungang-e.goesn.kr",
-      "boardLabel": "공지사항",
-      "boardUrl": "https://snjungang-e.goesn.kr/snjungang-e/na/ntt/selectNttList.do?mi=14719&bbsId=12583&listCo=50&currPage=1",
-      "postedAt": "2026-11-25T15:00:00.000Z",
-      "deadline": null,
-      "title": "2027학년도 성남중앙초 초1,2 맞춤형 강사 채용 공고문",
-      "url": "https://snjungang-e.goesn.kr/snjungang-e/na/ntt/selectNttInfo.do?mi=14719&bbsId=12583&nttSn=1971505"
     }
   ]
 }

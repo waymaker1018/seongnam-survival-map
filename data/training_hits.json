@@ -1,7 +1,13 @@
 {
-  "generatedAt": "2026-12-09T10:16:40.838Z",
+  "generatedAt": "2026-12-09T19:31:29.135Z",
   "hitCount": 4,
-  "errors": [],
+  "errors": [
+    "교육부 공고 1p: fetch failed",
+    "교육부 공고 2p: fetch failed",
+    "교육부 공고 3p: fetch failed",
+    "교육부 공고 4p: fetch failed",
+    "교육부 공고 5p: fetch failed"
+  ],
   "items": [
     {
       "id": "dtboard:366",
