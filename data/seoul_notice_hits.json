@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:20:17.417Z",
+  "generatedAt": "2026-12-09T10:20:30.473Z",
   "hitCount": 45,
   "errors": [],
   "items": [
@@ -37,6 +37,30 @@
       "postedAt": null,
       "deadline": "2026-12-16T00:00:00+09:00",
       "title": "2027학년도 서울사당초등학교 특수학급 방과후학교 강사 공개 채용 공고 (기간제근로자)",
+      "url": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do"
+    },
+    {
+      "id": "seoul:nbedu:11630",
+      "schoolId": "sen-7041106",
+      "schoolName": "서울고척초등학교",
+      "schoolHomepage": null,
+      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
+      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
+      "postedAt": null,
+      "deadline": "2026-12-17T00:00:00+09:00",
+      "title": "2027 방과후·맞춤형·특수방과후 교실 개인위탁 외부강사 모집 공고",
+      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
+    },
+    {
+      "id": "seoul:dgedu:10370",
+      "schoolId": null,
+      "schoolName": "서울남부초등학교병설유치원",
+      "schoolHomepage": null,
+      "boardLabel": "서울 동작관악 구인",
+      "boardUrl": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do",
+      "postedAt": null,
+      "deadline": "2026-12-26T00:00:00+09:00",
+      "title": "(남부병유)방과후과정(에듀케어) 연가 대체강사 채용 공고",
       "url": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
@@ -316,16 +340,16 @@
       "url": "https://jbedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
-      "id": "seoul:jbedu:3404",
+      "id": "seoul:gsycedu:15280",
       "schoolId": null,
-      "schoolName": "중부학습진단성장센터",
+      "schoolName": "서울공진초등학교병설유치원",
       "schoolHomepage": null,
-      "boardLabel": "서울 중부(종로·중구·용산) 구인",
-      "boardUrl": "https://jbedu.sen.go.kr/FUS/JO/JOL11.do",
+      "boardLabel": "서울 강서양천 구인",
+      "boardUrl": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do",
       "postedAt": null,
       "deadline": null,
-      "title": "학습비타민지원가 한글, 수학, 영어, 학습전략, 기초학습관련 심리 · 정서",
-      "url": "https://jbedu.sen.go.kr/FUS/JO/JOL11.do"
+      "title": "오후에듀케어운영인력",
+      "url": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
       "id": "seoul:gsycedu:15276",
@@ -436,18 +460,6 @@
       "url": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
-      "id": "seoul:gsycedu:15207",
-      "schoolId": "sen-7081481",
-      "schoolName": "서울화일초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 강서양천 구인",
-      "boardUrl": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": null,
-      "title": "대안교실강사",
-      "url": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
       "id": "seoul:gnscedu:14301",
       "schoolId": null,
       "schoolName": "밀알학교",
@@ -529,18 +541,6 @@
       "postedAt": null,
       "deadline": null,
       "title": "돌봄교실 강해란 (2026 전일제 돌봄전담사 대체직 채용 공고)",
-      "url": "https://gnscedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
-      "id": "seoul:gnscedu:14248",
-      "schoolId": "sen-7091370",
-      "schoolName": "서울개일초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 강남서초 구인",
-      "boardUrl": "https://gnscedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": null,
-      "title": "노지영 (AI 교육 코디네이터)",
       "url": "https://gnscedu.sen.go.kr/FUS/JO/JOL11.do"
     }
   ]
