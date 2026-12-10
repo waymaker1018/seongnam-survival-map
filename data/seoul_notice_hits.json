@@ -1,20 +1,8 @@
 {
-  "generatedAt": "2026-12-10T13:41:06.649Z",
-  "hitCount": 49,
+  "generatedAt": "2026-12-10T21:31:18.689Z",
+  "hitCount": 48,
   "errors": [],
   "items": [
-    {
-      "id": "seoul:nbedu:11616",
-      "schoolId": "sen-7041138",
-      "schoolName": "서울신도림초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
-      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-10T00:00:00+09:00",
-      "title": "(신도림초)겨울방학 맞춤형프로그램 강사 모집 공고",
-      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
     {
       "id": "seoul:nbedu:11623",
       "schoolId": "sen-7041152",

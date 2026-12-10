@@ -1,54 +1,5 @@
 {
-  "generatedAt": "2026-12-10T13:41:06.649Z",
-  "newCount": 4,
-  "items": [
-    {
-      "id": "seoul:nbedu:11634",
-      "schoolId": "sen-7041128",
-      "schoolName": "서울문래초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
-      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-16T00:00:00+09:00",
-      "title": "2027학년도 서울문래초등학교 맞춤형교실 개인위탁 외부강사 채용 공고 (기타)",
-      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
-      "id": "seoul:nbedu:11631",
-      "schoolId": "sen-7041125",
-      "schoolName": "서울두산초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
-      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-16T00:00:00+09:00",
-      "title": "(두산초)2027학년도 맞춤형.방과후교실 프로그램 강사 모집 공고",
-      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
-      "id": "seoul:nbedu:11635",
-      "schoolId": "sen-7041128",
-      "schoolName": "서울문래초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
-      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2027-01-10T00:00:00+09:00",
-      "title": "2027학년도 서울문래초등학교 방과후교실 개인위탁 외부강사 채용 공고",
-      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
-      "id": "seoul:dgedu:10373",
-      "schoolId": null,
-      "schoolName": "서울남부초등학교병설유치원",
-      "schoolHomepage": null,
-      "boardLabel": "서울 동작관악 구인",
-      "boardUrl": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2027-01-10T00:00:00+09:00",
-      "title": "(남부병유)2026학년도 에듀케어 육아시간 대체강사 채용공고",
-      "url": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do"
-    }
-  ]
+  "generatedAt": "2026-12-10T21:31:18.689Z",
+  "newCount": 0,
+  "items": []
 }

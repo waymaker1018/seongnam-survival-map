@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T13:35:57.647Z",
+  "generatedAt": "2026-12-10T21:29:21.319Z",
   "lookbackDays": 14,
   "schoolCount": 73,
-  "hitCount": 84,
+  "hitCount": 79,
   "keywords": [
     "AI",
     "인공지능",
@@ -985,66 +985,6 @@
       "deadline": null,
       "title": "2027년 초등돌봄교실 특기.적성 프로그램 강사 채용 공고",
       "url": "https://hmd-e.goesn.kr/hmd-e/na/ntt/selectNttInfo.do?mi=15996&bbsId=13307&nttSn=1972294"
-    },
-    {
-      "id": "dannam-e:dannam-e:1971862",
-      "schoolId": "dannam-e",
-      "schoolName": "단남초등학교",
-      "schoolHomepage": "https://dannam-e.goesn.kr",
-      "boardLabel": "공지사항",
-      "boardUrl": "https://dannam-e.goesn.kr/dannam-e/na/ntt/selectNttList.do?mi=10227&bbsId=10069&listCo=50&currPage=1",
-      "postedAt": "2026-11-26T15:00:00.000Z",
-      "deadline": null,
-      "title": "2026 단남초 겨울방학 라스 아이신나플러스 프로그램 보조강사 채용 공고",
-      "url": "https://dannam-e.goesn.kr/dannam-e/na/ntt/selectNttInfo.do?mi=10227&bbsId=10069&nttSn=1971862"
-    },
-    {
-      "id": "dannam-e:dannam-e:1971861",
-      "schoolId": "dannam-e",
-      "schoolName": "단남초등학교",
-      "schoolHomepage": "https://dannam-e.goesn.kr",
-      "boardLabel": "공지사항",
-      "boardUrl": "https://dannam-e.goesn.kr/dannam-e/na/ntt/selectNttList.do?mi=10227&bbsId=10069&listCo=50&currPage=1",
-      "postedAt": "2026-11-26T15:00:00.000Z",
-      "deadline": null,
-      "title": "2026 단남초 겨울방학 라스 아이신나플러스 프로그램 강사 채용 공고",
-      "url": "https://dannam-e.goesn.kr/dannam-e/na/ntt/selectNttInfo.do?mi=10227&bbsId=10069&nttSn=1971861"
-    },
-    {
-      "id": "snys-e:snys-e:1972019",
-      "schoolId": "snys-e",
-      "schoolName": "성남여수초등학교",
-      "schoolHomepage": "https://snys-e.goesn.kr",
-      "boardLabel": "공지사항",
-      "boardUrl": "https://snys-e.goesn.kr/snys-e/na/ntt/selectNttList.do?mi=13840&bbsId=12070&listCo=50&currPage=1",
-      "postedAt": "2026-11-26T15:00:00.000Z",
-      "deadline": null,
-      "title": "2026학년도 성남여수초 초1,2 맞춤형 보조강사 채용 공고-2차",
-      "url": "https://snys-e.goesn.kr/snys-e/na/ntt/selectNttInfo.do?mi=13840&bbsId=12070&nttSn=1972019"
-    },
-    {
-      "id": "whb-e:whb-e:1971934",
-      "schoolId": "whb-e",
-      "schoolName": "위례한빛초등학교",
-      "schoolHomepage": "https://whb-e.goesn.kr",
-      "boardLabel": "방과후 학교",
-      "boardUrl": "https://whb-e.goesn.kr/whb-e/na/ntt/selectNttList.do?mi=10952&bbsId=10456&listCo=50&currPage=1",
-      "postedAt": "2026-11-26T15:00:00.000Z",
-      "deadline": null,
-      "title": "(위례한빛초)2027학년 방과후돌봄 개인위탁강사[플룻] 2차 채용 공고",
-      "url": "https://whb-e.goesn.kr/whb-e/na/ntt/selectNttInfo.do?mi=10952&bbsId=10456&nttSn=1971934"
-    },
-    {
-      "id": "imae-e:imae-e:1971932",
-      "schoolId": "imae-e",
-      "schoolName": "이매초등학교",
-      "schoolHomepage": "https://imae-e.goesn.kr",
-      "boardLabel": "공지사항",
-      "boardUrl": "https://imae-e.goesn.kr/imae-e/na/ntt/selectNttList.do?mi=16495&bbsId=13578&listCo=50&currPage=1",
-      "postedAt": "2026-11-26T15:00:00.000Z",
-      "deadline": null,
-      "title": "27 영어회화 전문강사 선발 공고",
-      "url": "https://imae-e.goesn.kr/imae-e/na/ntt/selectNttInfo.do?mi=16495&bbsId=13578&nttSn=1971932"
     }
   ]
 }
