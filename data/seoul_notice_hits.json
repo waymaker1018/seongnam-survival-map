@@ -1,20 +1,8 @@
 {
-  "generatedAt": "2026-12-11T14:11:50.343Z",
-  "hitCount": 51,
+  "generatedAt": "2026-12-11T22:33:04.493Z",
+  "hitCount": 50,
   "errors": [],
   "items": [
-    {
-      "id": "seoul:nbedu:11623",
-      "schoolId": "sen-7041152",
-      "schoolName": "서울영일초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
-      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-11T00:00:00+09:00",
-      "title": "(서울영일초)2027학년도 놀이체육 강사 채용 공고 (기타)",
-      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
     {
       "id": "seoul:sbedu:5613",
       "schoolId": null,
