@@ -6,7 +6,10 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = join(__dirname, "..");
 const dataDir = join(root, "data");
 
-const DEFAULT_LOOKBACK_DAYS = 21;
+// 조회 창(일). 사이트 수집 현황에 "최근 N일 범위"로 표시되는 값이다.
+const DEFAULT_LOOKBACK_DAYS = 30;
+// --lookback-days로 더 좁은 값을 넘겨도 창이 줄지 않게 하는 하한.
+const MIN_LOOKBACK_DAYS = 30;
 const DEFAULT_CONCURRENCY = 6;
 
 const BOARD_LABEL_ALLOW = [
@@ -277,7 +280,10 @@ async function loadState() {
 }
 
 async function main() {
-  const lookbackDays = Number(process.argv.find((arg) => arg.startsWith("--lookback-days="))?.split("=")[1] || DEFAULT_LOOKBACK_DAYS);
+  const requestedLookback = Number(process.argv.find((arg) => arg.startsWith("--lookback-days="))?.split("=")[1]);
+  const lookbackDays = Number.isFinite(requestedLookback) && requestedLookback > 0
+    ? Math.max(MIN_LOOKBACK_DAYS, requestedLookback)
+    : DEFAULT_LOOKBACK_DAYS;
   const concurrency = Number(process.argv.find((arg) => arg.startsWith("--concurrency="))?.split("=")[1] || DEFAULT_CONCURRENCY);
   const now = new Date();
   const cutoff = new Date(now.getTime() - lookbackDays * 24 * 60 * 60 * 1000);
