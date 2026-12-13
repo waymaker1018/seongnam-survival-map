@@ -1,5 +1,18 @@
 {
-  "generatedAt": "2026-12-12T21:08:03.851Z",
-  "newCount": 0,
-  "items": []
+  "generatedAt": "2026-12-13T12:15:01.059Z",
+  "newCount": 1,
+  "items": [
+    {
+      "id": "office:goesn:1975946",
+      "schoolId": null,
+      "schoolName": "성남교육지원청 구인",
+      "schoolHomepage": "https://www.goesn.kr",
+      "boardLabel": "성남교육지원청 구인",
+      "boardUrl": "https://www.goesn.kr/goesn/na/ntt/selectNttList.do?bbsId=17872&mi=23603&listCo=50&currPage=1",
+      "postedAt": "2026-12-12T15:00:00.000Z",
+      "deadline": "2026-12-14T15:00:00.000Z",
+      "title": "2027학년도 성남매송초 초1~2 맞춤형 뉴스포츠 강사 모집 공고(재공고)",
+      "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1975946"
+    }
+  ]
 }
