@@ -1,5 +1,30 @@
 {
-  "generatedAt": "2026-12-13T22:32:22.323Z",
-  "newCount": 0,
-  "items": []
+  "generatedAt": "2026-12-14T13:05:53.662Z",
+  "newCount": 2,
+  "items": [
+    {
+      "id": "seoul:nbedu:11640",
+      "schoolId": "sen-7041134",
+      "schoolName": "서울세곡초등학교",
+      "schoolHomepage": null,
+      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
+      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
+      "postedAt": null,
+      "deadline": "2026-12-21T00:00:00+09:00",
+      "title": "(세곡초)2027학년도 방과후,맞춤형교실 개인위탁 외부강사 채용 공고 (시간강사)",
+      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
+    },
+    {
+      "id": "seoul:nbedu:11639",
+      "schoolId": "sen-7041140",
+      "schoolName": "서울신영초등학교",
+      "schoolHomepage": null,
+      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
+      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
+      "postedAt": null,
+      "deadline": "2026-12-21T00:00:00+09:00",
+      "title": "2027학년도 문화예술 협력강사 채용(3-4우쿠렐레, 5-6모둠북, 사물놀이동아리) (시간강사)",
+      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
+    }
+  ]
 }

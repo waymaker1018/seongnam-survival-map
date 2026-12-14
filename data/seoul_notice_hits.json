@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T22:32:22.323Z",
-  "hitCount": 50,
+  "generatedAt": "2026-12-14T13:05:53.662Z",
+  "hitCount": 48,
   "errors": [],
   "items": [
     {
@@ -76,16 +76,28 @@
       "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
-      "id": "seoul:dgedu:10370",
-      "schoolId": null,
-      "schoolName": "서울남부초등학교병설유치원",
+      "id": "seoul:nbedu:11640",
+      "schoolId": "sen-7041134",
+      "schoolName": "서울세곡초등학교",
       "schoolHomepage": null,
-      "boardLabel": "서울 동작관악 구인",
-      "boardUrl": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do",
+      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
+      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
       "postedAt": null,
-      "deadline": "2026-12-26T00:00:00+09:00",
-      "title": "(남부병유)방과후과정(에듀케어) 연가 대체강사 채용 공고",
-      "url": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do"
+      "deadline": "2026-12-21T00:00:00+09:00",
+      "title": "(세곡초)2027학년도 방과후,맞춤형교실 개인위탁 외부강사 채용 공고 (시간강사)",
+      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
+    },
+    {
+      "id": "seoul:nbedu:11639",
+      "schoolId": "sen-7041140",
+      "schoolName": "서울신영초등학교",
+      "schoolHomepage": null,
+      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
+      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
+      "postedAt": null,
+      "deadline": "2026-12-21T00:00:00+09:00",
+      "title": "2027학년도 문화예술 협력강사 채용(3-4우쿠렐레, 5-6모둠북, 사물놀이동아리) (시간강사)",
+      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
       "id": "seoul:nbedu:11635",
@@ -376,18 +388,6 @@
       "url": "https://jbedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
-      "id": "seoul:jbedu:3406",
-      "schoolId": "sen-7061087",
-      "schoolName": "서울혜화초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 중부(종로·중구·용산) 구인",
-      "boardUrl": "https://jbedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": null,
-      "title": "초등돌봄교실 프로그램 책놀이",
-      "url": "https://jbedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
       "id": "seoul:gsycedu:15283",
       "schoolId": "sen-7081422",
       "schoolName": "서울강신초등학교",
@@ -577,30 +577,6 @@
       "postedAt": null,
       "deadline": null,
       "title": "오케스트라(바이올린) 권유미 (방과후 오케스트라 (바이올린) 외부 강사)",
-      "url": "https://gnscedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
-      "id": "seoul:gnscedu:14252",
-      "schoolId": null,
-      "schoolName": "서울청담초",
-      "schoolHomepage": null,
-      "boardLabel": "서울 강남서초 구인",
-      "boardUrl": "https://gnscedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": null,
-      "title": "백현정 ((청담초)26학년도 특수교육대상학생 일일 지원인력)",
-      "url": "https://gnscedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
-      "id": "seoul:gnscedu:14251",
-      "schoolId": "sen-7091400",
-      "schoolName": "서울신중초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 강남서초 구인",
-      "boardUrl": "https://gnscedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": null,
-      "title": "돌봄교실 강해란 (2026 전일제 돌봄전담사 대체직 채용 공고)",
       "url": "https://gnscedu.sen.go.kr/FUS/JO/JOL11.do"
     }
   ]
