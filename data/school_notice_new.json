@@ -1,5 +1,90 @@
 {
-  "generatedAt": "2026-12-14T23:39:44.554Z",
-  "newCount": 0,
-  "items": []
+  "generatedAt": "2026-12-15T18:51:31.033Z",
+  "newCount": 7,
+  "items": [
+    {
+      "id": "geumbit-e:geumbit-e:1976415",
+      "schoolId": "geumbit-e",
+      "schoolName": "금빛초등학교",
+      "schoolHomepage": "https://geumbit-e.goesn.kr",
+      "boardLabel": "공지사항",
+      "boardUrl": "https://geumbit-e.goesn.kr/geumbit-e/na/ntt/selectNttList.do?mi=11068&bbsId=10530&listCo=50&currPage=1",
+      "postedAt": "2026-12-14T15:00:00.000Z",
+      "deadline": null,
+      "title": "2027학년도 방과후 개인위탁 외부강사 채용 공고 - 로봇과학",
+      "url": "https://geumbit-e.goesn.kr/geumbit-e/na/ntt/selectNttInfo.do?mi=11068&bbsId=10530&nttSn=1976415"
+    },
+    {
+      "id": "office:goesn:1976413",
+      "schoolId": null,
+      "schoolName": "성남교육지원청 구인",
+      "schoolHomepage": "https://www.goesn.kr",
+      "boardLabel": "성남교육지원청 구인",
+      "boardUrl": "https://www.goesn.kr/goesn/na/ntt/selectNttList.do?bbsId=17872&mi=23603&listCo=50&currPage=1",
+      "postedAt": "2026-12-14T15:00:00.000Z",
+      "deadline": "2026-12-20T15:00:00.000Z",
+      "title": "2027학년도 방과후 개인위탁 외부강사 채용 공고 - 로봇과학",
+      "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1976413"
+    },
+    {
+      "id": "office:goesn:1976398",
+      "schoolId": null,
+      "schoolName": "성남교육지원청 구인",
+      "schoolHomepage": "https://www.goesn.kr",
+      "boardLabel": "성남교육지원청 구인",
+      "boardUrl": "https://www.goesn.kr/goesn/na/ntt/selectNttList.do?bbsId=17872&mi=23603&listCo=50&currPage=1",
+      "postedAt": "2026-12-14T15:00:00.000Z",
+      "deadline": "2026-12-17T15:00:00.000Z",
+      "title": "2027학년도 성남여수초등학교 초1~2 맞춤형 강사 채용 공고-3차",
+      "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1976398"
+    },
+    {
+      "id": "office:goesn:1976383",
+      "schoolId": null,
+      "schoolName": "성남교육지원청 구인",
+      "schoolHomepage": "https://www.goesn.kr",
+      "boardLabel": "성남교육지원청 구인",
+      "boardUrl": "https://www.goesn.kr/goesn/na/ntt/selectNttList.do?bbsId=17872&mi=23603&listCo=50&currPage=1",
+      "postedAt": "2026-12-14T15:00:00.000Z",
+      "deadline": "2026-12-20T15:00:00.000Z",
+      "title": "2027학년도 문화예술교육(1인1악기-오카리나,우쿨렐레, 리코더, 장구,난타,기타)강사 모집",
+      "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1976383"
+    },
+    {
+      "id": "snys-e:snys-e:1976396",
+      "schoolId": "snys-e",
+      "schoolName": "성남여수초등학교",
+      "schoolHomepage": "https://snys-e.goesn.kr",
+      "boardLabel": "공지사항",
+      "boardUrl": "https://snys-e.goesn.kr/snys-e/na/ntt/selectNttList.do?mi=13840&bbsId=12070&listCo=50&currPage=1",
+      "postedAt": "2026-12-14T15:00:00.000Z",
+      "deadline": null,
+      "title": "2027학년도 성남여수초등학교 초1~2 맞춤형 강사 채용 공고-3차",
+      "url": "https://snys-e.goesn.kr/snys-e/na/ntt/selectNttInfo.do?mi=13840&bbsId=12070&nttSn=1976396"
+    },
+    {
+      "id": "wrjungang-e:wrjungang-e:1976416",
+      "schoolId": "wrjungang-e",
+      "schoolName": "위례중앙초등학교",
+      "schoolHomepage": "https://wrjungang-e.goesn.kr",
+      "boardLabel": "공지사항",
+      "boardUrl": "https://wrjungang-e.goesn.kr/wrjungang-e/na/ntt/selectNttList.do?mi=10356&bbsId=10130&listCo=50&currPage=1",
+      "postedAt": "2026-12-14T15:00:00.000Z",
+      "deadline": null,
+      "title": "2027학년도 문화예술교육(1인1악기-오카리나,우쿨렐레, 리코더, 장구,난타,기타)강사 모집",
+      "url": "https://wrjungang-e.goesn.kr/wrjungang-e/na/ntt/selectNttInfo.do?mi=10356&bbsId=10130&nttSn=1976416"
+    },
+    {
+      "id": "wiryepureun-e:wiryepureun-e:1976286",
+      "schoolId": "wiryepureun-e",
+      "schoolName": "위례푸른초등학교",
+      "schoolHomepage": "https://wiryepureun-e.goesn.kr",
+      "boardLabel": "공지사항",
+      "boardUrl": "https://wiryepureun-e.goesn.kr/wiryepureun-e/na/ntt/selectNttList.do?mi=11186&bbsId=10571&listCo=50&currPage=1",
+      "postedAt": "2026-12-14T15:00:00.000Z",
+      "deadline": null,
+      "title": "2027년 겨울방학 실시간 온라인 AI. SW코딩캠프 참가 학생 모집 및 안내",
+      "url": "https://wiryepureun-e.goesn.kr/wiryepureun-e/na/ntt/selectNttInfo.do?mi=11186&bbsId=10571&nttSn=1976286"
+    }
+  ]
 }
