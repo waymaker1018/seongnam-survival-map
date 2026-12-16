@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T18:57:11.533Z",
-  "hitCount": 51,
+  "generatedAt": "2026-12-16T01:41:44.552Z",
+  "hitCount": 54,
   "errors": [],
   "items": [
     {
@@ -110,6 +110,30 @@
       "deadline": "2026-12-21T00:00:00+09:00",
       "title": "2027학년도 문화예술 협력강사 채용(3-4우쿠렐레, 5-6모둠북, 사물놀이동아리) (시간강사)",
       "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
+    },
+    {
+      "id": "seoul:nbedu:11643",
+      "schoolId": "sen-7041106",
+      "schoolName": "서울고척초등학교",
+      "schoolHomepage": null,
+      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
+      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
+      "postedAt": null,
+      "deadline": "2026-12-22T00:00:00+09:00",
+      "title": "(고척초)2027 지역연계교육 교내혁신프로그램 강사 채용 공고",
+      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
+    },
+    {
+      "id": "seoul:dgedu:10375",
+      "schoolId": "sen-7132086",
+      "schoolName": "서울남부초등학교",
+      "schoolHomepage": null,
+      "boardLabel": "서울 동작관악 구인",
+      "boardUrl": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do",
+      "postedAt": null,
+      "deadline": "2026-12-24T00:00:00+09:00",
+      "title": "2027학년도 서울남부초 1인1악기 협력수업 강사 채용 공고 (강사)",
+      "url": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
       "id": "seoul:nbedu:11635",
@@ -398,6 +422,18 @@
       "deadline": null,
       "title": "방과후과정반 육아시간 대체강사",
       "url": "https://jbedu.sen.go.kr/FUS/JO/JOL11.do"
+    },
+    {
+      "id": "seoul:gsycedu:15288",
+      "schoolId": "sen-7081456",
+      "schoolName": "서울신월초등학교",
+      "schoolHomepage": null,
+      "boardLabel": "서울 강서양천 구인",
+      "boardUrl": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do",
+      "postedAt": null,
+      "deadline": null,
+      "title": "놀이체육강사",
+      "url": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
       "id": "seoul:gsycedu:15286",
