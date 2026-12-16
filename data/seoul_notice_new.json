@@ -1,30 +1,5 @@
 {
-  "generatedAt": "2026-12-16T11:20:45.112Z",
-  "newCount": 2,
-  "items": [
-    {
-      "id": "seoul:nbedu:11645",
-      "schoolId": "sen-7041126",
-      "schoolName": "서울매봉초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
-      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-22T00:00:00+09:00",
-      "title": "(매봉초)2026학년도 방과후교실(창의로봇) 대체강사 모집 공고 (기타)",
-      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
-      "id": "seoul:nbedu:11644",
-      "schoolId": "sen-7041126",
-      "schoolName": "서울매봉초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
-      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-22T00:00:00+09:00",
-      "title": "(매봉초)2027학년도 방과후교실 개인위탁 강사 모집 공고 (기타)",
-      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
-    }
-  ]
+  "generatedAt": "2026-12-16T16:27:26.590Z",
+  "newCount": 0,
+  "items": []
 }

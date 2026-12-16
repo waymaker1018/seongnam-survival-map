@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16T11:19:01.045Z",
+  "generatedAt": "2026-12-16T16:22:38.582Z",
   "lookbackDays": 30,
   "schoolCount": 73,
-  "hitCount": 149,
+  "hitCount": 146,
   "keywords": [
     "AI",
     "인공지능",
@@ -1789,42 +1789,6 @@
       "deadline": null,
       "title": "2027학년도 수익자 방과후 개인위탁 외부강사 채용공고",
       "url": "https://seongsu-e.goesn.kr/seongsu-e/na/ntt/selectNttInfo.do?mi=15588&bbsId=13092&nttSn=1969920"
-    },
-    {
-      "id": "naksaeng-e:naksaeng-e:1969591",
-      "schoolId": "naksaeng-e",
-      "schoolName": "낙생초등학교",
-      "schoolHomepage": "https://naksaeng-e.goesn.kr",
-      "boardLabel": "공지사항",
-      "boardUrl": "https://naksaeng-e.goesn.kr/naksaeng-e/na/ntt/selectNttList.do?mi=24045&bbsId=18371&listCo=50&currPage=1",
-      "postedAt": "2026-11-16T15:00:00.000Z",
-      "deadline": null,
-      "title": "2027학년도 낙생초 방과후학교 프로그램 외부강사 모집 공고",
-      "url": "https://naksaeng-e.goesn.kr/naksaeng-e/na/ntt/selectNttInfo.do?mi=24045&bbsId=18371&nttSn=1969591"
-    },
-    {
-      "id": "whb-e:whb-e:1969621",
-      "schoolId": "whb-e",
-      "schoolName": "위례한빛초등학교",
-      "schoolHomepage": "https://whb-e.goesn.kr",
-      "boardLabel": "공지사항",
-      "boardUrl": "https://whb-e.goesn.kr/whb-e/na/ntt/selectNttList.do?mi=10841&bbsId=10373&listCo=50&currPage=1",
-      "postedAt": "2026-11-16T15:00:00.000Z",
-      "deadline": null,
-      "title": "2027학년도 위례한빛초 돌봄교실 특기적성 프로그램 강사 채용 공고",
-      "url": "https://whb-e.goesn.kr/whb-e/na/ntt/selectNttInfo.do?mi=10841&bbsId=10373&nttSn=1969621"
-    },
-    {
-      "id": "pangyo-e:pangyo-e:1969556",
-      "schoolId": "pangyo-e",
-      "schoolName": "판교초등학교",
-      "schoolHomepage": "https://pangyo-e.goesn.kr",
-      "boardLabel": "공지사항",
-      "boardUrl": "https://pangyo-e.goesn.kr/pangyo-e/na/ntt/selectNttList.do?mi=13911&bbsId=12112&listCo=50&currPage=1",
-      "postedAt": "2026-11-16T15:00:00.000Z",
-      "deadline": null,
-      "title": "2027학년도 유치원 방과후 특성화 강사 채용",
-      "url": "https://pangyo-e.goesn.kr/pangyo-e/na/ntt/selectNttInfo.do?mi=13911&bbsId=12112&nttSn=1969556"
     }
   ]
 }
