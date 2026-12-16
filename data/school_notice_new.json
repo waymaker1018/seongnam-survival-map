@@ -1,30 +1,54 @@
 {
-  "generatedAt": "2026-12-16T01:39:32.512Z",
-  "newCount": 2,
+  "generatedAt": "2026-12-16T11:19:01.045Z",
+  "newCount": 4,
   "items": [
     {
-      "id": "office:goesn:1976547",
+      "id": "sangtap-e:sangtap-e:1976603",
+      "schoolId": "sangtap-e",
+      "schoolName": "상탑초등학교",
+      "schoolHomepage": "https://sangtap-e.goesn.kr",
+      "boardLabel": "선택형 돌봄(돌봄교실)",
+      "boardUrl": "https://sangtap-e.goesn.kr/sangtap-e/na/ntt/selectNttList.do?mi=25581&bbsId=19795&listCo=50&currPage=1",
+      "postedAt": "2026-12-15T15:00:00.000Z",
+      "deadline": null,
+      "title": "2027학년도 초등돌봄교실 특기적성 강사 채용 공고",
+      "url": "https://sangtap-e.goesn.kr/sangtap-e/na/ntt/selectNttInfo.do?mi=25581&bbsId=19795&nttSn=1976603"
+    },
+    {
+      "id": "office:goesn:1976759",
       "schoolId": null,
       "schoolName": "성남교육지원청 구인",
       "schoolHomepage": "https://www.goesn.kr",
       "boardLabel": "성남교육지원청 구인",
       "boardUrl": "https://www.goesn.kr/goesn/na/ntt/selectNttList.do?bbsId=17872&mi=23603&listCo=50&currPage=1",
       "postedAt": "2026-12-15T15:00:00.000Z",
-      "deadline": "2026-12-21T15:00:00.000Z",
-      "title": "2026학년 방과후돌봄 초1~2맞춤형 학습보조강사 채용 공고(겨울방학/2027학년1학기)",
-      "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1976547"
+      "deadline": "2026-12-20T15:00:00.000Z",
+      "title": "2027학년도 성남서초등학교 방과후·돌봄 개인위탁 강사 3차 모집 -한자",
+      "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1976759"
     },
     {
-      "id": "whb-e:whb-e:1976552",
-      "schoolId": "whb-e",
-      "schoolName": "위례한빛초등학교",
-      "schoolHomepage": "https://whb-e.goesn.kr",
-      "boardLabel": "방과후 학교",
-      "boardUrl": "https://whb-e.goesn.kr/whb-e/na/ntt/selectNttList.do?mi=10952&bbsId=10456&listCo=50&currPage=1",
+      "id": "office:goesn:1976611",
+      "schoolId": null,
+      "schoolName": "성남교육지원청 구인",
+      "schoolHomepage": "https://www.goesn.kr",
+      "boardLabel": "성남교육지원청 구인",
+      "boardUrl": "https://www.goesn.kr/goesn/na/ntt/selectNttList.do?bbsId=17872&mi=23603&listCo=50&currPage=1",
+      "postedAt": "2026-12-15T15:00:00.000Z",
+      "deadline": "2026-12-22T15:00:00.000Z",
+      "title": "2027학년도 초등 돌뵴교실 특기적성 강사 채용 공고 (놀이체육/ 월요일)",
+      "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1976611"
+    },
+    {
+      "id": "seongnamseo-e:seongnamseo-e:1976755",
+      "schoolId": "seongnamseo-e",
+      "schoolName": "성남서초등학교",
+      "schoolHomepage": "https://seongnamseo-e.goesn.kr",
+      "boardLabel": "공지사항",
+      "boardUrl": "https://seongnamseo-e.goesn.kr/seongnamseo-e/na/ntt/selectNttList.do?mi=13376&bbsId=11828&listCo=50&currPage=1",
       "postedAt": "2026-12-15T15:00:00.000Z",
       "deadline": null,
-      "title": "2026학년 방과후돌봄 초1~2맞춤형 학습보조강사 채용 공고(겨울방학/2027학년1학기)",
-      "url": "https://whb-e.goesn.kr/whb-e/na/ntt/selectNttInfo.do?mi=10952&bbsId=10456&nttSn=1976552"
+      "title": "2027학년도 방과후돌봄 강사 3차모집 공고(모집부서-한자)",
+      "url": "https://seongnamseo-e.goesn.kr/seongnamseo-e/na/ntt/selectNttInfo.do?mi=13376&bbsId=11828&nttSn=1976755"
     }
   ]
 }
