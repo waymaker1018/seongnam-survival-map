@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T05:03:49.099Z",
-  "hitCount": 48,
+  "generatedAt": "2026-12-17T12:00:51.573Z",
+  "hitCount": 47,
   "errors": [],
   "items": [
     {
@@ -110,18 +110,6 @@
       "deadline": "2027-01-10T00:00:00+09:00",
       "title": "2027학년도 서울문래초등학교 방과후교실 개인위탁 외부강사 채용 공고",
       "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
-      "id": "seoul:dgedu:10373",
-      "schoolId": null,
-      "schoolName": "서울남부초등학교병설유치원",
-      "schoolHomepage": null,
-      "boardLabel": "서울 동작관악 구인",
-      "boardUrl": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2027-01-10T00:00:00+09:00",
-      "title": "(남부병유)2026학년도 에듀케어 육아시간 대체강사 채용공고",
-      "url": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
       "id": "seoul:sbedu:5534",
