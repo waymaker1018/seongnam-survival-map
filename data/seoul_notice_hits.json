@@ -1,20 +1,8 @@
 {
-  "generatedAt": "2026-12-16T16:27:26.590Z",
-  "hitCount": 50,
+  "generatedAt": "2026-12-17T05:03:49.099Z",
+  "hitCount": 48,
   "errors": [],
   "items": [
-    {
-      "id": "seoul:dgedu:10369",
-      "schoolId": "sen-7132099",
-      "schoolName": "서울사당초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 동작관악 구인",
-      "boardUrl": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-16T00:00:00+09:00",
-      "title": "2027학년도 서울사당초등학교 특수학급 방과후학교 강사 공개 채용 공고 (기간제근로자)",
-      "url": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
     {
       "id": "seoul:nbedu:11630",
       "schoolId": "sen-7041106",
@@ -589,18 +577,6 @@
       "postedAt": null,
       "deadline": null,
       "title": "김현지 ((방일초)서초 안심등굣길 교통 도우미)",
-      "url": "https://gnscedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
-      "id": "seoul:gnscedu:14258",
-      "schoolId": "sen-7091405",
-      "schoolName": "서울언북초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 강남서초 구인",
-      "boardUrl": "https://gnscedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": null,
-      "title": "오케스트라(바이올린) 권유미 (방과후 오케스트라 (바이올린) 외부 강사)",
       "url": "https://gnscedu.sen.go.kr/FUS/JO/JOL11.do"
     }
   ]
