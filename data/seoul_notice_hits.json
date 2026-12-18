@@ -1,20 +1,8 @@
 {
-  "generatedAt": "2026-12-17T12:00:51.573Z",
-  "hitCount": 47,
+  "generatedAt": "2026-12-18T04:33:00.544Z",
+  "hitCount": 45,
   "errors": [],
   "items": [
-    {
-      "id": "seoul:nbedu:11630",
-      "schoolId": "sen-7041106",
-      "schoolName": "서울고척초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
-      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-17T00:00:00+09:00",
-      "title": "2027 방과후·맞춤형·특수방과후 교실 개인위탁 외부강사 모집 공고",
-      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
     {
       "id": "seoul:nbedu:11641",
       "schoolId": "sen-7041143",
@@ -361,18 +349,6 @@
       "postedAt": null,
       "deadline": null,
       "title": "행정사무보조원 중학교 전학, 배정 업무 보조",
-      "url": "https://jbedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
-      "id": "seoul:jbedu:3408",
-      "schoolId": null,
-      "schoolName": "서울혜화초등학교병설유치원",
-      "schoolHomepage": null,
-      "boardLabel": "서울 중부(종로·중구·용산) 구인",
-      "boardUrl": "https://jbedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": null,
-      "title": "방과후과정반 육아시간 대체강사",
       "url": "https://jbedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
