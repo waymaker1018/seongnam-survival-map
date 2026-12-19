@@ -1,20 +1,8 @@
 {
-  "generatedAt": "2026-12-18T11:48:35.308Z",
-  "hitCount": 45,
+  "generatedAt": "2026-12-19T04:26:24.279Z",
+  "hitCount": 44,
   "errors": [],
   "items": [
-    {
-      "id": "seoul:nbedu:11641",
-      "schoolId": "sen-7041143",
-      "schoolName": "서울여의도초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
-      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-18T00:00:00+09:00",
-      "title": "12.21(월)~23(수) 총3일 10:30~12:50 특수교육대상학생 수업 지원(보조) 구인합니다.",
-      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
     {
       "id": "seoul:nbedu:11640",
       "schoolId": "sen-7041134",
