@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T11:07:14.096Z",
+  "generatedAt": "2026-12-20T04:04:22.771Z",
   "lookbackDays": 30,
   "schoolCount": 73,
-  "hitCount": 133,
+  "hitCount": 130,
   "keywords": [
     "AI",
     "인공지능",
@@ -1597,42 +1597,6 @@
       "deadline": null,
       "title": "2027학년도 특수교육대상학생 방과후교실 개인위탁 외부강사 모집 공고(생태생명 교실)",
       "url": "https://whb-e.goesn.kr/whb-e/na/ntt/selectNttInfo.do?mi=10944&bbsId=10450&nttSn=1970589"
-    },
-    {
-      "id": "naejeong-e:naejeong-e:1970101",
-      "schoolId": "naejeong-e",
-      "schoolName": "내정초등학교",
-      "schoolHomepage": "https://naejeong-e.goesn.kr",
-      "boardLabel": "공지사항",
-      "boardUrl": "https://naejeong-e.goesn.kr/naejeong-e/na/ntt/selectNttList.do?mi=11424&bbsId=10721&listCo=50&currPage=1",
-      "postedAt": "2026-11-19T15:00:00.000Z",
-      "deadline": null,
-      "title": "2027학년도 내정초 방과후, 초1~2 맞춤형 개인위탁 강사 채용 공고",
-      "url": "https://naejeong-e.goesn.kr/naejeong-e/na/ntt/selectNttInfo.do?mi=11424&bbsId=10721&nttSn=1970101"
-    },
-    {
-      "id": "hwarang-e:hwarang-e:1970123",
-      "schoolId": "hwarang-e",
-      "schoolName": "성남화랑초등학교",
-      "schoolHomepage": "https://hwarang-e.goesn.kr",
-      "boardLabel": "공지사항",
-      "boardUrl": "https://hwarang-e.goesn.kr/hwarang-e/na/ntt/selectNttList.do?mi=15038&bbsId=12766&listCo=50&currPage=1",
-      "postedAt": "2026-11-19T15:00:00.000Z",
-      "deadline": null,
-      "title": "2027학년도 성남화랑초등학교 방과후학교, 맞춤형 교육 개인위탁 외부강사 공고",
-      "url": "https://hwarang-e.goesn.kr/hwarang-e/na/ntt/selectNttInfo.do?mi=15038&bbsId=12766&nttSn=1970123"
-    },
-    {
-      "id": "anmal-e:anmal-e:1970103",
-      "schoolId": "anmal-e",
-      "schoolName": "안말초등학교",
-      "schoolHomepage": "https://anmal-e.goesn.kr",
-      "boardLabel": "공지사항",
-      "boardUrl": "https://anmal-e.goesn.kr/anmal-e/na/ntt/selectNttList.do?mi=15876&bbsId=13238&listCo=50&currPage=1",
-      "postedAt": "2026-11-19T15:00:00.000Z",
-      "deadline": null,
-      "title": "2027학년도 방과후학교(초1,2맞춤형 포함) 개인위탁 외부강사 공고",
-      "url": "https://anmal-e.goesn.kr/anmal-e/na/ntt/selectNttInfo.do?mi=15876&bbsId=13238&nttSn=1970103"
     }
   ]
 }
