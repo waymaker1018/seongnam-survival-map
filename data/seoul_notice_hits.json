@@ -1,32 +1,8 @@
 {
-  "generatedAt": "2026-12-21T13:41:36.063Z",
-  "hitCount": 45,
+  "generatedAt": "2026-12-22T06:01:31.466Z",
+  "hitCount": 46,
   "errors": [],
   "items": [
-    {
-      "id": "seoul:nbedu:11640",
-      "schoolId": "sen-7041134",
-      "schoolName": "서울세곡초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
-      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-21T00:00:00+09:00",
-      "title": "(세곡초)2027학년도 방과후,맞춤형교실 개인위탁 외부강사 채용 공고 (시간강사)",
-      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
-      "id": "seoul:nbedu:11639",
-      "schoolId": "sen-7041140",
-      "schoolName": "서울신영초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
-      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-21T00:00:00+09:00",
-      "title": "2027학년도 문화예술 협력강사 채용(3-4우쿠렐레, 5-6모둠북, 사물놀이동아리) (시간강사)",
-      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
     {
       "id": "seoul:nbedu:11645",
       "schoolId": "sen-7041126",
@@ -74,6 +50,18 @@
       "deadline": "2026-12-24T00:00:00+09:00",
       "title": "2027학년도 서울남부초 1인1악기 협력수업 강사 채용 공고 (기간제근로자)",
       "url": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do"
+    },
+    {
+      "id": "seoul:nbedu:11647",
+      "schoolId": "sen-7041122",
+      "schoolName": "서울도신초등학교",
+      "schoolHomepage": null,
+      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
+      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
+      "postedAt": null,
+      "deadline": "2026-12-30T00:00:00+09:00",
+      "title": "(도신초)2027학년도 맞춤형 프로그램(돌봄) 강사 채용공고 (특기적성외래교사)",
+      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
       "id": "seoul:nbedu:11635",
@@ -338,6 +326,30 @@
       "deadline": null,
       "title": "행정사무보조원 중학교 전학, 배정 업무 보조",
       "url": "https://jbedu.sen.go.kr/FUS/JO/JOL11.do"
+    },
+    {
+      "id": "seoul:gsycedu:15294",
+      "schoolId": null,
+      "schoolName": "서울가양초등학교 병설유치원",
+      "schoolHomepage": null,
+      "boardLabel": "서울 강서양천 구인",
+      "boardUrl": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do",
+      "postedAt": null,
+      "deadline": null,
+      "title": "유치원 에듀케어강사",
+      "url": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do"
+    },
+    {
+      "id": "seoul:gsycedu:15293",
+      "schoolId": "sen-7081435",
+      "schoolName": "서울등원초등학교",
+      "schoolHomepage": null,
+      "boardLabel": "서울 강서양천 구인",
+      "boardUrl": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do",
+      "postedAt": null,
+      "deadline": null,
+      "title": "방과후교실 강사 맞춤형교실 강사",
+      "url": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
       "id": "seoul:gsycedu:15292",
