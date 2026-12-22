@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T05:56:29.047Z",
+  "generatedAt": "2026-12-22T13:08:00.427Z",
   "searches": [
     {
       "id": "saramin:방과후",
@@ -8,7 +8,7 @@
       "keyword": "방과후",
       "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40",
       "status": "error",
-      "checkedAt": "2026-12-22T05:56:29.047Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "lastSuccessAt": "2026-12-21T13:40:50.449Z",
       "pages": 3,
       "error": "fetch failed",
@@ -2266,7 +2266,7 @@
       "keyword": "코딩강사",
       "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40",
       "status": "error",
-      "checkedAt": "2026-12-22T05:56:29.047Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "lastSuccessAt": "2026-12-21T13:40:50.449Z",
       "pages": 3,
       "error": "fetch failed",
@@ -4482,11 +4482,10 @@
       "name": "잡코리아",
       "keyword": "방과후",
       "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1",
-      "status": "error",
-      "checkedAt": "2026-12-22T05:56:29.047Z",
-      "lastSuccessAt": "2026-12-21T13:40:50.449Z",
+      "status": "ok",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
+      "lastSuccessAt": "2026-12-22T13:08:00.427Z",
       "pages": 3,
-      "error": "fetch failed",
       "items": [
         {
           "id": "jobkorea:50300906",
@@ -4504,7 +4503,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50300906",
           "searchIds": [
             "jobkorea:방과후"
@@ -4535,7 +4534,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50394125",
           "searchIds": [
             "jobkorea:방과후"
@@ -4566,7 +4565,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50388929",
           "searchIds": [
             "jobkorea:방과후"
@@ -4597,7 +4596,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50412189",
           "searchIds": [
             "jobkorea:방과후"
@@ -4628,8 +4627,39 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50552938",
+          "searchIds": [
+            "jobkorea:방과후"
+          ],
+          "categories": [
+            "방과후"
+          ],
+          "sources": [
+            {
+              "name": "잡코리아",
+              "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
+            }
+          ]
+        },
+        {
+          "id": "jobkorea:50573365",
+          "kind": "private",
+          "provider": "jobkorea",
+          "company": "㈜원더펀",
+          "schoolName": "㈜원더펀",
+          "schoolId": null,
+          "title": "초등 방과후 과학 강사",
+          "location": "서울 서초구",
+          "conditions": [
+            "경력무관"
+          ],
+          "deadlineText": "",
+          "postedDate": null,
+          "deadlineDate": null,
+          "startDate": null,
+          "checkedAt": "2026-12-22T13:08:00.427Z",
+          "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50573365",
           "searchIds": [
             "jobkorea:방과후"
           ],
@@ -4659,7 +4689,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50411251",
           "searchIds": [
             "jobkorea:방과후"
@@ -4690,7 +4720,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50560280",
           "searchIds": [
             "jobkorea:방과후"
@@ -4721,7 +4751,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50422258",
           "searchIds": [
             "jobkorea:방과후"
@@ -4752,7 +4782,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50418567",
           "searchIds": [
             "jobkorea:방과후"
@@ -4783,7 +4813,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50443951",
           "searchIds": [
             "jobkorea:방과후"
@@ -4814,7 +4844,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50374072",
           "searchIds": [
             "jobkorea:방과후"
@@ -4845,7 +4875,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50495799",
           "searchIds": [
             "jobkorea:방과후"
@@ -4876,7 +4906,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50424653",
           "searchIds": [
             "jobkorea:방과후"
@@ -4907,7 +4937,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50423372",
           "searchIds": [
             "jobkorea:방과후"
@@ -4938,7 +4968,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50243192",
           "searchIds": [
             "jobkorea:방과후"
@@ -4969,7 +4999,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50565026",
           "searchIds": [
             "jobkorea:방과후"
@@ -5000,7 +5030,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50513322",
           "searchIds": [
             "jobkorea:방과후"
@@ -5031,8 +5061,39 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50302435",
+          "searchIds": [
+            "jobkorea:방과후"
+          ],
+          "categories": [
+            "방과후"
+          ],
+          "sources": [
+            {
+              "name": "잡코리아",
+              "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
+            }
+          ]
+        },
+        {
+          "id": "jobkorea:50572110",
+          "kind": "private",
+          "provider": "jobkorea",
+          "company": "㈔한국발달장애인하울회 강북지부",
+          "schoolName": "㈔한국발달장애인하울회 강북지부",
+          "schoolId": null,
+          "title": "사회복지사(발달장애인 최중증통합돌봄및방과후활동서비스)채용",
+          "location": "서울 강북구",
+          "conditions": [
+            "경력무관"
+          ],
+          "deadlineText": "",
+          "postedDate": null,
+          "deadlineDate": null,
+          "startDate": null,
+          "checkedAt": "2026-12-22T13:08:00.427Z",
+          "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50572110",
           "searchIds": [
             "jobkorea:방과후"
           ],
@@ -5062,7 +5123,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50535842",
           "searchIds": [
             "jobkorea:방과후"
@@ -5093,7 +5154,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50270839",
           "searchIds": [
             "jobkorea:방과후"
@@ -5124,7 +5185,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50564900",
           "searchIds": [
             "jobkorea:방과후"
@@ -5155,7 +5216,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50563168",
           "searchIds": [
             "jobkorea:방과후"
@@ -5186,7 +5247,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50013475",
           "searchIds": [
             "jobkorea:방과후"
@@ -5217,7 +5278,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50282740",
           "searchIds": [
             "jobkorea:방과후"
@@ -5248,7 +5309,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50354072",
           "searchIds": [
             "jobkorea:방과후"
@@ -5279,7 +5340,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50551382",
           "searchIds": [
             "jobkorea:방과후"
@@ -5310,7 +5371,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50302382",
           "searchIds": [
             "jobkorea:방과후"
@@ -5341,39 +5402,8 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50466722",
-          "searchIds": [
-            "jobkorea:방과후"
-          ],
-          "categories": [
-            "방과후"
-          ],
-          "sources": [
-            {
-              "name": "잡코리아",
-              "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
-            }
-          ]
-        },
-        {
-          "id": "jobkorea:50224379",
-          "kind": "private",
-          "provider": "jobkorea",
-          "company": "서울장애인부모연대 송파지회",
-          "schoolName": "서울장애인부모연대 송파지회",
-          "schoolId": null,
-          "title": "발달장애인지원사업 주간활동 및 방과후활동 미술,체육 제공인력 모집",
-          "location": "서울 송파구 외 3",
-          "conditions": [
-            "경력무관"
-          ],
-          "deadlineText": "",
-          "postedDate": null,
-          "deadlineDate": null,
-          "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
-          "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50224379",
           "searchIds": [
             "jobkorea:방과후"
           ],
@@ -5403,7 +5433,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50560354",
           "searchIds": [
             "jobkorea:방과후"
@@ -5434,7 +5464,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497581",
           "searchIds": [
             "jobkorea:방과후"
@@ -5465,39 +5495,8 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50404690",
-          "searchIds": [
-            "jobkorea:방과후"
-          ],
-          "categories": [
-            "방과후"
-          ],
-          "sources": [
-            {
-              "name": "잡코리아",
-              "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
-            }
-          ]
-        },
-        {
-          "id": "jobkorea:50559613",
-          "kind": "private",
-          "provider": "jobkorea",
-          "company": "㈜아틀라스아카데미",
-          "schoolName": "㈜아틀라스아카데미",
-          "schoolId": null,
-          "title": "(동대문구 국공립초교) 방과후 영어교실 한인 강사 모집",
-          "location": "서울 중랑구",
-          "conditions": [
-            "신입·경력"
-          ],
-          "deadlineText": "",
-          "postedDate": null,
-          "deadlineDate": null,
-          "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
-          "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50559613",
           "searchIds": [
             "jobkorea:방과후"
           ],
@@ -5519,11 +5518,10 @@
       "name": "잡코리아",
       "keyword": "코딩강사",
       "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1",
-      "status": "error",
-      "checkedAt": "2026-12-22T05:56:29.047Z",
-      "lastSuccessAt": "2026-12-21T13:40:50.449Z",
+      "status": "ok",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
+      "lastSuccessAt": "2026-12-22T13:08:00.427Z",
       "pages": 3,
-      "error": "fetch failed",
       "items": [
         {
           "id": "jobkorea:50324081",
@@ -5541,7 +5539,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324081",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -5572,7 +5570,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324079",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -5603,7 +5601,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50551102",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -5634,7 +5632,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50323950",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -5665,7 +5663,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50565850",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -5696,7 +5694,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324026",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -5727,7 +5725,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50547566",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -5758,8 +5756,39 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50474132",
+          "searchIds": [
+            "jobkorea:코딩강사"
+          ],
+          "categories": [
+            "코딩강사"
+          ],
+          "sources": [
+            {
+              "name": "잡코리아",
+              "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
+            }
+          ]
+        },
+        {
+          "id": "jobkorea:50571331",
+          "kind": "private",
+          "provider": "jobkorea",
+          "company": "㈜와이즈교육",
+          "schoolName": "㈜와이즈교육",
+          "schoolId": null,
+          "title": "AI코딩키트 신규강사모집",
+          "location": "서울 강서구 외 1",
+          "conditions": [
+            "경력무관"
+          ],
+          "deadlineText": "",
+          "postedDate": null,
+          "deadlineDate": null,
+          "startDate": null,
+          "checkedAt": "2026-12-22T13:08:00.427Z",
+          "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50571331",
           "searchIds": [
             "jobkorea:코딩강사"
           ],
@@ -5789,7 +5818,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50478529",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -5820,7 +5849,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324188",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -5851,7 +5880,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324186",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -5882,7 +5911,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324182",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -5913,7 +5942,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324184",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -5944,7 +5973,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324180",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -5975,7 +6004,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324035",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6006,7 +6035,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50409438",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6037,7 +6066,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324172",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6068,7 +6097,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324171",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6099,7 +6128,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50323949",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6130,7 +6159,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324177",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6161,7 +6190,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324176",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6192,7 +6221,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324055",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6223,7 +6252,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324052",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6254,7 +6283,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324173",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6285,7 +6314,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50490904",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6316,7 +6345,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50490903",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6347,7 +6376,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324049",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6378,7 +6407,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324163",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6409,7 +6438,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324162",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6440,7 +6469,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50488559",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6471,7 +6500,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50488527",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6502,7 +6531,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50488489",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6533,7 +6562,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50567061",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6564,7 +6593,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50258377",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6595,7 +6624,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50368009",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6626,7 +6655,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50507564",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6657,8 +6686,39 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50512261",
+          "searchIds": [
+            "jobkorea:코딩강사"
+          ],
+          "categories": [
+            "코딩강사"
+          ],
+          "sources": [
+            {
+              "name": "잡코리아",
+              "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
+            }
+          ]
+        },
+        {
+          "id": "jobkorea:50571425",
+          "kind": "private",
+          "provider": "jobkorea",
+          "company": "에디코딩학원",
+          "schoolName": "에디코딩학원",
+          "schoolId": null,
+          "title": "[에디코딩학원] 일산코딩학원 강사 구인",
+          "location": "경기 고양시",
+          "conditions": [
+            "신입·경력"
+          ],
+          "deadlineText": "",
+          "postedDate": null,
+          "deadlineDate": null,
+          "startDate": null,
+          "checkedAt": "2026-12-22T13:08:00.427Z",
+          "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50571425",
           "searchIds": [
             "jobkorea:코딩강사"
           ],
@@ -6688,7 +6748,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50471916",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6719,7 +6779,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50264104",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6750,7 +6810,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50440802",
           "searchIds": [
             "jobkorea:코딩강사"
@@ -6781,39 +6841,8 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50507554",
-          "searchIds": [
-            "jobkorea:코딩강사"
-          ],
-          "categories": [
-            "코딩강사"
-          ],
-          "sources": [
-            {
-              "name": "잡코리아",
-              "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
-            }
-          ]
-        },
-        {
-          "id": "jobkorea:50507798",
-          "kind": "private",
-          "provider": "jobkorea",
-          "company": "젬마북스",
-          "schoolName": "젬마북스",
-          "schoolId": null,
-          "title": "생성형 AI 전문강사 코딩 강사 모집",
-          "location": "서울 송파구 외 5",
-          "conditions": [
-            "경력무관"
-          ],
-          "deadlineText": "",
-          "postedDate": null,
-          "deadlineDate": null,
-          "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
-          "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50507798",
           "searchIds": [
             "jobkorea:코딩강사"
           ],
@@ -6843,39 +6872,8 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
+          "checkedAt": "2026-12-22T13:08:00.427Z",
           "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50542210",
-          "searchIds": [
-            "jobkorea:코딩강사"
-          ],
-          "categories": [
-            "코딩강사"
-          ],
-          "sources": [
-            {
-              "name": "잡코리아",
-              "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
-            }
-          ]
-        },
-        {
-          "id": "jobkorea:50481998",
-          "kind": "private",
-          "provider": "jobkorea",
-          "company": "위더스교육",
-          "schoolName": "위더스교육",
-          "schoolId": null,
-          "title": "[유아 코딩] 유치원/어린이집 코딩,블럭 특강 강사 채용",
-          "location": "경기 의정부시 외 5",
-          "conditions": [
-            "경력무관"
-          ],
-          "deadlineText": "",
-          "postedDate": null,
-          "deadlineDate": null,
-          "startDate": null,
-          "checkedAt": "2026-12-21T13:40:50.449Z",
-          "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50481998",
           "searchIds": [
             "jobkorea:코딩강사"
           ],
@@ -11457,7 +11455,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50300906",
       "searchIds": [
         "jobkorea:방과후"
@@ -11471,7 +11469,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50394125",
@@ -11489,7 +11487,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50394125",
       "searchIds": [
         "jobkorea:방과후"
@@ -11503,7 +11501,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50388929",
@@ -11521,7 +11519,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50388929",
       "searchIds": [
         "jobkorea:방과후"
@@ -11535,7 +11533,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50412189",
@@ -11553,7 +11551,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50412189",
       "searchIds": [
         "jobkorea:방과후"
@@ -11567,7 +11565,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50552938",
@@ -11585,7 +11583,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50552938",
       "searchIds": [
         "jobkorea:방과후"
@@ -11599,7 +11597,39 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
+    },
+    {
+      "id": "jobkorea:50573365",
+      "kind": "private",
+      "provider": "jobkorea",
+      "company": "㈜원더펀",
+      "schoolName": "㈜원더펀",
+      "schoolId": null,
+      "title": "초등 방과후 과학 강사",
+      "location": "서울 서초구",
+      "conditions": [
+        "경력무관"
+      ],
+      "deadlineText": "",
+      "postedDate": null,
+      "deadlineDate": null,
+      "startDate": null,
+      "checkedAt": "2026-12-22T13:08:00.427Z",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50573365",
+      "searchIds": [
+        "jobkorea:방과후"
+      ],
+      "categories": [
+        "방과후"
+      ],
+      "sources": [
+        {
+          "name": "잡코리아",
+          "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
+        }
+      ],
+      "stale": false
     },
     {
       "id": "jobkorea:50411251",
@@ -11617,7 +11647,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50411251",
       "searchIds": [
         "jobkorea:방과후"
@@ -11631,7 +11661,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50560280",
@@ -11649,7 +11679,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50560280",
       "searchIds": [
         "jobkorea:방과후"
@@ -11663,7 +11693,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50422258",
@@ -11681,7 +11711,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50422258",
       "searchIds": [
         "jobkorea:방과후"
@@ -11695,7 +11725,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50418567",
@@ -11713,7 +11743,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50418567",
       "searchIds": [
         "jobkorea:방과후"
@@ -11727,7 +11757,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50443951",
@@ -11745,7 +11775,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50443951",
       "searchIds": [
         "jobkorea:방과후"
@@ -11759,7 +11789,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50374072",
@@ -11777,7 +11807,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50374072",
       "searchIds": [
         "jobkorea:방과후"
@@ -11791,7 +11821,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50495799",
@@ -11809,7 +11839,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50495799",
       "searchIds": [
         "jobkorea:방과후"
@@ -11823,7 +11853,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50424653",
@@ -11841,7 +11871,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50424653",
       "searchIds": [
         "jobkorea:방과후"
@@ -11855,7 +11885,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50423372",
@@ -11873,7 +11903,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50423372",
       "searchIds": [
         "jobkorea:방과후"
@@ -11887,7 +11917,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50243192",
@@ -11905,7 +11935,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50243192",
       "searchIds": [
         "jobkorea:방과후"
@@ -11919,7 +11949,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50565026",
@@ -11937,7 +11967,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50565026",
       "searchIds": [
         "jobkorea:방과후"
@@ -11951,7 +11981,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50513322",
@@ -11969,7 +11999,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50513322",
       "searchIds": [
         "jobkorea:방과후"
@@ -11983,7 +12013,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50302435",
@@ -12001,7 +12031,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50302435",
       "searchIds": [
         "jobkorea:방과후"
@@ -12015,7 +12045,39 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
+    },
+    {
+      "id": "jobkorea:50572110",
+      "kind": "private",
+      "provider": "jobkorea",
+      "company": "㈔한국발달장애인하울회 강북지부",
+      "schoolName": "㈔한국발달장애인하울회 강북지부",
+      "schoolId": null,
+      "title": "사회복지사(발달장애인 최중증통합돌봄및방과후활동서비스)채용",
+      "location": "서울 강북구",
+      "conditions": [
+        "경력무관"
+      ],
+      "deadlineText": "",
+      "postedDate": null,
+      "deadlineDate": null,
+      "startDate": null,
+      "checkedAt": "2026-12-22T13:08:00.427Z",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50572110",
+      "searchIds": [
+        "jobkorea:방과후"
+      ],
+      "categories": [
+        "방과후"
+      ],
+      "sources": [
+        {
+          "name": "잡코리아",
+          "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
+        }
+      ],
+      "stale": false
     },
     {
       "id": "jobkorea:50535842",
@@ -12033,7 +12095,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50535842",
       "searchIds": [
         "jobkorea:방과후"
@@ -12047,7 +12109,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50270839",
@@ -12065,7 +12127,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50270839",
       "searchIds": [
         "jobkorea:방과후"
@@ -12079,7 +12141,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50564900",
@@ -12097,7 +12159,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50564900",
       "searchIds": [
         "jobkorea:방과후"
@@ -12111,7 +12173,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50563168",
@@ -12129,7 +12191,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50563168",
       "searchIds": [
         "jobkorea:방과후"
@@ -12143,7 +12205,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50013475",
@@ -12161,7 +12223,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50013475",
       "searchIds": [
         "jobkorea:방과후"
@@ -12175,7 +12237,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50282740",
@@ -12193,7 +12255,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50282740",
       "searchIds": [
         "jobkorea:방과후"
@@ -12207,7 +12269,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50354072",
@@ -12225,7 +12287,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50354072",
       "searchIds": [
         "jobkorea:방과후"
@@ -12239,7 +12301,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50551382",
@@ -12257,7 +12319,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50551382",
       "searchIds": [
         "jobkorea:방과후"
@@ -12271,7 +12333,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50302382",
@@ -12289,7 +12351,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50302382",
       "searchIds": [
         "jobkorea:방과후"
@@ -12303,7 +12365,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50466722",
@@ -12321,7 +12383,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50466722",
       "searchIds": [
         "jobkorea:방과후"
@@ -12335,39 +12397,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
-    },
-    {
-      "id": "jobkorea:50224379",
-      "kind": "private",
-      "provider": "jobkorea",
-      "company": "서울장애인부모연대 송파지회",
-      "schoolName": "서울장애인부모연대 송파지회",
-      "schoolId": null,
-      "title": "발달장애인지원사업 주간활동 및 방과후활동 미술,체육 제공인력 모집",
-      "location": "서울 송파구 외 3",
-      "conditions": [
-        "경력무관"
-      ],
-      "deadlineText": "",
-      "postedDate": null,
-      "deadlineDate": null,
-      "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50224379",
-      "searchIds": [
-        "jobkorea:방과후"
-      ],
-      "categories": [
-        "방과후"
-      ],
-      "sources": [
-        {
-          "name": "잡코리아",
-          "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
-        }
-      ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50560354",
@@ -12385,7 +12415,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50560354",
       "searchIds": [
         "jobkorea:방과후"
@@ -12399,7 +12429,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50497581",
@@ -12417,7 +12447,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497581",
       "searchIds": [
         "jobkorea:방과후"
@@ -12431,7 +12461,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50404690",
@@ -12449,7 +12479,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50404690",
       "searchIds": [
         "jobkorea:방과후"
@@ -12463,39 +12493,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": true
-    },
-    {
-      "id": "jobkorea:50559613",
-      "kind": "private",
-      "provider": "jobkorea",
-      "company": "㈜아틀라스아카데미",
-      "schoolName": "㈜아틀라스아카데미",
-      "schoolId": null,
-      "title": "(동대문구 국공립초교) 방과후 영어교실 한인 강사 모집",
-      "location": "서울 중랑구",
-      "conditions": [
-        "신입·경력"
-      ],
-      "deadlineText": "",
-      "postedDate": null,
-      "deadlineDate": null,
-      "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50559613",
-      "searchIds": [
-        "jobkorea:방과후"
-      ],
-      "categories": [
-        "방과후"
-      ],
-      "sources": [
-        {
-          "name": "잡코리아",
-          "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
-        }
-      ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50324081",
@@ -12513,7 +12511,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324081",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -12527,7 +12525,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50324079",
@@ -12545,7 +12543,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324079",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -12559,7 +12557,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50551102",
@@ -12577,7 +12575,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50551102",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -12591,7 +12589,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50323950",
@@ -12609,7 +12607,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50323950",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -12623,7 +12621,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50565850",
@@ -12641,7 +12639,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50565850",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -12655,7 +12653,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50324026",
@@ -12673,7 +12671,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324026",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -12687,7 +12685,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50547566",
@@ -12705,7 +12703,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50547566",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -12719,7 +12717,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50474132",
@@ -12737,7 +12735,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50474132",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -12751,7 +12749,39 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
+    },
+    {
+      "id": "jobkorea:50571331",
+      "kind": "private",
+      "provider": "jobkorea",
+      "company": "㈜와이즈교육",
+      "schoolName": "㈜와이즈교육",
+      "schoolId": null,
+      "title": "AI코딩키트 신규강사모집",
+      "location": "서울 강서구 외 1",
+      "conditions": [
+        "경력무관"
+      ],
+      "deadlineText": "",
+      "postedDate": null,
+      "deadlineDate": null,
+      "startDate": null,
+      "checkedAt": "2026-12-22T13:08:00.427Z",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50571331",
+      "searchIds": [
+        "jobkorea:코딩강사"
+      ],
+      "categories": [
+        "코딩강사"
+      ],
+      "sources": [
+        {
+          "name": "잡코리아",
+          "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
+        }
+      ],
+      "stale": false
     },
     {
       "id": "jobkorea:50478529",
@@ -12769,7 +12799,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50478529",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -12783,7 +12813,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50324188",
@@ -12801,7 +12831,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324188",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -12815,7 +12845,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50324186",
@@ -12833,7 +12863,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324186",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -12847,7 +12877,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50324182",
@@ -12865,7 +12895,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324182",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -12879,7 +12909,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50324184",
@@ -12897,7 +12927,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324184",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -12911,7 +12941,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50324180",
@@ -12929,7 +12959,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324180",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -12943,7 +12973,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50324035",
@@ -12961,7 +12991,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324035",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -12975,7 +13005,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50409438",
@@ -12993,7 +13023,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50409438",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13007,7 +13037,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50324172",
@@ -13025,7 +13055,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324172",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13039,7 +13069,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50324171",
@@ -13057,7 +13087,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324171",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13071,7 +13101,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50323949",
@@ -13089,7 +13119,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50323949",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13103,7 +13133,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50324177",
@@ -13121,7 +13151,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324177",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13135,7 +13165,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50324176",
@@ -13153,7 +13183,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324176",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13167,7 +13197,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50324055",
@@ -13185,7 +13215,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324055",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13199,7 +13229,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50324052",
@@ -13217,7 +13247,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324052",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13231,7 +13261,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50324173",
@@ -13249,7 +13279,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324173",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13263,7 +13293,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50490904",
@@ -13281,7 +13311,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50490904",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13295,7 +13325,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50490903",
@@ -13313,7 +13343,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50490903",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13327,7 +13357,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50324049",
@@ -13345,7 +13375,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324049",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13359,7 +13389,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50324163",
@@ -13377,7 +13407,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324163",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13391,7 +13421,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50324162",
@@ -13409,7 +13439,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50324162",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13423,7 +13453,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50488559",
@@ -13441,7 +13471,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50488559",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13455,7 +13485,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50488527",
@@ -13473,7 +13503,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50488527",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13487,7 +13517,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50488489",
@@ -13505,7 +13535,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50488489",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13519,7 +13549,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50567061",
@@ -13537,7 +13567,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50567061",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13551,7 +13581,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50258377",
@@ -13569,7 +13599,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50258377",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13583,7 +13613,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50368009",
@@ -13601,7 +13631,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50368009",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13615,7 +13645,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50507564",
@@ -13633,7 +13663,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50507564",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13647,7 +13677,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50512261",
@@ -13665,7 +13695,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50512261",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13679,7 +13709,39 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
+    },
+    {
+      "id": "jobkorea:50571425",
+      "kind": "private",
+      "provider": "jobkorea",
+      "company": "에디코딩학원",
+      "schoolName": "에디코딩학원",
+      "schoolId": null,
+      "title": "[에디코딩학원] 일산코딩학원 강사 구인",
+      "location": "경기 고양시",
+      "conditions": [
+        "신입·경력"
+      ],
+      "deadlineText": "",
+      "postedDate": null,
+      "deadlineDate": null,
+      "startDate": null,
+      "checkedAt": "2026-12-22T13:08:00.427Z",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50571425",
+      "searchIds": [
+        "jobkorea:코딩강사"
+      ],
+      "categories": [
+        "코딩강사"
+      ],
+      "sources": [
+        {
+          "name": "잡코리아",
+          "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
+        }
+      ],
+      "stale": false
     },
     {
       "id": "jobkorea:50471916",
@@ -13697,7 +13759,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50471916",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13711,7 +13773,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50264104",
@@ -13729,7 +13791,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50264104",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13743,7 +13805,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50440802",
@@ -13761,7 +13823,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50440802",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13775,7 +13837,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50507554",
@@ -13793,7 +13855,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50507554",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13807,39 +13869,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
-    },
-    {
-      "id": "jobkorea:50507798",
-      "kind": "private",
-      "provider": "jobkorea",
-      "company": "젬마북스",
-      "schoolName": "젬마북스",
-      "schoolId": null,
-      "title": "생성형 AI 전문강사 코딩 강사 모집",
-      "location": "서울 송파구 외 5",
-      "conditions": [
-        "경력무관"
-      ],
-      "deadlineText": "",
-      "postedDate": null,
-      "deadlineDate": null,
-      "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50507798",
-      "searchIds": [
-        "jobkorea:코딩강사"
-      ],
-      "categories": [
-        "코딩강사"
-      ],
-      "sources": [
-        {
-          "name": "잡코리아",
-          "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
-        }
-      ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "jobkorea:50542210",
@@ -13857,7 +13887,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
+      "checkedAt": "2026-12-22T13:08:00.427Z",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50542210",
       "searchIds": [
         "jobkorea:코딩강사"
@@ -13871,39 +13901,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": true
-    },
-    {
-      "id": "jobkorea:50481998",
-      "kind": "private",
-      "provider": "jobkorea",
-      "company": "위더스교육",
-      "schoolName": "위더스교육",
-      "schoolId": null,
-      "title": "[유아 코딩] 유치원/어린이집 코딩,블럭 특강 강사 채용",
-      "location": "경기 의정부시 외 5",
-      "conditions": [
-        "경력무관"
-      ],
-      "deadlineText": "",
-      "postedDate": null,
-      "deadlineDate": null,
-      "startDate": null,
-      "checkedAt": "2026-12-21T13:40:50.449Z",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50481998",
-      "searchIds": [
-        "jobkorea:코딩강사"
-      ],
-      "categories": [
-        "코딩강사"
-      ],
-      "sources": [
-        {
-          "name": "잡코리아",
-          "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
-        }
-      ],
-      "stale": true
+      "stale": false
     }
   ],
   "scope": "서울·경기 근무지역으로 표시된 공고만 제공합니다. 전국 키워드 검색의 앞 3페이지에서 선별하며, 인천·그 밖의 지역·지역 미확인 공고는 제외합니다. 전체 공고 목록은 아닙니다."

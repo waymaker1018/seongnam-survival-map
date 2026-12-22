@@ -1,16 +1,14 @@
 {
-  "generatedAt": "2026-12-22T05:56:11.589Z",
-  "hitCount": 5,
-  "errors": [],
+  "generatedAt": "2026-12-22T13:03:23.413Z",
+  "hitCount": 4,
+  "errors": [
+    "교육부 공고 1p: fetch failed",
+    "교육부 공고 2p: fetch failed",
+    "교육부 공고 3p: fetch failed",
+    "교육부 공고 4p: fetch failed",
+    "교육부 공고 5p: fetch failed"
+  ],
   "items": [
-    {
-      "id": "moe:108091",
-      "source": "교육부 공고",
-      "title": "인공지능(AI) 기술로 세상을 이롭게, 디지털새싹 문제해결 경진대회 성황리에 마쳐",
-      "postedAt": "2026-12-15T00:00:00+09:00",
-      "deadline": null,
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108091&lev=0&m=020402&s=moe"
-    },
     {
       "id": "dtboard:366",
       "source": "디지털튜터 포털 공지",
