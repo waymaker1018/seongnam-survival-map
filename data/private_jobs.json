@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:14:50.394Z",
+  "generatedAt": "2026-12-23T12:47:51.705Z",
   "searches": [
     {
       "id": "saramin:방과후",
@@ -8,10 +8,43 @@
       "keyword": "방과후",
       "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40",
       "status": "ok",
-      "checkedAt": "2026-12-23T05:14:50.394Z",
-      "lastSuccessAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
+      "lastSuccessAt": "2026-12-23T12:47:51.705Z",
       "pages": 3,
       "items": [
+        {
+          "id": "saramin:55890646",
+          "kind": "private",
+          "provider": "saramin",
+          "company": "사단법인한국발달장애인하울회강북지부",
+          "schoolName": "사단법인한국발달장애인하울회강북지부",
+          "schoolId": null,
+          "title": "사회복지사(발달장애인 최중증통합돌봄및 방과후 활동서비스)채용",
+          "location": "서울 강북구",
+          "conditions": [
+            "경력무관",
+            "고졸↑",
+            "정규직"
+          ],
+          "deadlineText": "~ 12/31(목)",
+          "postedDate": "2026-12-21",
+          "deadlineDate": null,
+          "startDate": null,
+          "checkedAt": "2026-12-23T12:47:51.705Z",
+          "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55890646",
+          "searchIds": [
+            "saramin:방과후"
+          ],
+          "categories": [
+            "방과후"
+          ],
+          "sources": [
+            {
+              "name": "사람인",
+              "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
+            }
+          ]
+        },
         {
           "id": "saramin:55896696",
           "kind": "private",
@@ -31,41 +64,8 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55896696",
-          "searchIds": [
-            "saramin:방과후"
-          ],
-          "categories": [
-            "방과후"
-          ],
-          "sources": [
-            {
-              "name": "사람인",
-              "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
-            }
-          ]
-        },
-        {
-          "id": "saramin:55890646",
-          "kind": "private",
-          "provider": "saramin",
-          "company": "사단법인한국발달장애인하울회강북지부",
-          "schoolName": "사단법인한국발달장애인하울회강북지부",
-          "schoolId": null,
-          "title": "사회복지사(발달장애인 최중증통합돌봄및 방과후 활동서비스)채용",
-          "location": "서울 강북구",
-          "conditions": [
-            "경력무관",
-            "고졸↑",
-            "정규직"
-          ],
-          "deadlineText": "~ 12/31(목)",
-          "postedDate": "2026-12-21",
-          "deadlineDate": null,
-          "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
-          "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55890646",
           "searchIds": [
             "saramin:방과후"
           ],
@@ -98,7 +98,7 @@
           "postedDate": "2026-12-21",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55894205",
           "searchIds": [
             "saramin:방과후"
@@ -131,7 +131,7 @@
           "postedDate": "2026-11-16",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55583756",
           "searchIds": [
             "saramin:방과후"
@@ -165,7 +165,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55403374",
           "searchIds": [
             "saramin:방과후"
@@ -199,7 +199,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55492978",
           "searchIds": [
             "saramin:방과후"
@@ -232,7 +232,7 @@
           "postedDate": "2026-11-29",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699184",
           "searchIds": [
             "saramin:방과후"
@@ -266,8 +266,42 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869906",
+          "searchIds": [
+            "saramin:방과후"
+          ],
+          "categories": [
+            "방과후"
+          ],
+          "sources": [
+            {
+              "name": "사람인",
+              "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
+            }
+          ]
+        },
+        {
+          "id": "saramin:55751280",
+          "kind": "private",
+          "provider": "saramin",
+          "company": "인디큐브사회적협동조합",
+          "schoolName": "인디큐브사회적협동조합",
+          "schoolId": null,
+          "title": "발달장애인 주간 방과후 활동서비스 전담인력 모집",
+          "location": "경기 평택시",
+          "conditions": [
+            "경력무관",
+            "학력무관",
+            "정규직",
+            "280 만원"
+          ],
+          "deadlineText": "채용시",
+          "postedDate": "2026-12-04",
+          "deadlineDate": null,
+          "startDate": null,
+          "checkedAt": "2026-12-23T12:47:51.705Z",
+          "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55751280",
           "searchIds": [
             "saramin:방과후"
           ],
@@ -299,7 +333,7 @@
           "postedDate": "2026-12-14",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831249",
           "searchIds": [
             "saramin:방과후"
@@ -332,7 +366,7 @@
           "postedDate": "2026-12-01",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55720582",
           "searchIds": [
             "saramin:방과후"
@@ -366,7 +400,7 @@
           "postedDate": "2026-12-03",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746550",
           "searchIds": [
             "saramin:방과후"
@@ -399,7 +433,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55522646",
           "searchIds": [
             "saramin:방과후"
@@ -432,7 +466,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55558975",
           "searchIds": [
             "saramin:방과후"
@@ -466,7 +500,7 @@
           "postedDate": "2026-11-18",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55608692",
           "searchIds": [
             "saramin:방과후"
@@ -500,7 +534,7 @@
           "postedDate": "2026-11-18",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55608679",
           "searchIds": [
             "saramin:방과후"
@@ -533,7 +567,7 @@
           "postedDate": "2026-11-27",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55693905",
           "searchIds": [
             "saramin:방과후"
@@ -567,7 +601,7 @@
           "postedDate": "2026-11-30",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705130",
           "searchIds": [
             "saramin:방과후"
@@ -601,7 +635,7 @@
           "postedDate": "2026-11-30",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705153",
           "searchIds": [
             "saramin:방과후"
@@ -635,7 +669,7 @@
           "postedDate": "2026-12-04",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753995",
           "searchIds": [
             "saramin:방과후"
@@ -668,7 +702,7 @@
           "postedDate": "2026-12-04",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757973",
           "searchIds": [
             "saramin:방과후"
@@ -702,7 +736,7 @@
           "postedDate": "2026-12-08",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55780703",
           "searchIds": [
             "saramin:방과후"
@@ -736,42 +770,8 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816656",
-          "searchIds": [
-            "saramin:방과후"
-          ],
-          "categories": [
-            "방과후"
-          ],
-          "sources": [
-            {
-              "name": "사람인",
-              "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
-            }
-          ]
-        },
-        {
-          "id": "saramin:55798055",
-          "kind": "private",
-          "provider": "saramin",
-          "company": "사단법인하울회발달장애인주간활동서비스제공기관",
-          "schoolName": "사단법인하울회발달장애인주간활동서비스제공기관",
-          "schoolId": null,
-          "title": "발달장애인 방과후 활동서비스 겨울방학특강 제공인력 모집",
-          "location": "경기 시흥시",
-          "conditions": [
-            "경력무관",
-            "학력무관",
-            "계약직",
-            "13,000 원"
-          ],
-          "deadlineText": "~ 01/04(월)",
-          "postedDate": "2026-12-09",
-          "deadlineDate": null,
-          "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
-          "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798055",
           "searchIds": [
             "saramin:방과후"
           ],
@@ -803,7 +803,7 @@
           "postedDate": "2026-12-14",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833127",
           "searchIds": [
             "saramin:방과후"
@@ -836,7 +836,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55871210",
           "searchIds": [
             "saramin:방과후"
@@ -869,7 +869,7 @@
           "postedDate": "2026-12-17",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55871205",
           "searchIds": [
             "saramin:방과후"
@@ -903,8 +903,42 @@
           "postedDate": "2026-12-18",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876528",
+          "searchIds": [
+            "saramin:방과후"
+          ],
+          "categories": [
+            "방과후"
+          ],
+          "sources": [
+            {
+              "name": "사람인",
+              "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
+            }
+          ]
+        },
+        {
+          "id": "saramin:55798055",
+          "kind": "private",
+          "provider": "saramin",
+          "company": "사단법인하울회발달장애인주간활동서비스제공기관",
+          "schoolName": "사단법인하울회발달장애인주간활동서비스제공기관",
+          "schoolId": null,
+          "title": "발달장애인 방과후 활동서비스 겨울방학특강 보조인력 모집",
+          "location": "경기 시흥시",
+          "conditions": [
+            "경력무관",
+            "학력무관",
+            "계약직",
+            "13,000 원"
+          ],
+          "deadlineText": "~ 01/04(월)",
+          "postedDate": null,
+          "deadlineDate": null,
+          "startDate": null,
+          "checkedAt": "2026-12-23T12:47:51.705Z",
+          "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798055",
           "searchIds": [
             "saramin:방과후"
           ],
@@ -937,7 +971,7 @@
           "postedDate": "2026-11-30",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702753",
           "searchIds": [
             "saramin:방과후"
@@ -971,7 +1005,7 @@
           "postedDate": "2026-12-07",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775319",
           "searchIds": [
             "saramin:방과후"
@@ -1005,7 +1039,7 @@
           "postedDate": "2026-12-09",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794010",
           "searchIds": [
             "saramin:방과후"
@@ -1039,7 +1073,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816704",
           "searchIds": [
             "saramin:방과후"
@@ -1073,7 +1107,7 @@
           "postedDate": "2026-12-14",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831521",
           "searchIds": [
             "saramin:방과후"
@@ -1106,7 +1140,7 @@
           "postedDate": "2026-12-16",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55857001",
           "searchIds": [
             "saramin:방과후"
@@ -1140,42 +1174,8 @@
           "postedDate": "2026-11-11",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55546911",
-          "searchIds": [
-            "saramin:방과후"
-          ],
-          "categories": [
-            "방과후"
-          ],
-          "sources": [
-            {
-              "name": "사람인",
-              "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
-            }
-          ]
-        },
-        {
-          "id": "saramin:55751280",
-          "kind": "private",
-          "provider": "saramin",
-          "company": "인디큐브사회적협동조합",
-          "schoolName": "인디큐브사회적협동조합",
-          "schoolId": null,
-          "title": "발달장애인 주간 방과후 활동서비스 전담인력 모집",
-          "location": "경기 평택시",
-          "conditions": [
-            "경력무관",
-            "학력무관",
-            "정규직",
-            "280 만원"
-          ],
-          "deadlineText": "채용시",
-          "postedDate": "2026-12-04",
-          "deadlineDate": null,
-          "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
-          "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55751280",
           "searchIds": [
             "saramin:방과후"
           ],
@@ -1207,7 +1207,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55855907",
           "searchIds": [
             "saramin:방과후"
@@ -1241,7 +1241,7 @@
           "postedDate": "2026-10-26",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55394949",
           "searchIds": [
             "saramin:방과후"
@@ -1274,7 +1274,7 @@
           "postedDate": "2026-10-26",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55394938",
           "searchIds": [
             "saramin:방과후"
@@ -1307,7 +1307,7 @@
           "postedDate": "2026-11-18",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55608667",
           "searchIds": [
             "saramin:방과후"
@@ -1341,7 +1341,7 @@
           "postedDate": "2026-11-30",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705134",
           "searchIds": [
             "saramin:방과후"
@@ -1374,7 +1374,7 @@
           "postedDate": "2026-12-04",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756009",
           "searchIds": [
             "saramin:방과후"
@@ -1408,7 +1408,7 @@
           "postedDate": "2026-12-08",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55788005",
           "searchIds": [
             "saramin:방과후"
@@ -1441,7 +1441,7 @@
           "postedDate": "2026-12-07",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55768619",
           "searchIds": [
             "saramin:방과후"
@@ -1474,7 +1474,7 @@
           "postedDate": "2026-11-23",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55647580",
           "searchIds": [
             "saramin:방과후"
@@ -1508,7 +1508,7 @@
           "postedDate": "2026-12-01",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55721946",
           "searchIds": [
             "saramin:방과후"
@@ -1541,7 +1541,7 @@
           "postedDate": "2026-12-07",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55772785",
           "searchIds": [
             "saramin:방과후"
@@ -1575,7 +1575,7 @@
           "postedDate": "2026-12-14",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833103",
           "searchIds": [
             "saramin:방과후"
@@ -1608,7 +1608,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55878873",
           "searchIds": [
             "saramin:방과후"
@@ -1641,7 +1641,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713670",
           "searchIds": [
             "saramin:방과후"
@@ -1674,7 +1674,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836878",
           "searchIds": [
             "saramin:방과후"
@@ -1707,7 +1707,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55795227",
           "searchIds": [
             "saramin:방과후"
@@ -1740,7 +1740,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55877817",
           "searchIds": [
             "saramin:방과후"
@@ -1773,7 +1773,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=52886584",
           "searchIds": [
             "saramin:방과후"
@@ -1806,7 +1806,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55846137",
           "searchIds": [
             "saramin:방과후"
@@ -1839,8 +1839,42 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55481535",
+          "searchIds": [
+            "saramin:방과후"
+          ],
+          "categories": [
+            "방과후"
+          ],
+          "sources": [
+            {
+              "name": "사람인",
+              "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
+            }
+          ]
+        },
+        {
+          "id": "saramin:55774665",
+          "kind": "private",
+          "provider": "saramin",
+          "company": "(사)공동육아와공동체교육",
+          "schoolName": "(사)공동육아와공동체교육",
+          "schoolId": null,
+          "title": "(사)공동육아와공동체교육 사무국에서 함께 일할 분을 모십니다.",
+          "location": "서울 종로구",
+          "conditions": [
+            "경력무관",
+            "학력무관",
+            "기간제·계약직",
+            "10,700 원"
+          ],
+          "deadlineText": "~ 01/06(수)",
+          "postedDate": null,
+          "deadlineDate": null,
+          "startDate": null,
+          "checkedAt": "2026-12-23T12:47:51.705Z",
+          "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55774665",
           "searchIds": [
             "saramin:방과후"
           ],
@@ -1872,7 +1906,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55770915",
           "searchIds": [
             "saramin:방과후"
@@ -1906,8 +1940,41 @@
           "postedDate": "2026-12-08",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55780687",
+          "searchIds": [
+            "saramin:방과후"
+          ],
+          "categories": [
+            "방과후"
+          ],
+          "sources": [
+            {
+              "name": "사람인",
+              "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
+            }
+          ]
+        },
+        {
+          "id": "saramin:55867265",
+          "kind": "private",
+          "provider": "saramin",
+          "company": "(주)하이디렉터스",
+          "schoolName": "(주)하이디렉터스",
+          "schoolId": null,
+          "title": "(주)하이디렉터스 - 엔터테인먼트 아티스트 매니저 채용",
+          "location": "서울 강남구",
+          "conditions": [
+            "신입·경력",
+            "학력무관",
+            "정규직"
+          ],
+          "deadlineText": "~ 01/16(토)",
+          "postedDate": "2026-12-17",
+          "deadlineDate": null,
+          "startDate": null,
+          "checkedAt": "2026-12-23T12:47:51.705Z",
+          "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867265",
           "searchIds": [
             "saramin:방과후"
           ],
@@ -1939,7 +2006,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755897",
           "searchIds": [
             "saramin:방과후"
@@ -1972,42 +2039,8 @@
           "postedDate": "2026-12-22",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55905105",
-          "searchIds": [
-            "saramin:방과후"
-          ],
-          "categories": [
-            "방과후"
-          ],
-          "sources": [
-            {
-              "name": "사람인",
-              "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
-            }
-          ]
-        },
-        {
-          "id": "saramin:55864123",
-          "kind": "private",
-          "provider": "saramin",
-          "company": "(재)한국천주교살레시오회",
-          "schoolName": "(재)한국천주교살레시오회",
-          "schoolId": null,
-          "title": "대안교육기관 상근교사 채용 공고",
-          "location": "서울 영등포구",
-          "conditions": [
-            "경력무관",
-            "대졸↑",
-            "계약직",
-            "240 만원"
-          ],
-          "deadlineText": "17시마감",
-          "postedDate": "2026-12-17",
-          "deadlineDate": null,
-          "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
-          "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864123",
           "searchIds": [
             "saramin:방과후"
           ],
@@ -2040,7 +2073,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55793744",
           "searchIds": [
             "saramin:방과후"
@@ -2073,7 +2106,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831422",
           "searchIds": [
             "saramin:방과후"
@@ -2106,7 +2139,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55730242",
           "searchIds": [
             "saramin:방과후"
@@ -2139,8 +2172,42 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55670841",
+          "searchIds": [
+            "saramin:방과후"
+          ],
+          "categories": [
+            "방과후"
+          ],
+          "sources": [
+            {
+              "name": "사람인",
+              "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
+            }
+          ]
+        },
+        {
+          "id": "saramin:55904754",
+          "kind": "private",
+          "provider": "saramin",
+          "company": "피엘에이(PLA)어학원",
+          "schoolName": "피엘에이(PLA)어학원",
+          "schoolId": null,
+          "title": "[판교 PLA어학원] 행정·상담 매니저-월270만(주5일 1~8시 근무)",
+          "location": "경기 성남시 분당구",
+          "conditions": [
+            "경력무관",
+            "초대졸↑",
+            "정규직",
+            "3,240 만원"
+          ],
+          "deadlineText": "~ 12/31(목)",
+          "postedDate": null,
+          "deadlineDate": null,
+          "startDate": null,
+          "checkedAt": "2026-12-23T12:47:51.705Z",
+          "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55904754",
           "searchIds": [
             "saramin:방과후"
           ],
@@ -2163,8 +2230,8 @@
       "keyword": "코딩강사",
       "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40",
       "status": "ok",
-      "checkedAt": "2026-12-23T05:14:50.394Z",
-      "lastSuccessAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
+      "lastSuccessAt": "2026-12-23T12:47:51.705Z",
       "pages": 3,
       "items": [
         {
@@ -2186,7 +2253,7 @@
           "postedDate": "2026-11-12",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55552275",
           "searchIds": [
             "saramin:코딩강사"
@@ -2219,7 +2286,7 @@
           "postedDate": "2026-10-28",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55416931",
           "searchIds": [
             "saramin:코딩강사"
@@ -2252,7 +2319,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55684623",
           "searchIds": [
             "saramin:코딩강사"
@@ -2285,7 +2352,7 @@
           "postedDate": "2026-11-17",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55593406",
           "searchIds": [
             "saramin:코딩강사"
@@ -2318,7 +2385,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55426210",
           "searchIds": [
             "saramin:코딩강사"
@@ -2352,7 +2419,7 @@
           "postedDate": "2026-12-16",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858543",
           "searchIds": [
             "saramin:코딩강사"
@@ -2386,7 +2453,7 @@
           "postedDate": "2026-12-03",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743263",
           "searchIds": [
             "saramin:코딩강사"
@@ -2420,7 +2487,7 @@
           "postedDate": "2026-12-17",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867765",
           "searchIds": [
             "saramin:코딩강사"
@@ -2454,7 +2521,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868557",
           "searchIds": [
             "saramin:코딩강사"
@@ -2487,7 +2554,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690967",
           "searchIds": [
             "saramin:코딩강사"
@@ -2520,7 +2587,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55878873",
           "searchIds": [
             "saramin:코딩강사"
@@ -2553,7 +2620,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55428621",
           "searchIds": [
             "saramin:코딩강사"
@@ -2587,7 +2654,7 @@
           "postedDate": "2026-12-22",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55900796",
           "searchIds": [
             "saramin:코딩강사"
@@ -2620,8 +2687,75 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55895501",
+          "searchIds": [
+            "saramin:코딩강사"
+          ],
+          "categories": [
+            "코딩강사"
+          ],
+          "sources": [
+            {
+              "name": "사람인",
+              "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
+            }
+          ]
+        },
+        {
+          "id": "saramin:55675869",
+          "kind": "private",
+          "provider": "saramin",
+          "company": "(주)글로벌비전",
+          "schoolName": "(주)글로벌비전",
+          "schoolId": null,
+          "title": "AI 개발자 (팀원). AI 신규사업 (팀장) 채용합니다.",
+          "location": "서울 강서구",
+          "conditions": [
+            "신입·경력",
+            "초대졸↑",
+            "정규직",
+            "3,000 만원"
+          ],
+          "deadlineText": "~ 12/26(토)",
+          "postedDate": null,
+          "deadlineDate": null,
+          "startDate": null,
+          "checkedAt": "2026-12-23T12:47:51.705Z",
+          "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55675869",
+          "searchIds": [
+            "saramin:코딩강사"
+          ],
+          "categories": [
+            "코딩강사"
+          ],
+          "sources": [
+            {
+              "name": "사람인",
+              "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
+            }
+          ]
+        },
+        {
+          "id": "saramin:55841468",
+          "kind": "private",
+          "provider": "saramin",
+          "company": "팀스파르타(주)",
+          "schoolName": "팀스파르타(주)",
+          "schoolId": null,
+          "title": "[내일배움캠프/재택근무] 뷰티 온라인 튜터 (PM/MD)",
+          "location": "서울 강남구",
+          "conditions": [
+            "경력3년↑",
+            "학력무관",
+            "프리랜서"
+          ],
+          "deadlineText": "~ 01/14(목)",
+          "postedDate": "2026-12-15",
+          "deadlineDate": null,
+          "startDate": null,
+          "checkedAt": "2026-12-23T12:47:51.705Z",
+          "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55841468",
           "searchIds": [
             "saramin:코딩강사"
           ],
@@ -2653,7 +2787,7 @@
           "postedDate": "2026-12-22",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55906833",
           "searchIds": [
             "saramin:코딩강사"
@@ -2686,7 +2820,7 @@
           "postedDate": "2026-12-22",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55906511",
           "searchIds": [
             "saramin:코딩강사"
@@ -2720,7 +2854,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55896696",
           "searchIds": [
             "saramin:코딩강사"
@@ -2753,7 +2887,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834645",
           "searchIds": [
             "saramin:코딩강사"
@@ -2786,7 +2920,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55419424",
           "searchIds": [
             "saramin:코딩강사"
@@ -2819,7 +2953,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55385305",
           "searchIds": [
             "saramin:코딩강사"
@@ -2852,42 +2986,8 @@
           "postedDate": "2026-12-03",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747304",
-          "searchIds": [
-            "saramin:코딩강사"
-          ],
-          "categories": [
-            "코딩강사"
-          ],
-          "sources": [
-            {
-              "name": "사람인",
-              "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
-            }
-          ]
-        },
-        {
-          "id": "saramin:55675869",
-          "kind": "private",
-          "provider": "saramin",
-          "company": "(주)글로벌비전",
-          "schoolName": "(주)글로벌비전",
-          "schoolId": null,
-          "title": "AI 개발자 (팀원). AI 신규사업 (팀장) 채용합니다.",
-          "location": "서울 강서구",
-          "conditions": [
-            "신입·경력",
-            "초대졸↑",
-            "정규직",
-            "3,000 만원"
-          ],
-          "deadlineText": "~ 12/26(토)",
-          "postedDate": null,
-          "deadlineDate": null,
-          "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
-          "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55675869",
           "searchIds": [
             "saramin:코딩강사"
           ],
@@ -2919,7 +3019,7 @@
           "postedDate": "2026-12-03",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745003",
           "searchIds": [
             "saramin:코딩강사"
@@ -2952,7 +3052,7 @@
           "postedDate": "2026-11-30",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701919",
           "searchIds": [
             "saramin:코딩강사"
@@ -2985,7 +3085,7 @@
           "postedDate": "2026-12-20",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55886900",
           "searchIds": [
             "saramin:코딩강사"
@@ -3018,7 +3118,7 @@
           "postedDate": "2026-11-17",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55595285",
           "searchIds": [
             "saramin:코딩강사"
@@ -3051,41 +3151,8 @@
           "postedDate": "2026-11-10",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55536781",
-          "searchIds": [
-            "saramin:코딩강사"
-          ],
-          "categories": [
-            "코딩강사"
-          ],
-          "sources": [
-            {
-              "name": "사람인",
-              "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
-            }
-          ]
-        },
-        {
-          "id": "saramin:55841468",
-          "kind": "private",
-          "provider": "saramin",
-          "company": "팀스파르타(주)",
-          "schoolName": "팀스파르타(주)",
-          "schoolId": null,
-          "title": "[내일배움캠프/재택근무] 뷰티 온라인 튜터 (PM/MD)",
-          "location": "서울 강남구",
-          "conditions": [
-            "경력3년↑",
-            "학력무관",
-            "프리랜서"
-          ],
-          "deadlineText": "~ 01/14(목)",
-          "postedDate": "2026-12-15",
-          "deadlineDate": null,
-          "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
-          "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55841468",
           "searchIds": [
             "saramin:코딩강사"
           ],
@@ -3117,7 +3184,7 @@
           "postedDate": "2026-12-13",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55826230",
           "searchIds": [
             "saramin:코딩강사"
@@ -3151,7 +3218,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835832",
           "searchIds": [
             "saramin:코딩강사"
@@ -3184,7 +3251,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55385312",
           "searchIds": [
             "saramin:코딩강사"
@@ -3217,7 +3284,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55385303",
           "searchIds": [
             "saramin:코딩강사"
@@ -3250,8 +3317,42 @@
           "postedDate": "2026-12-03",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747331",
+          "searchIds": [
+            "saramin:코딩강사"
+          ],
+          "categories": [
+            "코딩강사"
+          ],
+          "sources": [
+            {
+              "name": "사람인",
+              "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
+            }
+          ]
+        },
+        {
+          "id": "saramin:55746195",
+          "kind": "private",
+          "provider": "saramin",
+          "company": "밴스드",
+          "schoolName": "밴스드",
+          "schoolId": null,
+          "title": "[경력] 페이드 그로스 마케터 (풀퍼널 퍼포먼스 / 디지털 AE)",
+          "location": "서울 송파구",
+          "conditions": [
+            "경력1년↑",
+            "대졸↑",
+            "정규직",
+            "4,500 만원"
+          ],
+          "deadlineText": "~ 01/02(토)",
+          "postedDate": null,
+          "deadlineDate": null,
+          "startDate": null,
+          "checkedAt": "2026-12-23T12:47:51.705Z",
+          "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746195",
           "searchIds": [
             "saramin:코딩강사"
           ],
@@ -3284,7 +3385,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868940",
           "searchIds": [
             "saramin:코딩강사"
@@ -3317,7 +3418,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55837116",
           "searchIds": [
             "saramin:코딩강사"
@@ -3350,7 +3451,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55402004",
           "searchIds": [
             "saramin:코딩강사"
@@ -3384,7 +3485,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55588716",
           "searchIds": [
             "saramin:코딩강사"
@@ -3417,7 +3518,7 @@
           "postedDate": "2026-12-18",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55881742",
           "searchIds": [
             "saramin:코딩강사"
@@ -3450,7 +3551,7 @@
           "postedDate": "2026-10-28",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55414281",
           "searchIds": [
             "saramin:코딩강사"
@@ -3483,7 +3584,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869151",
           "searchIds": [
             "saramin:코딩강사"
@@ -3516,7 +3617,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55652263",
           "searchIds": [
             "saramin:코딩강사"
@@ -3550,7 +3651,7 @@
           "postedDate": "2026-12-11",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819048",
           "searchIds": [
             "saramin:코딩강사"
@@ -3584,7 +3685,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818631",
           "searchIds": [
             "saramin:코딩강사"
@@ -3618,7 +3719,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55458196",
           "searchIds": [
             "saramin:코딩강사"
@@ -3652,7 +3753,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55472781",
           "searchIds": [
             "saramin:코딩강사"
@@ -3685,7 +3786,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55419427",
           "searchIds": [
             "saramin:코딩강사"
@@ -3718,42 +3819,8 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55772729",
-          "searchIds": [
-            "saramin:코딩강사"
-          ],
-          "categories": [
-            "코딩강사"
-          ],
-          "sources": [
-            {
-              "name": "사람인",
-              "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
-            }
-          ]
-        },
-        {
-          "id": "saramin:55746195",
-          "kind": "private",
-          "provider": "saramin",
-          "company": "밴스드",
-          "schoolName": "밴스드",
-          "schoolId": null,
-          "title": "[경력] 페이드 그로스 마케터 (풀퍼널 퍼포먼스 / 디지털 AE)",
-          "location": "서울 송파구",
-          "conditions": [
-            "경력1년↑",
-            "대졸↑",
-            "정규직",
-            "4,500 만원"
-          ],
-          "deadlineText": "~ 01/02(토)",
-          "postedDate": null,
-          "deadlineDate": null,
-          "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
-          "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746195",
           "searchIds": [
             "saramin:코딩강사"
           ],
@@ -3786,7 +3853,7 @@
           "postedDate": "2026-11-02",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55453566",
           "searchIds": [
             "saramin:코딩강사"
@@ -3820,7 +3887,7 @@
           "postedDate": "2026-12-04",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758169",
           "searchIds": [
             "saramin:코딩강사"
@@ -3854,7 +3921,7 @@
           "postedDate": "2026-12-04",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758230",
           "searchIds": [
             "saramin:코딩강사"
@@ -3888,7 +3955,7 @@
           "postedDate": "2026-12-04",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758293",
           "searchIds": [
             "saramin:코딩강사"
@@ -3922,7 +3989,7 @@
           "postedDate": "2026-12-18",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55881331",
           "searchIds": [
             "saramin:코딩강사"
@@ -3956,7 +4023,7 @@
           "postedDate": "2026-12-13",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55826493",
           "searchIds": [
             "saramin:코딩강사"
@@ -3989,7 +4056,7 @@
           "postedDate": "2026-12-10",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804904",
           "searchIds": [
             "saramin:코딩강사"
@@ -4023,7 +4090,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55839268",
           "searchIds": [
             "saramin:코딩강사"
@@ -4056,7 +4123,7 @@
           "postedDate": "2026-12-21",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55895006",
           "searchIds": [
             "saramin:코딩강사"
@@ -4090,7 +4157,7 @@
           "postedDate": "2026-12-16",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858733",
           "searchIds": [
             "saramin:코딩강사"
@@ -4124,7 +4191,7 @@
           "postedDate": "2026-12-16",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55859206",
           "searchIds": [
             "saramin:코딩강사"
@@ -4158,7 +4225,7 @@
           "postedDate": "2026-12-16",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55859308",
           "searchIds": [
             "saramin:코딩강사"
@@ -4191,8 +4258,41 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55622730",
+          "searchIds": [
+            "saramin:코딩강사"
+          ],
+          "categories": [
+            "코딩강사"
+          ],
+          "sources": [
+            {
+              "name": "사람인",
+              "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
+            }
+          ]
+        },
+        {
+          "id": "saramin:55735113",
+          "kind": "private",
+          "provider": "saramin",
+          "company": "(주)이지수능교육",
+          "schoolName": "(주)이지수능교육",
+          "schoolId": null,
+          "title": "전략기획실 AX 전략기획 담당자 채용",
+          "location": "서울 송파구",
+          "conditions": [
+            "경력무관",
+            "대졸↑",
+            "정규직"
+          ],
+          "deadlineText": "~ 01/31(일)",
+          "postedDate": null,
+          "deadlineDate": null,
+          "startDate": null,
+          "checkedAt": "2026-12-23T12:47:51.705Z",
+          "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55735113",
           "searchIds": [
             "saramin:코딩강사"
           ],
@@ -4225,7 +4325,7 @@
           "postedDate": "2026-11-28",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55697573",
           "searchIds": [
             "saramin:코딩강사"
@@ -4258,7 +4358,7 @@
           "postedDate": "2026-12-02",
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55730289",
           "searchIds": [
             "saramin:코딩강사"
@@ -4291,7 +4391,7 @@
           "postedDate": null,
           "deadlineDate": null,
           "startDate": null,
-          "checkedAt": "2026-12-23T05:14:50.394Z",
+          "checkedAt": "2026-12-23T12:47:51.705Z",
           "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806991",
           "searchIds": [
             "saramin:코딩강사"
@@ -4314,10 +4414,11 @@
       "name": "잡코리아",
       "keyword": "방과후",
       "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1",
-      "status": "ok",
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "status": "error",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "lastSuccessAt": "2026-12-23T05:14:50.394Z",
       "pages": 3,
+      "error": "fetch failed",
       "items": [
         {
           "id": "jobkorea:50300906",
@@ -5412,10 +5513,11 @@
       "name": "잡코리아",
       "keyword": "코딩강사",
       "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1",
-      "status": "ok",
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "status": "error",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "lastSuccessAt": "2026-12-23T05:14:50.394Z",
       "pages": 3,
+      "error": "fetch failed",
       "items": [
         {
           "id": "jobkorea:50324081",
@@ -6879,6 +6981,40 @@
   ],
   "items": [
     {
+      "id": "saramin:55890646",
+      "kind": "private",
+      "provider": "saramin",
+      "company": "사단법인한국발달장애인하울회강북지부",
+      "schoolName": "사단법인한국발달장애인하울회강북지부",
+      "schoolId": null,
+      "title": "사회복지사(발달장애인 최중증통합돌봄및 방과후 활동서비스)채용",
+      "location": "서울 강북구",
+      "conditions": [
+        "경력무관",
+        "고졸↑",
+        "정규직"
+      ],
+      "deadlineText": "~ 12/31(목)",
+      "postedDate": "2026-12-21",
+      "deadlineDate": null,
+      "startDate": null,
+      "checkedAt": "2026-12-23T12:47:51.705Z",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55890646",
+      "searchIds": [
+        "saramin:방과후"
+      ],
+      "categories": [
+        "방과후"
+      ],
+      "sources": [
+        {
+          "name": "사람인",
+          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
+        }
+      ],
+      "stale": false
+    },
+    {
       "id": "saramin:55896696",
       "kind": "private",
       "provider": "saramin",
@@ -6897,7 +7033,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55896696",
       "searchIds": [
         "saramin:방과후",
@@ -6906,40 +7042,6 @@
       "categories": [
         "방과후",
         "코딩강사"
-      ],
-      "sources": [
-        {
-          "name": "사람인",
-          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
-        }
-      ],
-      "stale": false
-    },
-    {
-      "id": "saramin:55890646",
-      "kind": "private",
-      "provider": "saramin",
-      "company": "사단법인한국발달장애인하울회강북지부",
-      "schoolName": "사단법인한국발달장애인하울회강북지부",
-      "schoolId": null,
-      "title": "사회복지사(발달장애인 최중증통합돌봄및 방과후 활동서비스)채용",
-      "location": "서울 강북구",
-      "conditions": [
-        "경력무관",
-        "고졸↑",
-        "정규직"
-      ],
-      "deadlineText": "~ 12/31(목)",
-      "postedDate": "2026-12-21",
-      "deadlineDate": null,
-      "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55890646",
-      "searchIds": [
-        "saramin:방과후"
-      ],
-      "categories": [
-        "방과후"
       ],
       "sources": [
         {
@@ -6968,7 +7070,7 @@
       "postedDate": "2026-12-21",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55894205",
       "searchIds": [
         "saramin:방과후"
@@ -7002,7 +7104,7 @@
       "postedDate": "2026-11-16",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55583756",
       "searchIds": [
         "saramin:방과후"
@@ -7037,7 +7139,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55403374",
       "searchIds": [
         "saramin:방과후"
@@ -7072,7 +7174,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55492978",
       "searchIds": [
         "saramin:방과후"
@@ -7106,7 +7208,7 @@
       "postedDate": "2026-11-29",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699184",
       "searchIds": [
         "saramin:방과후"
@@ -7141,8 +7243,43 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869906",
+      "searchIds": [
+        "saramin:방과후"
+      ],
+      "categories": [
+        "방과후"
+      ],
+      "sources": [
+        {
+          "name": "사람인",
+          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "saramin:55751280",
+      "kind": "private",
+      "provider": "saramin",
+      "company": "인디큐브사회적협동조합",
+      "schoolName": "인디큐브사회적협동조합",
+      "schoolId": null,
+      "title": "발달장애인 주간 방과후 활동서비스 전담인력 모집",
+      "location": "경기 평택시",
+      "conditions": [
+        "경력무관",
+        "학력무관",
+        "정규직",
+        "280 만원"
+      ],
+      "deadlineText": "채용시",
+      "postedDate": "2026-12-04",
+      "deadlineDate": null,
+      "startDate": null,
+      "checkedAt": "2026-12-23T12:47:51.705Z",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55751280",
       "searchIds": [
         "saramin:방과후"
       ],
@@ -7175,7 +7312,7 @@
       "postedDate": "2026-12-14",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831249",
       "searchIds": [
         "saramin:방과후"
@@ -7209,7 +7346,7 @@
       "postedDate": "2026-12-01",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55720582",
       "searchIds": [
         "saramin:방과후"
@@ -7244,7 +7381,7 @@
       "postedDate": "2026-12-03",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746550",
       "searchIds": [
         "saramin:방과후"
@@ -7278,7 +7415,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55522646",
       "searchIds": [
         "saramin:방과후"
@@ -7312,7 +7449,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55558975",
       "searchIds": [
         "saramin:방과후"
@@ -7347,7 +7484,7 @@
       "postedDate": "2026-11-18",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55608692",
       "searchIds": [
         "saramin:방과후"
@@ -7382,7 +7519,7 @@
       "postedDate": "2026-11-18",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55608679",
       "searchIds": [
         "saramin:방과후"
@@ -7416,7 +7553,7 @@
       "postedDate": "2026-11-27",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55693905",
       "searchIds": [
         "saramin:방과후"
@@ -7451,7 +7588,7 @@
       "postedDate": "2026-11-30",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705130",
       "searchIds": [
         "saramin:방과후"
@@ -7486,7 +7623,7 @@
       "postedDate": "2026-11-30",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705153",
       "searchIds": [
         "saramin:방과후"
@@ -7521,7 +7658,7 @@
       "postedDate": "2026-12-04",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753995",
       "searchIds": [
         "saramin:방과후"
@@ -7555,7 +7692,7 @@
       "postedDate": "2026-12-04",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757973",
       "searchIds": [
         "saramin:방과후"
@@ -7590,7 +7727,7 @@
       "postedDate": "2026-12-08",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55780703",
       "searchIds": [
         "saramin:방과후"
@@ -7625,43 +7762,8 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816656",
-      "searchIds": [
-        "saramin:방과후"
-      ],
-      "categories": [
-        "방과후"
-      ],
-      "sources": [
-        {
-          "name": "사람인",
-          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
-        }
-      ],
-      "stale": false
-    },
-    {
-      "id": "saramin:55798055",
-      "kind": "private",
-      "provider": "saramin",
-      "company": "사단법인하울회발달장애인주간활동서비스제공기관",
-      "schoolName": "사단법인하울회발달장애인주간활동서비스제공기관",
-      "schoolId": null,
-      "title": "발달장애인 방과후 활동서비스 겨울방학특강 제공인력 모집",
-      "location": "경기 시흥시",
-      "conditions": [
-        "경력무관",
-        "학력무관",
-        "계약직",
-        "13,000 원"
-      ],
-      "deadlineText": "~ 01/04(월)",
-      "postedDate": "2026-12-09",
-      "deadlineDate": null,
-      "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798055",
       "searchIds": [
         "saramin:방과후"
       ],
@@ -7694,7 +7796,7 @@
       "postedDate": "2026-12-14",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833127",
       "searchIds": [
         "saramin:방과후"
@@ -7728,7 +7830,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55871210",
       "searchIds": [
         "saramin:방과후"
@@ -7762,7 +7864,7 @@
       "postedDate": "2026-12-17",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55871205",
       "searchIds": [
         "saramin:방과후"
@@ -7797,8 +7899,43 @@
       "postedDate": "2026-12-18",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876528",
+      "searchIds": [
+        "saramin:방과후"
+      ],
+      "categories": [
+        "방과후"
+      ],
+      "sources": [
+        {
+          "name": "사람인",
+          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "saramin:55798055",
+      "kind": "private",
+      "provider": "saramin",
+      "company": "사단법인하울회발달장애인주간활동서비스제공기관",
+      "schoolName": "사단법인하울회발달장애인주간활동서비스제공기관",
+      "schoolId": null,
+      "title": "발달장애인 방과후 활동서비스 겨울방학특강 보조인력 모집",
+      "location": "경기 시흥시",
+      "conditions": [
+        "경력무관",
+        "학력무관",
+        "계약직",
+        "13,000 원"
+      ],
+      "deadlineText": "~ 01/04(월)",
+      "postedDate": null,
+      "deadlineDate": null,
+      "startDate": null,
+      "checkedAt": "2026-12-23T12:47:51.705Z",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798055",
       "searchIds": [
         "saramin:방과후"
       ],
@@ -7832,7 +7969,7 @@
       "postedDate": "2026-11-30",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702753",
       "searchIds": [
         "saramin:방과후"
@@ -7867,7 +8004,7 @@
       "postedDate": "2026-12-07",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775319",
       "searchIds": [
         "saramin:방과후"
@@ -7902,7 +8039,7 @@
       "postedDate": "2026-12-09",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794010",
       "searchIds": [
         "saramin:방과후"
@@ -7937,7 +8074,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816704",
       "searchIds": [
         "saramin:방과후"
@@ -7972,7 +8109,7 @@
       "postedDate": "2026-12-14",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831521",
       "searchIds": [
         "saramin:방과후"
@@ -8006,7 +8143,7 @@
       "postedDate": "2026-12-16",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55857001",
       "searchIds": [
         "saramin:방과후"
@@ -8041,43 +8178,8 @@
       "postedDate": "2026-11-11",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55546911",
-      "searchIds": [
-        "saramin:방과후"
-      ],
-      "categories": [
-        "방과후"
-      ],
-      "sources": [
-        {
-          "name": "사람인",
-          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
-        }
-      ],
-      "stale": false
-    },
-    {
-      "id": "saramin:55751280",
-      "kind": "private",
-      "provider": "saramin",
-      "company": "인디큐브사회적협동조합",
-      "schoolName": "인디큐브사회적협동조합",
-      "schoolId": null,
-      "title": "발달장애인 주간 방과후 활동서비스 전담인력 모집",
-      "location": "경기 평택시",
-      "conditions": [
-        "경력무관",
-        "학력무관",
-        "정규직",
-        "280 만원"
-      ],
-      "deadlineText": "채용시",
-      "postedDate": "2026-12-04",
-      "deadlineDate": null,
-      "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55751280",
       "searchIds": [
         "saramin:방과후"
       ],
@@ -8110,7 +8212,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55855907",
       "searchIds": [
         "saramin:방과후"
@@ -8145,7 +8247,7 @@
       "postedDate": "2026-10-26",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55394949",
       "searchIds": [
         "saramin:방과후"
@@ -8179,7 +8281,7 @@
       "postedDate": "2026-10-26",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55394938",
       "searchIds": [
         "saramin:방과후"
@@ -8213,7 +8315,7 @@
       "postedDate": "2026-11-18",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55608667",
       "searchIds": [
         "saramin:방과후"
@@ -8248,7 +8350,7 @@
       "postedDate": "2026-11-30",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705134",
       "searchIds": [
         "saramin:방과후"
@@ -8282,7 +8384,7 @@
       "postedDate": "2026-12-04",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756009",
       "searchIds": [
         "saramin:방과후"
@@ -8317,7 +8419,7 @@
       "postedDate": "2026-12-08",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55788005",
       "searchIds": [
         "saramin:방과후"
@@ -8351,7 +8453,7 @@
       "postedDate": "2026-12-07",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55768619",
       "searchIds": [
         "saramin:방과후"
@@ -8385,7 +8487,7 @@
       "postedDate": "2026-11-23",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55647580",
       "searchIds": [
         "saramin:방과후"
@@ -8420,7 +8522,7 @@
       "postedDate": "2026-12-01",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55721946",
       "searchIds": [
         "saramin:방과후"
@@ -8454,7 +8556,7 @@
       "postedDate": "2026-12-07",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55772785",
       "searchIds": [
         "saramin:방과후"
@@ -8489,7 +8591,7 @@
       "postedDate": "2026-12-14",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833103",
       "searchIds": [
         "saramin:방과후"
@@ -8523,7 +8625,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55878873",
       "searchIds": [
         "saramin:방과후",
@@ -8559,7 +8661,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713670",
       "searchIds": [
         "saramin:방과후"
@@ -8593,7 +8695,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836878",
       "searchIds": [
         "saramin:방과후"
@@ -8627,7 +8729,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55795227",
       "searchIds": [
         "saramin:방과후"
@@ -8661,7 +8763,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55877817",
       "searchIds": [
         "saramin:방과후"
@@ -8695,7 +8797,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=52886584",
       "searchIds": [
         "saramin:방과후"
@@ -8729,7 +8831,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55846137",
       "searchIds": [
         "saramin:방과후"
@@ -8763,8 +8865,43 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55481535",
+      "searchIds": [
+        "saramin:방과후"
+      ],
+      "categories": [
+        "방과후"
+      ],
+      "sources": [
+        {
+          "name": "사람인",
+          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "saramin:55774665",
+      "kind": "private",
+      "provider": "saramin",
+      "company": "(사)공동육아와공동체교육",
+      "schoolName": "(사)공동육아와공동체교육",
+      "schoolId": null,
+      "title": "(사)공동육아와공동체교육 사무국에서 함께 일할 분을 모십니다.",
+      "location": "서울 종로구",
+      "conditions": [
+        "경력무관",
+        "학력무관",
+        "기간제·계약직",
+        "10,700 원"
+      ],
+      "deadlineText": "~ 01/06(수)",
+      "postedDate": null,
+      "deadlineDate": null,
+      "startDate": null,
+      "checkedAt": "2026-12-23T12:47:51.705Z",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55774665",
       "searchIds": [
         "saramin:방과후"
       ],
@@ -8797,7 +8934,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55770915",
       "searchIds": [
         "saramin:방과후"
@@ -8832,8 +8969,42 @@
       "postedDate": "2026-12-08",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55780687",
+      "searchIds": [
+        "saramin:방과후"
+      ],
+      "categories": [
+        "방과후"
+      ],
+      "sources": [
+        {
+          "name": "사람인",
+          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "saramin:55867265",
+      "kind": "private",
+      "provider": "saramin",
+      "company": "(주)하이디렉터스",
+      "schoolName": "(주)하이디렉터스",
+      "schoolId": null,
+      "title": "(주)하이디렉터스 - 엔터테인먼트 아티스트 매니저 채용",
+      "location": "서울 강남구",
+      "conditions": [
+        "신입·경력",
+        "학력무관",
+        "정규직"
+      ],
+      "deadlineText": "~ 01/16(토)",
+      "postedDate": "2026-12-17",
+      "deadlineDate": null,
+      "startDate": null,
+      "checkedAt": "2026-12-23T12:47:51.705Z",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867265",
       "searchIds": [
         "saramin:방과후"
       ],
@@ -8866,7 +9037,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755897",
       "searchIds": [
         "saramin:방과후"
@@ -8900,43 +9071,8 @@
       "postedDate": "2026-12-22",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55905105",
-      "searchIds": [
-        "saramin:방과후"
-      ],
-      "categories": [
-        "방과후"
-      ],
-      "sources": [
-        {
-          "name": "사람인",
-          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
-        }
-      ],
-      "stale": false
-    },
-    {
-      "id": "saramin:55864123",
-      "kind": "private",
-      "provider": "saramin",
-      "company": "(재)한국천주교살레시오회",
-      "schoolName": "(재)한국천주교살레시오회",
-      "schoolId": null,
-      "title": "대안교육기관 상근교사 채용 공고",
-      "location": "서울 영등포구",
-      "conditions": [
-        "경력무관",
-        "대졸↑",
-        "계약직",
-        "240 만원"
-      ],
-      "deadlineText": "17시마감",
-      "postedDate": "2026-12-17",
-      "deadlineDate": null,
-      "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864123",
       "searchIds": [
         "saramin:방과후"
       ],
@@ -8970,7 +9106,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55793744",
       "searchIds": [
         "saramin:방과후"
@@ -9004,7 +9140,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831422",
       "searchIds": [
         "saramin:방과후"
@@ -9038,7 +9174,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55730242",
       "searchIds": [
         "saramin:방과후"
@@ -9072,8 +9208,43 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55670841",
+      "searchIds": [
+        "saramin:방과후"
+      ],
+      "categories": [
+        "방과후"
+      ],
+      "sources": [
+        {
+          "name": "사람인",
+          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "saramin:55904754",
+      "kind": "private",
+      "provider": "saramin",
+      "company": "피엘에이(PLA)어학원",
+      "schoolName": "피엘에이(PLA)어학원",
+      "schoolId": null,
+      "title": "[판교 PLA어학원] 행정·상담 매니저-월270만(주5일 1~8시 근무)",
+      "location": "경기 성남시 분당구",
+      "conditions": [
+        "경력무관",
+        "초대졸↑",
+        "정규직",
+        "3,240 만원"
+      ],
+      "deadlineText": "~ 12/31(목)",
+      "postedDate": null,
+      "deadlineDate": null,
+      "startDate": null,
+      "checkedAt": "2026-12-23T12:47:51.705Z",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55904754",
       "searchIds": [
         "saramin:방과후"
       ],
@@ -9107,7 +9278,7 @@
       "postedDate": "2026-11-12",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55552275",
       "searchIds": [
         "saramin:코딩강사"
@@ -9141,7 +9312,7 @@
       "postedDate": "2026-10-28",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55416931",
       "searchIds": [
         "saramin:코딩강사"
@@ -9175,7 +9346,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55684623",
       "searchIds": [
         "saramin:코딩강사"
@@ -9209,7 +9380,7 @@
       "postedDate": "2026-11-17",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55593406",
       "searchIds": [
         "saramin:코딩강사"
@@ -9243,7 +9414,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55426210",
       "searchIds": [
         "saramin:코딩강사"
@@ -9278,7 +9449,7 @@
       "postedDate": "2026-12-16",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858543",
       "searchIds": [
         "saramin:코딩강사"
@@ -9313,7 +9484,7 @@
       "postedDate": "2026-12-03",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743263",
       "searchIds": [
         "saramin:코딩강사"
@@ -9348,7 +9519,7 @@
       "postedDate": "2026-12-17",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867765",
       "searchIds": [
         "saramin:코딩강사"
@@ -9383,7 +9554,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868557",
       "searchIds": [
         "saramin:코딩강사"
@@ -9417,7 +9588,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690967",
       "searchIds": [
         "saramin:코딩강사"
@@ -9451,7 +9622,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55428621",
       "searchIds": [
         "saramin:코딩강사"
@@ -9486,7 +9657,7 @@
       "postedDate": "2026-12-22",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55900796",
       "searchIds": [
         "saramin:코딩강사"
@@ -9520,212 +9691,8 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55895501",
-      "searchIds": [
-        "saramin:코딩강사"
-      ],
-      "categories": [
-        "코딩강사"
-      ],
-      "sources": [
-        {
-          "name": "사람인",
-          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
-        }
-      ],
-      "stale": false
-    },
-    {
-      "id": "saramin:55906833",
-      "kind": "private",
-      "provider": "saramin",
-      "company": "팀스파르타(주)",
-      "schoolName": "팀스파르타(주)",
-      "schoolId": null,
-      "title": "[KANT] 오프라인 AI 튜터 모집 (AX / LLM / PA / UXUI / DS)",
-      "location": "서울 구로구",
-      "conditions": [
-        "경력3년↑",
-        "학력무관",
-        "프리랜서"
-      ],
-      "deadlineText": "채용시",
-      "postedDate": "2026-12-22",
-      "deadlineDate": null,
-      "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55906833",
-      "searchIds": [
-        "saramin:코딩강사"
-      ],
-      "categories": [
-        "코딩강사"
-      ],
-      "sources": [
-        {
-          "name": "사람인",
-          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
-        }
-      ],
-      "stale": false
-    },
-    {
-      "id": "saramin:55906511",
-      "kind": "private",
-      "provider": "saramin",
-      "company": "(주)구름",
-      "schoolName": "(주)구름",
-      "schoolId": null,
-      "title": "(주)구름 교육운영매니저 채용",
-      "location": "경기 성남시 분당구",
-      "conditions": [
-        "경력 1~8년",
-        "학력무관",
-        "정규직"
-      ],
-      "deadlineText": "~ 01/21(목)",
-      "postedDate": "2026-12-22",
-      "deadlineDate": null,
-      "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55906511",
-      "searchIds": [
-        "saramin:코딩강사"
-      ],
-      "categories": [
-        "코딩강사"
-      ],
-      "sources": [
-        {
-          "name": "사람인",
-          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
-        }
-      ],
-      "stale": false
-    },
-    {
-      "id": "saramin:55834645",
-      "kind": "private",
-      "provider": "saramin",
-      "company": "(주)에이블런",
-      "schoolName": "(주)에이블런",
-      "schoolId": null,
-      "title": "AI 교육 콘텐츠 기획·설계 매니저",
-      "location": "서울 마포구",
-      "conditions": [
-        "경력",
-        "대졸↑",
-        "정규직"
-      ],
-      "deadlineText": "~ 01/12(화)",
-      "postedDate": null,
-      "deadlineDate": null,
-      "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834645",
-      "searchIds": [
-        "saramin:코딩강사"
-      ],
-      "categories": [
-        "코딩강사"
-      ],
-      "sources": [
-        {
-          "name": "사람인",
-          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
-        }
-      ],
-      "stale": false
-    },
-    {
-      "id": "saramin:55419424",
-      "kind": "private",
-      "provider": "saramin",
-      "company": "씨에스쉐어링(주)",
-      "schoolName": "씨에스쉐어링(주)",
-      "schoolId": null,
-      "title": "AX 본부 주니어 개발자 채용",
-      "location": "서울 강서구",
-      "conditions": [
-        "신입·경력",
-        "대졸↑",
-        "정규직"
-      ],
-      "deadlineText": "~ 12/25(금)",
-      "postedDate": null,
-      "deadlineDate": null,
-      "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55419424",
-      "searchIds": [
-        "saramin:코딩강사"
-      ],
-      "categories": [
-        "코딩강사"
-      ],
-      "sources": [
-        {
-          "name": "사람인",
-          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
-        }
-      ],
-      "stale": false
-    },
-    {
-      "id": "saramin:55385305",
-      "kind": "private",
-      "provider": "saramin",
-      "company": "(주)도슨티",
-      "schoolName": "(주)도슨티",
-      "schoolId": null,
-      "title": "업계 최고 수준 AI 개발 특기 AI-native Builder(개발자)",
-      "location": "서울 관악구",
-      "conditions": [
-        "경력무관",
-        "학력무관",
-        "정규직·계약직"
-      ],
-      "deadlineText": "상시채용",
-      "postedDate": null,
-      "deadlineDate": null,
-      "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55385305",
-      "searchIds": [
-        "saramin:코딩강사"
-      ],
-      "categories": [
-        "코딩강사"
-      ],
-      "sources": [
-        {
-          "name": "사람인",
-          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
-        }
-      ],
-      "stale": false
-    },
-    {
-      "id": "saramin:55747304",
-      "kind": "private",
-      "provider": "saramin",
-      "company": "(주)도슨티",
-      "schoolName": "(주)도슨티",
-      "schoolId": null,
-      "title": "업계 최고 수준 AI 경영지원 Builder (정부과제·급구)",
-      "location": "서울 관악구",
-      "conditions": [
-        "경력무관",
-        "고졸↑",
-        "정규직·계약직"
-      ],
-      "deadlineText": "상시채용",
-      "postedDate": "2026-12-03",
-      "deadlineDate": null,
-      "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747304",
       "searchIds": [
         "saramin:코딩강사"
       ],
@@ -9759,8 +9726,246 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55675869",
+      "searchIds": [
+        "saramin:코딩강사"
+      ],
+      "categories": [
+        "코딩강사"
+      ],
+      "sources": [
+        {
+          "name": "사람인",
+          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "saramin:55841468",
+      "kind": "private",
+      "provider": "saramin",
+      "company": "팀스파르타(주)",
+      "schoolName": "팀스파르타(주)",
+      "schoolId": null,
+      "title": "[내일배움캠프/재택근무] 뷰티 온라인 튜터 (PM/MD)",
+      "location": "서울 강남구",
+      "conditions": [
+        "경력3년↑",
+        "학력무관",
+        "프리랜서"
+      ],
+      "deadlineText": "~ 01/14(목)",
+      "postedDate": "2026-12-15",
+      "deadlineDate": null,
+      "startDate": null,
+      "checkedAt": "2026-12-23T12:47:51.705Z",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55841468",
+      "searchIds": [
+        "saramin:코딩강사"
+      ],
+      "categories": [
+        "코딩강사"
+      ],
+      "sources": [
+        {
+          "name": "사람인",
+          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "saramin:55906833",
+      "kind": "private",
+      "provider": "saramin",
+      "company": "팀스파르타(주)",
+      "schoolName": "팀스파르타(주)",
+      "schoolId": null,
+      "title": "[KANT] 오프라인 AI 튜터 모집 (AX / LLM / PA / UXUI / DS)",
+      "location": "서울 구로구",
+      "conditions": [
+        "경력3년↑",
+        "학력무관",
+        "프리랜서"
+      ],
+      "deadlineText": "채용시",
+      "postedDate": "2026-12-22",
+      "deadlineDate": null,
+      "startDate": null,
+      "checkedAt": "2026-12-23T12:47:51.705Z",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55906833",
+      "searchIds": [
+        "saramin:코딩강사"
+      ],
+      "categories": [
+        "코딩강사"
+      ],
+      "sources": [
+        {
+          "name": "사람인",
+          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "saramin:55906511",
+      "kind": "private",
+      "provider": "saramin",
+      "company": "(주)구름",
+      "schoolName": "(주)구름",
+      "schoolId": null,
+      "title": "(주)구름 교육운영매니저 채용",
+      "location": "경기 성남시 분당구",
+      "conditions": [
+        "경력 1~8년",
+        "학력무관",
+        "정규직"
+      ],
+      "deadlineText": "~ 01/21(목)",
+      "postedDate": "2026-12-22",
+      "deadlineDate": null,
+      "startDate": null,
+      "checkedAt": "2026-12-23T12:47:51.705Z",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55906511",
+      "searchIds": [
+        "saramin:코딩강사"
+      ],
+      "categories": [
+        "코딩강사"
+      ],
+      "sources": [
+        {
+          "name": "사람인",
+          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "saramin:55834645",
+      "kind": "private",
+      "provider": "saramin",
+      "company": "(주)에이블런",
+      "schoolName": "(주)에이블런",
+      "schoolId": null,
+      "title": "AI 교육 콘텐츠 기획·설계 매니저",
+      "location": "서울 마포구",
+      "conditions": [
+        "경력",
+        "대졸↑",
+        "정규직"
+      ],
+      "deadlineText": "~ 01/12(화)",
+      "postedDate": null,
+      "deadlineDate": null,
+      "startDate": null,
+      "checkedAt": "2026-12-23T12:47:51.705Z",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834645",
+      "searchIds": [
+        "saramin:코딩강사"
+      ],
+      "categories": [
+        "코딩강사"
+      ],
+      "sources": [
+        {
+          "name": "사람인",
+          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "saramin:55419424",
+      "kind": "private",
+      "provider": "saramin",
+      "company": "씨에스쉐어링(주)",
+      "schoolName": "씨에스쉐어링(주)",
+      "schoolId": null,
+      "title": "AX 본부 주니어 개발자 채용",
+      "location": "서울 강서구",
+      "conditions": [
+        "신입·경력",
+        "대졸↑",
+        "정규직"
+      ],
+      "deadlineText": "~ 12/25(금)",
+      "postedDate": null,
+      "deadlineDate": null,
+      "startDate": null,
+      "checkedAt": "2026-12-23T12:47:51.705Z",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55419424",
+      "searchIds": [
+        "saramin:코딩강사"
+      ],
+      "categories": [
+        "코딩강사"
+      ],
+      "sources": [
+        {
+          "name": "사람인",
+          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "saramin:55385305",
+      "kind": "private",
+      "provider": "saramin",
+      "company": "(주)도슨티",
+      "schoolName": "(주)도슨티",
+      "schoolId": null,
+      "title": "업계 최고 수준 AI 개발 특기 AI-native Builder(개발자)",
+      "location": "서울 관악구",
+      "conditions": [
+        "경력무관",
+        "학력무관",
+        "정규직·계약직"
+      ],
+      "deadlineText": "상시채용",
+      "postedDate": null,
+      "deadlineDate": null,
+      "startDate": null,
+      "checkedAt": "2026-12-23T12:47:51.705Z",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55385305",
+      "searchIds": [
+        "saramin:코딩강사"
+      ],
+      "categories": [
+        "코딩강사"
+      ],
+      "sources": [
+        {
+          "name": "사람인",
+          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "saramin:55747304",
+      "kind": "private",
+      "provider": "saramin",
+      "company": "(주)도슨티",
+      "schoolName": "(주)도슨티",
+      "schoolId": null,
+      "title": "업계 최고 수준 AI 경영지원 Builder (정부과제·급구)",
+      "location": "서울 관악구",
+      "conditions": [
+        "경력무관",
+        "고졸↑",
+        "정규직·계약직"
+      ],
+      "deadlineText": "상시채용",
+      "postedDate": "2026-12-03",
+      "deadlineDate": null,
+      "startDate": null,
+      "checkedAt": "2026-12-23T12:47:51.705Z",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747304",
       "searchIds": [
         "saramin:코딩강사"
       ],
@@ -9793,7 +9998,7 @@
       "postedDate": "2026-12-03",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745003",
       "searchIds": [
         "saramin:코딩강사"
@@ -9827,7 +10032,7 @@
       "postedDate": "2026-11-30",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701919",
       "searchIds": [
         "saramin:코딩강사"
@@ -9861,7 +10066,7 @@
       "postedDate": "2026-12-20",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55886900",
       "searchIds": [
         "saramin:코딩강사"
@@ -9895,7 +10100,7 @@
       "postedDate": "2026-11-17",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55595285",
       "searchIds": [
         "saramin:코딩강사"
@@ -9929,42 +10134,8 @@
       "postedDate": "2026-11-10",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55536781",
-      "searchIds": [
-        "saramin:코딩강사"
-      ],
-      "categories": [
-        "코딩강사"
-      ],
-      "sources": [
-        {
-          "name": "사람인",
-          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
-        }
-      ],
-      "stale": false
-    },
-    {
-      "id": "saramin:55841468",
-      "kind": "private",
-      "provider": "saramin",
-      "company": "팀스파르타(주)",
-      "schoolName": "팀스파르타(주)",
-      "schoolId": null,
-      "title": "[내일배움캠프/재택근무] 뷰티 온라인 튜터 (PM/MD)",
-      "location": "서울 강남구",
-      "conditions": [
-        "경력3년↑",
-        "학력무관",
-        "프리랜서"
-      ],
-      "deadlineText": "~ 01/14(목)",
-      "postedDate": "2026-12-15",
-      "deadlineDate": null,
-      "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55841468",
       "searchIds": [
         "saramin:코딩강사"
       ],
@@ -9997,7 +10168,7 @@
       "postedDate": "2026-12-13",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55826230",
       "searchIds": [
         "saramin:코딩강사"
@@ -10032,7 +10203,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835832",
       "searchIds": [
         "saramin:코딩강사"
@@ -10066,7 +10237,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55385312",
       "searchIds": [
         "saramin:코딩강사"
@@ -10100,7 +10271,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55385303",
       "searchIds": [
         "saramin:코딩강사"
@@ -10134,8 +10305,43 @@
       "postedDate": "2026-12-03",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747331",
+      "searchIds": [
+        "saramin:코딩강사"
+      ],
+      "categories": [
+        "코딩강사"
+      ],
+      "sources": [
+        {
+          "name": "사람인",
+          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "saramin:55746195",
+      "kind": "private",
+      "provider": "saramin",
+      "company": "밴스드",
+      "schoolName": "밴스드",
+      "schoolId": null,
+      "title": "[경력] 페이드 그로스 마케터 (풀퍼널 퍼포먼스 / 디지털 AE)",
+      "location": "서울 송파구",
+      "conditions": [
+        "경력1년↑",
+        "대졸↑",
+        "정규직",
+        "4,500 만원"
+      ],
+      "deadlineText": "~ 01/02(토)",
+      "postedDate": null,
+      "deadlineDate": null,
+      "startDate": null,
+      "checkedAt": "2026-12-23T12:47:51.705Z",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746195",
       "searchIds": [
         "saramin:코딩강사"
       ],
@@ -10169,7 +10375,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868940",
       "searchIds": [
         "saramin:코딩강사"
@@ -10203,7 +10409,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55837116",
       "searchIds": [
         "saramin:코딩강사"
@@ -10237,7 +10443,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55402004",
       "searchIds": [
         "saramin:코딩강사"
@@ -10272,7 +10478,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55588716",
       "searchIds": [
         "saramin:코딩강사"
@@ -10306,7 +10512,7 @@
       "postedDate": "2026-12-18",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55881742",
       "searchIds": [
         "saramin:코딩강사"
@@ -10340,7 +10546,7 @@
       "postedDate": "2026-10-28",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55414281",
       "searchIds": [
         "saramin:코딩강사"
@@ -10374,7 +10580,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869151",
       "searchIds": [
         "saramin:코딩강사"
@@ -10408,7 +10614,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55652263",
       "searchIds": [
         "saramin:코딩강사"
@@ -10443,7 +10649,7 @@
       "postedDate": "2026-12-11",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819048",
       "searchIds": [
         "saramin:코딩강사"
@@ -10478,7 +10684,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818631",
       "searchIds": [
         "saramin:코딩강사"
@@ -10513,7 +10719,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55458196",
       "searchIds": [
         "saramin:코딩강사"
@@ -10548,7 +10754,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55472781",
       "searchIds": [
         "saramin:코딩강사"
@@ -10582,7 +10788,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55419427",
       "searchIds": [
         "saramin:코딩강사"
@@ -10616,43 +10822,8 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55772729",
-      "searchIds": [
-        "saramin:코딩강사"
-      ],
-      "categories": [
-        "코딩강사"
-      ],
-      "sources": [
-        {
-          "name": "사람인",
-          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
-        }
-      ],
-      "stale": false
-    },
-    {
-      "id": "saramin:55746195",
-      "kind": "private",
-      "provider": "saramin",
-      "company": "밴스드",
-      "schoolName": "밴스드",
-      "schoolId": null,
-      "title": "[경력] 페이드 그로스 마케터 (풀퍼널 퍼포먼스 / 디지털 AE)",
-      "location": "서울 송파구",
-      "conditions": [
-        "경력1년↑",
-        "대졸↑",
-        "정규직",
-        "4,500 만원"
-      ],
-      "deadlineText": "~ 01/02(토)",
-      "postedDate": null,
-      "deadlineDate": null,
-      "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746195",
       "searchIds": [
         "saramin:코딩강사"
       ],
@@ -10686,7 +10857,7 @@
       "postedDate": "2026-11-02",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55453566",
       "searchIds": [
         "saramin:코딩강사"
@@ -10721,7 +10892,7 @@
       "postedDate": "2026-12-04",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758169",
       "searchIds": [
         "saramin:코딩강사"
@@ -10756,7 +10927,7 @@
       "postedDate": "2026-12-04",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758230",
       "searchIds": [
         "saramin:코딩강사"
@@ -10791,7 +10962,7 @@
       "postedDate": "2026-12-04",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758293",
       "searchIds": [
         "saramin:코딩강사"
@@ -10826,7 +10997,7 @@
       "postedDate": "2026-12-18",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55881331",
       "searchIds": [
         "saramin:코딩강사"
@@ -10861,7 +11032,7 @@
       "postedDate": "2026-12-13",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55826493",
       "searchIds": [
         "saramin:코딩강사"
@@ -10895,7 +11066,7 @@
       "postedDate": "2026-12-10",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804904",
       "searchIds": [
         "saramin:코딩강사"
@@ -10930,7 +11101,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55839268",
       "searchIds": [
         "saramin:코딩강사"
@@ -10964,7 +11135,7 @@
       "postedDate": "2026-12-21",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55895006",
       "searchIds": [
         "saramin:코딩강사"
@@ -10999,7 +11170,7 @@
       "postedDate": "2026-12-16",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858733",
       "searchIds": [
         "saramin:코딩강사"
@@ -11034,7 +11205,7 @@
       "postedDate": "2026-12-16",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55859206",
       "searchIds": [
         "saramin:코딩강사"
@@ -11069,7 +11240,7 @@
       "postedDate": "2026-12-16",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55859308",
       "searchIds": [
         "saramin:코딩강사"
@@ -11103,8 +11274,42 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55622730",
+      "searchIds": [
+        "saramin:코딩강사"
+      ],
+      "categories": [
+        "코딩강사"
+      ],
+      "sources": [
+        {
+          "name": "사람인",
+          "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "saramin:55735113",
+      "kind": "private",
+      "provider": "saramin",
+      "company": "(주)이지수능교육",
+      "schoolName": "(주)이지수능교육",
+      "schoolId": null,
+      "title": "전략기획실 AX 전략기획 담당자 채용",
+      "location": "서울 송파구",
+      "conditions": [
+        "경력무관",
+        "대졸↑",
+        "정규직"
+      ],
+      "deadlineText": "~ 01/31(일)",
+      "postedDate": null,
+      "deadlineDate": null,
+      "startDate": null,
+      "checkedAt": "2026-12-23T12:47:51.705Z",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55735113",
       "searchIds": [
         "saramin:코딩강사"
       ],
@@ -11138,7 +11343,7 @@
       "postedDate": "2026-11-28",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55697573",
       "searchIds": [
         "saramin:코딩강사"
@@ -11172,7 +11377,7 @@
       "postedDate": "2026-12-02",
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55730289",
       "searchIds": [
         "saramin:코딩강사"
@@ -11206,7 +11411,7 @@
       "postedDate": null,
       "deadlineDate": null,
       "startDate": null,
-      "checkedAt": "2026-12-23T05:14:50.394Z",
+      "checkedAt": "2026-12-23T12:47:51.705Z",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806991",
       "searchIds": [
         "saramin:코딩강사"
@@ -11252,7 +11457,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50394125",
@@ -11284,7 +11489,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50388929",
@@ -11316,7 +11521,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50412189",
@@ -11348,7 +11553,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50552938",
@@ -11380,7 +11585,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50411251",
@@ -11412,7 +11617,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50560280",
@@ -11444,7 +11649,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50422258",
@@ -11476,7 +11681,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50418567",
@@ -11508,7 +11713,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50573365",
@@ -11540,7 +11745,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50443951",
@@ -11572,7 +11777,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50374072",
@@ -11604,7 +11809,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50424653",
@@ -11636,7 +11841,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50583686",
@@ -11668,7 +11873,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50423372",
@@ -11700,7 +11905,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50243192",
@@ -11732,7 +11937,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50565026",
@@ -11764,7 +11969,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50513322",
@@ -11796,7 +12001,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50302435",
@@ -11828,7 +12033,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50535842",
@@ -11860,7 +12065,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50270839",
@@ -11892,7 +12097,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50564900",
@@ -11924,7 +12129,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50563168",
@@ -11956,7 +12161,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50013475",
@@ -11988,7 +12193,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50282740",
@@ -12020,7 +12225,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50572110",
@@ -12052,7 +12257,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50354072",
@@ -12084,7 +12289,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50551382",
@@ -12116,7 +12321,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50302382",
@@ -12148,7 +12353,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50466722",
@@ -12180,7 +12385,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50560354",
@@ -12212,7 +12417,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50497581",
@@ -12244,7 +12449,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50404690",
@@ -12276,7 +12481,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50559613",
@@ -12308,7 +12513,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50265714",
@@ -12340,7 +12545,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324081",
@@ -12372,7 +12577,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324079",
@@ -12404,7 +12609,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50551102",
@@ -12436,7 +12641,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50323950",
@@ -12468,7 +12673,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50565850",
@@ -12500,7 +12705,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324026",
@@ -12532,7 +12737,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50547566",
@@ -12564,7 +12769,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50571331",
@@ -12596,7 +12801,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50474132",
@@ -12628,7 +12833,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50478529",
@@ -12660,7 +12865,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324188",
@@ -12692,7 +12897,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324186",
@@ -12724,7 +12929,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324182",
@@ -12756,7 +12961,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324184",
@@ -12788,7 +12993,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324180",
@@ -12820,7 +13025,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324035",
@@ -12852,7 +13057,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50409438",
@@ -12884,7 +13089,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324172",
@@ -12916,7 +13121,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324171",
@@ -12948,7 +13153,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50323949",
@@ -12980,7 +13185,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324177",
@@ -13012,7 +13217,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324176",
@@ -13044,7 +13249,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324055",
@@ -13076,7 +13281,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324052",
@@ -13108,7 +13313,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324173",
@@ -13140,7 +13345,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50490904",
@@ -13172,7 +13377,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50490903",
@@ -13204,7 +13409,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324049",
@@ -13236,7 +13441,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324163",
@@ -13268,7 +13473,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324162",
@@ -13300,7 +13505,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50488559",
@@ -13332,7 +13537,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50488527",
@@ -13364,7 +13569,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50488489",
@@ -13396,7 +13601,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50567061",
@@ -13428,7 +13633,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50258377",
@@ -13460,7 +13665,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50368009",
@@ -13492,7 +13697,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50507564",
@@ -13524,7 +13729,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50512261",
@@ -13556,7 +13761,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50471916",
@@ -13588,7 +13793,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50571425",
@@ -13620,7 +13825,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50264104",
@@ -13652,7 +13857,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50440802",
@@ -13684,7 +13889,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50575804",
@@ -13716,7 +13921,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50507554",
@@ -13748,7 +13953,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50542210",
@@ -13780,7 +13985,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50481998",
@@ -13812,7 +14017,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50561593",
@@ -13844,7 +14049,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     }
   ],
   "scope": "서울·경기 근무지역으로 표시된 공고만 제공합니다. 전국 키워드 검색의 앞 3페이지에서 선별하며, 인천·그 밖의 지역·지역 미확인 공고는 제외합니다. 전체 공고 목록은 아닙니다."

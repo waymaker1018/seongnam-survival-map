@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T05:18:50.267Z",
-  "hitCount": 43,
+  "generatedAt": "2026-12-23T12:48:57.089Z",
+  "hitCount": 44,
   "errors": [],
   "items": [
     {
@@ -14,6 +14,18 @@
       "deadline": "2026-12-24T00:00:00+09:00",
       "title": "2027학년도 서울남부초 1인1악기 협력수업 강사 채용 공고 (기간제근로자)",
       "url": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do"
+    },
+    {
+      "id": "seoul:nbedu:11649",
+      "schoolId": "sen-7041132",
+      "schoolName": "서울백산초등학교",
+      "schoolHomepage": null,
+      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
+      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
+      "postedAt": null,
+      "deadline": "2026-12-29T00:00:00+09:00",
+      "title": "서울백산초등학교-2027학년도 초등돌봄교실 특별 프로그램 보드게임 강사 채용 공고 (시간강사)",
+      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
       "id": "seoul:nbedu:11647",
