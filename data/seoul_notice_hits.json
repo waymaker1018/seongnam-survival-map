@@ -1,44 +1,8 @@
 {
-  "generatedAt": "2026-12-22T13:08:47.340Z",
-  "hitCount": 46,
+  "generatedAt": "2026-12-23T05:18:50.267Z",
+  "hitCount": 43,
   "errors": [],
   "items": [
-    {
-      "id": "seoul:nbedu:11645",
-      "schoolId": "sen-7041126",
-      "schoolName": "서울매봉초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
-      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-22T00:00:00+09:00",
-      "title": "(매봉초)2026학년도 방과후교실(창의로봇) 대체강사 모집 공고 (기타)",
-      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
-      "id": "seoul:nbedu:11644",
-      "schoolId": "sen-7041126",
-      "schoolName": "서울매봉초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
-      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-22T00:00:00+09:00",
-      "title": "(매봉초)2027학년도 방과후교실 개인위탁 강사 모집 공고 (기타)",
-      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
-      "id": "seoul:nbedu:11643",
-      "schoolId": "sen-7041106",
-      "schoolName": "서울고척초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
-      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-22T00:00:00+09:00",
-      "title": "(고척초)2027 지역연계교육 교내혁신프로그램 강사 채용 공고",
-      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
     {
       "id": "seoul:dgedu:10375",
       "schoolId": "sen-7132086",

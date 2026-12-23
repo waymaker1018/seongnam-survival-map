@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T13:08:47.300Z",
+  "generatedAt": "2026-12-23T05:18:50.221Z",
   "service": {
     "status": "ready",
-    "checkedAt": "2026-12-22T13:08:24.368Z"
+    "checkedAt": "2026-12-23T05:15:02.234Z"
   },
   "items": {
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1967891": {
-      "checkedAt": "2026-12-22T05:59:00.567Z",
+      "checkedAt": "2026-12-23T05:16:19.228Z",
       "status": "ready",
       "files": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "https://gumsang-e.goesn.kr/gumsang-e/na/ntt/selectNttInfo.do?bbsId=10700&nttSn=1967892": {
-      "checkedAt": "2026-12-22T05:59:01.333Z",
+      "checkedAt": "2026-12-23T05:16:20.277Z",
       "status": "ready",
       "files": [
         {
@@ -28,12 +28,12 @@
       ]
     },
     "https://bulgok-e.goesn.kr/bulgok-e/na/ntt/selectNttInfo.do?bbsId=11218&nttSn=1967665": {
-      "checkedAt": "2026-12-22T13:08:40.853Z",
+      "checkedAt": "2026-12-23T05:16:20.390Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1967834": {
-      "checkedAt": "2026-12-22T05:59:02.566Z",
+      "checkedAt": "2026-12-23T05:16:20.420Z",
       "status": "ready",
       "files": [
         {
@@ -44,7 +44,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1967832": {
-      "checkedAt": "2026-12-22T05:59:02.937Z",
+      "checkedAt": "2026-12-23T05:16:21.467Z",
       "status": "ready",
       "files": [
         {
@@ -55,7 +55,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1967831": {
-      "checkedAt": "2026-12-22T05:59:03.640Z",
+      "checkedAt": "2026-12-23T05:16:21.725Z",
       "status": "ready",
       "files": [
         {
@@ -66,7 +66,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1967771": {
-      "checkedAt": "2026-12-22T05:59:03.882Z",
+      "checkedAt": "2026-12-23T05:16:22.205Z",
       "status": "ready",
       "files": [
         {
@@ -77,7 +77,7 @@
       ]
     },
     "https://naejeong-e.goesn.kr/naejeong-e/na/ntt/selectNttInfo.do?bbsId=10721&nttSn=1967576": {
-      "checkedAt": "2026-12-22T05:59:04.183Z",
+      "checkedAt": "2026-12-23T05:16:22.798Z",
       "status": "ready",
       "files": [
         {
@@ -88,7 +88,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1967637": {
-      "checkedAt": "2026-12-22T05:59:04.981Z",
+      "checkedAt": "2026-12-23T05:16:23.053Z",
       "status": "ready",
       "files": [
         {
@@ -104,7 +104,7 @@
       ]
     },
     "https://snd-e.goesn.kr/snd-e/na/ntt/selectNttInfo.do?bbsId=11619&nttSn=1967822": {
-      "checkedAt": "2026-12-22T05:59:05.043Z",
+      "checkedAt": "2026-12-23T05:16:23.367Z",
       "status": "ready",
       "files": [
         {
@@ -115,7 +115,7 @@
       ]
     },
     "https://buljung-e.goesn.kr/buljung-e/na/ntt/selectNttInfo.do?bbsId=11390&nttSn=1967827": {
-      "checkedAt": "2026-12-22T05:59:06.012Z",
+      "checkedAt": "2026-12-23T05:16:24.555Z",
       "status": "ready",
       "files": [
         {
@@ -126,7 +126,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1967582": {
-      "checkedAt": "2026-12-22T05:59:07.064Z",
+      "checkedAt": "2026-12-23T05:16:24.899Z",
       "status": "ready",
       "files": [
         {
@@ -137,7 +137,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1967368": {
-      "checkedAt": "2026-12-22T05:59:08.430Z",
+      "checkedAt": "2026-12-23T05:16:26.013Z",
       "status": "ready",
       "files": [
         {
@@ -148,7 +148,7 @@
       ]
     },
     "https://snjungang-e.goesn.kr/snjungang-e/na/ntt/selectNttInfo.do?bbsId=12583&nttSn=1967507": {
-      "checkedAt": "2026-12-22T05:59:08.456Z",
+      "checkedAt": "2026-12-23T05:16:26.175Z",
       "status": "ready",
       "files": [
         {
@@ -159,7 +159,7 @@
       ]
     },
     "https://snd-e.goesn.kr/snd-e/na/ntt/selectNttInfo.do?bbsId=11619&nttSn=1967820": {
-      "checkedAt": "2026-12-22T05:59:09.848Z",
+      "checkedAt": "2026-12-23T05:16:26.376Z",
       "status": "ready",
       "files": [
         {
@@ -170,7 +170,7 @@
       ]
     },
     "https://snys-e.goesn.kr/snys-e/na/ntt/selectNttInfo.do?bbsId=12070&nttSn=1967770": {
-      "checkedAt": "2026-12-22T05:59:11.101Z",
+      "checkedAt": "2026-12-23T05:16:27.404Z",
       "status": "ready",
       "files": [
         {
@@ -181,7 +181,7 @@
       ]
     },
     "https://baekhyeon-e.goesn.kr/baekhyeon-e/na/ntt/selectNttInfo.do?bbsId=11032&nttSn=1966942": {
-      "checkedAt": "2026-12-22T05:59:11.110Z",
+      "checkedAt": "2026-12-23T05:16:27.683Z",
       "status": "ready",
       "files": [
         {
@@ -192,22 +192,22 @@
       ]
     },
     "https://whb-e.goesn.kr/whb-e/na/ntt/selectNttInfo.do?bbsId=10450&nttSn=1967137": {
-      "checkedAt": "2026-12-22T13:08:41.241Z",
+      "checkedAt": "2026-12-23T05:16:27.884Z",
       "status": "unavailable",
       "files": []
     },
     "https://snjj-e.goesn.kr/snjj-e/na/ntt/selectNttInfo.do?bbsId=12354&nttSn=1966878": {
-      "checkedAt": "2026-12-22T13:08:41.592Z",
+      "checkedAt": "2026-12-23T05:16:28.978Z",
       "status": "unavailable",
       "files": []
     },
     "https://hmd-e.goesn.kr/hmd-e/na/ntt/selectNttInfo.do?bbsId=13306&nttSn=1966892": {
-      "checkedAt": "2026-12-22T13:08:41.620Z",
+      "checkedAt": "2026-12-23T05:16:29.272Z",
       "status": "unavailable",
       "files": []
     },
     "https://baekhyeon-e.goesn.kr/baekhyeon-e/na/ntt/selectNttInfo.do?bbsId=11032&nttSn=1966941": {
-      "checkedAt": "2026-12-22T05:59:15.134Z",
+      "checkedAt": "2026-12-23T05:16:29.676Z",
       "status": "ready",
       "files": [
         {
@@ -218,12 +218,12 @@
       ]
     },
     "https://sangtap-e.goesn.kr/sangtap-e/na/ntt/selectNttInfo.do?bbsId=19795&nttSn=1966388": {
-      "checkedAt": "2026-12-22T13:08:42.076Z",
+      "checkedAt": "2026-12-23T05:16:29.754Z",
       "status": "unavailable",
       "files": []
     },
     "https://dandae-e.goesn.kr/dandae-e/na/ntt/selectNttInfo.do?bbsId=10829&nttSn=1966282": {
-      "checkedAt": "2026-12-22T05:59:16.193Z",
+      "checkedAt": "2026-12-23T05:16:30.337Z",
       "status": "ready",
       "files": [
         {
@@ -234,7 +234,7 @@
       ]
     },
     "https://snsh-e.goesn.kr/snsh-e/na/ntt/selectNttInfo.do?bbsId=12331&nttSn=1966340": {
-      "checkedAt": "2026-12-22T05:59:16.618Z",
+      "checkedAt": "2026-12-23T05:16:30.852Z",
       "status": "ready",
       "files": [
         {
@@ -245,7 +245,7 @@
       ]
     },
     "https://snjangan-e.goesn.kr/snjangan-e/na/ntt/selectNttInfo.do?bbsId=12792&nttSn=1966523": {
-      "checkedAt": "2026-12-22T05:59:16.919Z",
+      "checkedAt": "2026-12-23T05:16:31.055Z",
       "status": "ready",
       "files": [
         {
@@ -256,12 +256,12 @@
       ]
     },
     "https://pangyo-e.goesn.kr/pangyo-e/na/ntt/selectNttInfo.do?bbsId=12112&nttSn=1966495": {
-      "checkedAt": "2026-12-22T13:08:42.143Z",
+      "checkedAt": "2026-12-23T05:16:32.157Z",
       "status": "unavailable",
       "files": []
     },
     "https://daeil-e.goesn.kr/daeil-e/na/ntt/selectNttInfo.do?bbsId=10965&nttSn=1965838": {
-      "checkedAt": "2026-12-22T05:59:18.421Z",
+      "checkedAt": "2026-12-23T05:16:32.681Z",
       "status": "ready",
       "files": [
         {
@@ -272,7 +272,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1967136": {
-      "checkedAt": "2026-12-22T05:59:18.743Z",
+      "checkedAt": "2026-12-23T05:16:32.886Z",
       "status": "ready",
       "files": [
         {
@@ -288,7 +288,7 @@
       ]
     },
     "https://tp-e.goesn.kr/tp-e/na/ntt/selectNttInfo.do?bbsId=11410&nttSn=1965959": {
-      "checkedAt": "2026-12-22T05:59:19.570Z",
+      "checkedAt": "2026-12-23T05:16:33.387Z",
       "status": "ready",
       "files": [
         {
@@ -299,7 +299,7 @@
       ]
     },
     "https://tp-e.goesn.kr/tp-e/na/ntt/selectNttInfo.do?bbsId=11410&nttSn=1965958": {
-      "checkedAt": "2026-12-22T05:59:20.438Z",
+      "checkedAt": "2026-12-23T05:16:34.386Z",
       "status": "ready",
       "files": [
         {
@@ -310,12 +310,12 @@
       ]
     },
     "https://bundang-e.goesn.kr/bundang-e/na/ntt/selectNttInfo.do?bbsId=11151&nttSn=1965489": {
-      "checkedAt": "2026-12-22T13:08:42.215Z",
+      "checkedAt": "2026-12-23T05:16:35.170Z",
       "status": "unavailable",
       "files": []
     },
     "https://tp-e.goesn.kr/tp-e/na/ntt/selectNttInfo.do?bbsId=11410&nttSn=1965974": {
-      "checkedAt": "2026-12-22T05:59:21.567Z",
+      "checkedAt": "2026-12-23T05:16:35.434Z",
       "status": "ready",
       "files": [
         {
@@ -326,7 +326,7 @@
       ]
     },
     "https://snsh-e.goesn.kr/snsh-e/na/ntt/selectNttInfo.do?bbsId=12331&nttSn=1965287": {
-      "checkedAt": "2026-12-22T05:59:22.561Z",
+      "checkedAt": "2026-12-23T05:16:36.277Z",
       "status": "ready",
       "files": [
         {
@@ -337,7 +337,7 @@
       ]
     },
     "https://hmd-e.goesn.kr/hmd-e/na/ntt/selectNttInfo.do?bbsId=13226&nttSn=1964835": {
-      "checkedAt": "2026-12-22T05:59:22.571Z",
+      "checkedAt": "2026-12-23T05:16:36.340Z",
       "status": "ready",
       "files": [
         {
@@ -348,12 +348,12 @@
       ]
     },
     "https://dandae-e.goesn.kr/dandae-e/na/ntt/selectNttInfo.do?bbsId=10926&nttSn=1964326": {
-      "checkedAt": "2026-12-22T13:08:42.774Z",
+      "checkedAt": "2026-12-23T05:16:36.889Z",
       "status": "unavailable",
       "files": []
     },
     "https://tp-e.goesn.kr/tp-e/na/ntt/selectNttInfo.do?bbsId=11410&nttSn=1965969": {
-      "checkedAt": "2026-12-22T05:59:23.837Z",
+      "checkedAt": "2026-12-23T05:16:37.963Z",
       "status": "ready",
       "files": [
         {
@@ -364,7 +364,7 @@
       ]
     },
     "https://ori-e.goesn.kr/ori-e/na/ntt/selectNttInfo.do?bbsId=13505&nttSn=1964242": {
-      "checkedAt": "2026-12-22T05:59:24.714Z",
+      "checkedAt": "2026-12-23T05:16:38.528Z",
       "status": "ready",
       "files": [
         {
@@ -380,7 +380,7 @@
       ]
     },
     "https://hwarang-e.goesn.kr/hwarang-e/na/ntt/selectNttInfo.do?bbsId=12766&nttSn=1965539": {
-      "checkedAt": "2026-12-22T05:59:24.945Z",
+      "checkedAt": "2026-12-23T05:16:38.594Z",
       "status": "ready",
       "files": [
         {
@@ -391,7 +391,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1899584": {
-      "checkedAt": "2026-12-22T05:58:56.657Z",
+      "checkedAt": "2026-12-23T05:16:15.256Z",
       "status": "ready",
       "files": [
         {
@@ -402,7 +402,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1899041": {
-      "checkedAt": "2026-12-22T05:58:55.256Z",
+      "checkedAt": "2026-12-23T05:16:13.212Z",
       "status": "ready",
       "files": [
         {
@@ -413,7 +413,7 @@
       ]
     },
     "https://npr-e.goesn.kr/npr-e/na/ntt/selectNttInfo.do?bbsId=10776&nttSn=1899721": {
-      "checkedAt": "2026-12-22T05:58:55.430Z",
+      "checkedAt": "2026-12-23T05:16:14.225Z",
       "status": "ready",
       "files": [
         {
@@ -424,7 +424,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1901501": {
-      "checkedAt": "2026-12-22T05:58:57.084Z",
+      "checkedAt": "2026-12-23T05:16:15.430Z",
       "status": "ready",
       "files": [
         {
@@ -440,7 +440,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1907610": {
-      "checkedAt": "2026-12-22T05:58:58.799Z",
+      "checkedAt": "2026-12-23T05:16:17.715Z",
       "status": "ready",
       "files": [
         {
@@ -451,7 +451,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1908379": {
-      "checkedAt": "2026-12-22T05:58:59.065Z",
+      "checkedAt": "2026-12-23T05:16:17.716Z",
       "status": "ready",
       "files": [
         {
@@ -462,7 +462,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1899470": {
-      "checkedAt": "2026-12-22T05:58:59.725Z",
+      "checkedAt": "2026-12-23T05:16:18.509Z",
       "status": "ready",
       "files": [
         {
@@ -478,7 +478,7 @@
       ]
     },
     "https://sangtap-e.goesn.kr/sangtap-e/na/ntt/selectNttInfo.do?bbsId=11618&nttSn=1902720": {
-      "checkedAt": "2026-12-22T05:58:57.091Z",
+      "checkedAt": "2026-12-23T05:16:15.864Z",
       "status": "ready",
       "files": [
         {
@@ -489,7 +489,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1909891": {
-      "checkedAt": "2026-12-22T05:59:00.145Z",
+      "checkedAt": "2026-12-23T05:16:19.052Z",
       "status": "ready",
       "files": [
         {
@@ -500,7 +500,7 @@
       ]
     },
     "https://www.goesn.kr/wang-e/na/ntt/selectNttInfo.do?bbsId=13523&nttSn=1902066": {
-      "checkedAt": "2026-12-22T05:58:57.853Z",
+      "checkedAt": "2026-12-23T05:16:16.586Z",
       "status": "ready",
       "files": [
         {
@@ -511,7 +511,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1968030": {
-      "checkedAt": "2026-12-22T05:59:25.386Z",
+      "checkedAt": "2026-12-23T05:16:39.436Z",
       "status": "ready",
       "files": [
         {
@@ -522,7 +522,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1967951": {
-      "checkedAt": "2026-12-22T05:59:26.984Z",
+      "checkedAt": "2026-12-23T05:16:40.566Z",
       "status": "ready",
       "files": [
         {
@@ -533,7 +533,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1967995": {
-      "checkedAt": "2026-12-22T05:59:27.248Z",
+      "checkedAt": "2026-12-23T05:16:41.097Z",
       "status": "ready",
       "files": [
         {
@@ -544,7 +544,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1968193": {
-      "checkedAt": "2026-12-22T05:59:27.388Z",
+      "checkedAt": "2026-12-23T05:16:41.194Z",
       "status": "ready",
       "files": [
         {
@@ -555,12 +555,12 @@
       ]
     },
     "https://yy-e.goesn.kr/yy-e/na/ntt/selectNttInfo.do?bbsId=13266&nttSn=1968391": {
-      "checkedAt": "2026-12-22T13:08:42.903Z",
+      "checkedAt": "2026-12-23T05:16:42.233Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1968390": {
-      "checkedAt": "2026-12-22T05:59:28.930Z",
+      "checkedAt": "2026-12-23T05:16:42.508Z",
       "status": "ready",
       "files": [
         {
@@ -571,7 +571,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1968373": {
-      "checkedAt": "2026-12-22T05:59:29.352Z",
+      "checkedAt": "2026-12-23T05:16:42.783Z",
       "status": "ready",
       "files": [
         {
@@ -582,7 +582,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1968408": {
-      "checkedAt": "2026-12-22T05:59:30.016Z",
+      "checkedAt": "2026-12-23T05:16:43.316Z",
       "status": "ready",
       "files": [
         {
@@ -598,7 +598,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1968463": {
-      "checkedAt": "2026-12-22T05:59:30.271Z",
+      "checkedAt": "2026-12-23T05:16:43.695Z",
       "status": "ready",
       "files": [
         {
@@ -609,7 +609,7 @@
       ]
     },
     "https://snjj-e.goesn.kr/snjj-e/na/ntt/selectNttInfo.do?bbsId=12354&nttSn=1968412": {
-      "checkedAt": "2026-12-22T05:59:30.873Z",
+      "checkedAt": "2026-12-23T05:16:44.060Z",
       "status": "ready",
       "files": [
         {
@@ -625,7 +625,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1968631": {
-      "checkedAt": "2026-12-22T05:59:31.473Z",
+      "checkedAt": "2026-12-23T05:16:44.895Z",
       "status": "ready",
       "files": [
         {
@@ -636,7 +636,7 @@
       ]
     },
     "https://tanchun-e.goesn.kr/tanchun-e/na/ntt/selectNttInfo.do?bbsId=11090&nttSn=1968633": {
-      "checkedAt": "2026-12-22T05:59:32.201Z",
+      "checkedAt": "2026-12-23T05:16:45.319Z",
       "status": "ready",
       "files": [
         {
@@ -647,7 +647,7 @@
       ]
     },
     "https://gumsang-e.goesn.kr/gumsang-e/na/ntt/selectNttInfo.do?bbsId=10700&nttSn=1968691": {
-      "checkedAt": "2026-12-22T05:59:32.810Z",
+      "checkedAt": "2026-12-23T05:16:46.174Z",
       "status": "ready",
       "files": [
         {
@@ -678,7 +678,7 @@
       ]
     },
     "https://daeil-e.goesn.kr/daeil-e/na/ntt/selectNttInfo.do?bbsId=10965&nttSn=1968806": {
-      "checkedAt": "2026-12-22T05:59:33.496Z",
+      "checkedAt": "2026-12-23T05:16:46.415Z",
       "status": "ready",
       "files": [
         {
@@ -689,7 +689,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1968803": {
-      "checkedAt": "2026-12-22T05:59:34.102Z",
+      "checkedAt": "2026-12-23T05:16:47.072Z",
       "status": "ready",
       "files": [
         {
@@ -700,7 +700,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1968760": {
-      "checkedAt": "2026-12-22T05:59:35.467Z",
+      "checkedAt": "2026-12-23T05:16:48.344Z",
       "status": "ready",
       "files": [
         {
@@ -711,7 +711,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1968785": {
-      "checkedAt": "2026-12-22T05:59:35.487Z",
+      "checkedAt": "2026-12-23T05:16:48.385Z",
       "status": "ready",
       "files": [
         {
@@ -722,7 +722,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1968661": {
-      "checkedAt": "2026-12-22T05:59:36.830Z",
+      "checkedAt": "2026-12-23T05:16:49.625Z",
       "status": "ready",
       "files": [
         {
@@ -738,7 +738,7 @@
       ]
     },
     "https://tanchun-e.goesn.kr/tanchun-e/na/ntt/selectNttInfo.do?bbsId=11090&nttSn=1968789": {
-      "checkedAt": "2026-12-22T05:59:37.150Z",
+      "checkedAt": "2026-12-23T05:16:50.201Z",
       "status": "ready",
       "files": [
         {
@@ -749,7 +749,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1968660": {
-      "checkedAt": "2026-12-22T05:59:37.597Z",
+      "checkedAt": "2026-12-23T05:16:50.949Z",
       "status": "ready",
       "files": [
         {
@@ -770,7 +770,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1968831": {
-      "checkedAt": "2026-12-22T05:59:38.643Z",
+      "checkedAt": "2026-12-23T05:16:51.461Z",
       "status": "ready",
       "files": [
         {
@@ -781,7 +781,7 @@
       ]
     },
     "https://snjangan-e.goesn.kr/snjangan-e/na/ntt/selectNttInfo.do?bbsId=12792&nttSn=1968823": {
-      "checkedAt": "2026-12-22T05:59:38.764Z",
+      "checkedAt": "2026-12-23T05:16:51.468Z",
       "status": "ready",
       "files": [
         {
@@ -792,12 +792,12 @@
       ]
     },
     "https://daeil-e.goesn.kr/daeil-e/na/ntt/selectNttInfo.do?bbsId=10945&nttSn=1968963": {
-      "checkedAt": "2026-12-22T13:08:43.101Z",
+      "checkedAt": "2026-12-23T05:16:52.967Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1968960": {
-      "checkedAt": "2026-12-22T05:59:40.365Z",
+      "checkedAt": "2026-12-23T05:16:53.427Z",
       "status": "ready",
       "files": [
         {
@@ -808,7 +808,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1969003": {
-      "checkedAt": "2026-12-22T05:59:40.997Z",
+      "checkedAt": "2026-12-23T05:16:53.667Z",
       "status": "ready",
       "files": [
         {
@@ -819,7 +819,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1968933": {
-      "checkedAt": "2026-12-22T05:59:41.494Z",
+      "checkedAt": "2026-12-23T05:16:54.153Z",
       "status": "ready",
       "files": [
         {
@@ -830,7 +830,7 @@
       ]
     },
     "https://seodang-e.goesn.kr/seodang-e/na/ntt/selectNttInfo.do?bbsId=15387&nttSn=1968992": {
-      "checkedAt": "2026-12-22T05:59:41.741Z",
+      "checkedAt": "2026-12-23T05:16:54.719Z",
       "status": "ready",
       "files": [
         {
@@ -841,7 +841,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1968895": {
-      "checkedAt": "2026-12-22T05:59:42.891Z",
+      "checkedAt": "2026-12-23T05:16:54.958Z",
       "status": "ready",
       "files": [
         {
@@ -852,7 +852,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1968907": {
-      "checkedAt": "2026-12-22T05:59:43.121Z",
+      "checkedAt": "2026-12-23T05:16:55.283Z",
       "status": "ready",
       "files": [
         {
@@ -863,22 +863,22 @@
       ]
     },
     "https://snsg-e.goesn.kr/snsg-e/na/ntt/selectNttInfo.do?bbsId=17145&nttSn=1968946": {
-      "checkedAt": "2026-12-22T13:08:43.690Z",
+      "checkedAt": "2026-12-23T05:16:56.103Z",
       "status": "unavailable",
       "files": []
     },
     "https://snji-e.goesn.kr/snji-e/na/ntt/selectNttInfo.do?bbsId=12683&nttSn=1968994": {
-      "checkedAt": "2026-12-22T13:08:43.898Z",
+      "checkedAt": "2026-12-23T05:16:56.493Z",
       "status": "unavailable",
       "files": []
     },
     "https://shinbh-e.goesn.kr/shinbh-e/na/ntt/selectNttInfo.do?bbsId=13107&nttSn=1968914": {
-      "checkedAt": "2026-12-22T13:08:44.202Z",
+      "checkedAt": "2026-12-23T05:16:56.602Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1968917": {
-      "checkedAt": "2026-12-22T05:59:45.039Z",
+      "checkedAt": "2026-12-23T05:16:57.281Z",
       "status": "ready",
       "files": [
         {
@@ -899,7 +899,7 @@
       ]
     },
     "https://wrjungang-e.goesn.kr/wrjungang-e/na/ntt/selectNttInfo.do?bbsId=10130&nttSn=1968889": {
-      "checkedAt": "2026-12-22T05:59:45.602Z",
+      "checkedAt": "2026-12-23T05:16:57.691Z",
       "status": "ready",
       "files": [
         {
@@ -910,17 +910,17 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1969114": {
-      "checkedAt": "2026-12-22T13:08:44.316Z",
+      "checkedAt": "2026-12-23T05:16:57.805Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1969116": {
-      "checkedAt": "2026-12-22T13:08:44.793Z",
+      "checkedAt": "2026-12-23T05:16:58.005Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1969281": {
-      "checkedAt": "2026-12-22T05:59:46.304Z",
+      "checkedAt": "2026-12-23T05:16:58.195Z",
       "status": "ready",
       "files": [
         {
@@ -931,7 +931,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1969287": {
-      "checkedAt": "2026-12-22T05:59:47.554Z",
+      "checkedAt": "2026-12-23T05:16:59.322Z",
       "status": "ready",
       "files": [
         {
@@ -947,17 +947,17 @@
       ]
     },
     "https://whb-e.goesn.kr/whb-e/na/ntt/selectNttInfo.do?bbsId=10456&nttSn=1969324": {
-      "checkedAt": "2026-12-22T13:08:44.891Z",
+      "checkedAt": "2026-12-23T05:16:59.505Z",
       "status": "unavailable",
       "files": []
     },
     "https://whb-e.goesn.kr/whb-e/na/ntt/selectNttInfo.do?bbsId=10450&nttSn=1969278": {
-      "checkedAt": "2026-12-22T13:08:45.251Z",
+      "checkedAt": "2026-12-23T05:17:00.177Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1969259": {
-      "checkedAt": "2026-12-22T05:59:48.695Z",
+      "checkedAt": "2026-12-23T05:17:00.388Z",
       "status": "ready",
       "files": [
         {
@@ -978,12 +978,12 @@
       ]
     },
     "https://chungsol-e.goesn.kr/chungsol-e/na/ntt/selectNttInfo.do?bbsId=20387&nttSn=1969260": {
-      "checkedAt": "2026-12-22T13:08:45.258Z",
+      "checkedAt": "2026-12-23T05:17:01.314Z",
       "status": "unavailable",
       "files": []
     },
     "https://wrjungang-e.goesn.kr/wrjungang-e/na/ntt/selectNttInfo.do?bbsId=10130&nttSn=1969295": {
-      "checkedAt": "2026-12-22T05:59:49.522Z",
+      "checkedAt": "2026-12-23T05:17:01.345Z",
       "status": "ready",
       "files": [
         {
@@ -994,12 +994,12 @@
       ]
     },
     "https://snji-e.goesn.kr/snji-e/na/ntt/selectNttInfo.do?bbsId=12683&nttSn=1969405": {
-      "checkedAt": "2026-12-22T13:08:45.358Z",
+      "checkedAt": "2026-12-23T05:17:02.346Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1969411": {
-      "checkedAt": "2026-12-22T05:59:50.853Z",
+      "checkedAt": "2026-12-23T05:17:02.626Z",
       "status": "ready",
       "files": [
         {
@@ -1010,17 +1010,17 @@
       ]
     },
     "https://naksaeng-e.goesn.kr/naksaeng-e/na/ntt/selectNttInfo.do?bbsId=18371&nttSn=1969591": {
-      "checkedAt": "2026-12-22T13:08:45.699Z",
+      "checkedAt": "2026-12-23T05:17:03.290Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1969633": {
-      "checkedAt": "2026-12-22T13:08:45.768Z",
+      "checkedAt": "2026-12-23T05:17:03.518Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1969586": {
-      "checkedAt": "2026-12-22T05:59:51.949Z",
+      "checkedAt": "2026-12-23T05:17:03.706Z",
       "status": "ready",
       "files": [
         {
@@ -1036,7 +1036,7 @@
       ]
     },
     "https://whb-e.goesn.kr/whb-e/na/ntt/selectNttInfo.do?bbsId=10373&nttSn=1969621": {
-      "checkedAt": "2026-12-22T05:59:52.216Z",
+      "checkedAt": "2026-12-23T05:17:03.899Z",
       "status": "ready",
       "files": [
         {
@@ -1052,17 +1052,17 @@
       ]
     },
     "https://pangyo-e.goesn.kr/pangyo-e/na/ntt/selectNttInfo.do?bbsId=12112&nttSn=1969556": {
-      "checkedAt": "2026-12-22T13:08:45.971Z",
+      "checkedAt": "2026-12-23T05:17:04.320Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1969539": {
-      "checkedAt": "2026-12-22T13:08:46.149Z",
+      "checkedAt": "2026-12-23T05:17:05.347Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1969780": {
-      "checkedAt": "2026-12-22T05:59:53.795Z",
+      "checkedAt": "2026-12-23T05:17:05.539Z",
       "status": "ready",
       "files": [
         {
@@ -1073,7 +1073,7 @@
       ]
     },
     "https://snys-e.goesn.kr/snys-e/na/ntt/selectNttInfo.do?bbsId=12070&nttSn=1969867": {
-      "checkedAt": "2026-12-22T05:59:54.118Z",
+      "checkedAt": "2026-12-23T05:17:05.895Z",
       "status": "ready",
       "files": [
         {
@@ -1084,7 +1084,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1969841": {
-      "checkedAt": "2026-12-22T05:59:54.375Z",
+      "checkedAt": "2026-12-23T05:17:06.193Z",
       "status": "ready",
       "files": [
         {
@@ -1095,7 +1095,7 @@
       ]
     },
     "https://snys-e.goesn.kr/snys-e/na/ntt/selectNttInfo.do?bbsId=12070&nttSn=1969864": {
-      "checkedAt": "2026-12-22T05:59:55.124Z",
+      "checkedAt": "2026-12-23T05:17:06.783Z",
       "status": "ready",
       "files": [
         {
@@ -1106,7 +1106,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1969916": {
-      "checkedAt": "2026-12-22T05:59:55.722Z",
+      "checkedAt": "2026-12-23T05:17:07.535Z",
       "status": "ready",
       "files": [
         {
@@ -1117,7 +1117,7 @@
       ]
     },
     "https://seongsu-e.goesn.kr/seongsu-e/na/ntt/selectNttInfo.do?bbsId=13092&nttSn=1969920": {
-      "checkedAt": "2026-12-22T05:59:56.292Z",
+      "checkedAt": "2026-12-23T05:17:07.910Z",
       "status": "ready",
       "files": [
         {
@@ -1128,7 +1128,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1970004": {
-      "checkedAt": "2026-12-22T05:59:57.092Z",
+      "checkedAt": "2026-12-23T05:17:08.677Z",
       "status": "ready",
       "files": [
         {
@@ -1139,7 +1139,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1969986": {
-      "checkedAt": "2026-12-22T05:59:57.243Z",
+      "checkedAt": "2026-12-23T05:17:09.070Z",
       "status": "ready",
       "files": [
         {
@@ -1150,7 +1150,7 @@
       ]
     },
     "https://buljung-e.goesn.kr/buljung-e/na/ntt/selectNttInfo.do?bbsId=11390&nttSn=1970039": {
-      "checkedAt": "2026-12-22T05:59:58.450Z",
+      "checkedAt": "2026-12-23T05:17:09.881Z",
       "status": "ready",
       "files": [
         {
@@ -1161,7 +1161,7 @@
       ]
     },
     "https://hmd-e.goesn.kr/hmd-e/na/ntt/selectNttInfo.do?bbsId=13226&nttSn=1969980": {
-      "checkedAt": "2026-12-22T05:59:58.508Z",
+      "checkedAt": "2026-12-23T05:17:10.031Z",
       "status": "ready",
       "files": [
         {
@@ -1172,7 +1172,7 @@
       ]
     },
     "https://buljung-e.goesn.kr/buljung-e/na/ntt/selectNttInfo.do?bbsId=11390&nttSn=1970038": {
-      "checkedAt": "2026-12-22T05:59:58.750Z",
+      "checkedAt": "2026-12-23T05:17:10.552Z",
       "status": "ready",
       "files": [
         {
@@ -1183,7 +1183,7 @@
       ]
     },
     "https://tp-e.goesn.kr/tp-e/na/ntt/selectNttInfo.do?bbsId=11410&nttSn=1970006": {
-      "checkedAt": "2026-12-22T06:00:00.313Z",
+      "checkedAt": "2026-12-23T05:17:11.664Z",
       "status": "ready",
       "files": [
         {
@@ -1194,7 +1194,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1970060": {
-      "checkedAt": "2026-12-22T06:00:00.392Z",
+      "checkedAt": "2026-12-23T05:17:11.799Z",
       "status": "ready",
       "files": [
         {
@@ -1205,7 +1205,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1970076": {
-      "checkedAt": "2026-12-22T06:00:00.402Z",
+      "checkedAt": "2026-12-23T05:17:12.440Z",
       "status": "ready",
       "files": [
         {
@@ -1221,7 +1221,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1970045": {
-      "checkedAt": "2026-12-22T06:00:01.740Z",
+      "checkedAt": "2026-12-23T05:17:13.076Z",
       "status": "ready",
       "files": [
         {
@@ -1232,7 +1232,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1970044": {
-      "checkedAt": "2026-12-22T06:00:02.242Z",
+      "checkedAt": "2026-12-23T05:17:13.576Z",
       "status": "ready",
       "files": [
         {
@@ -1243,7 +1243,7 @@
       ]
     },
     "https://buljung-e.goesn.kr/buljung-e/na/ntt/selectNttInfo.do?bbsId=11390&nttSn=1970058": {
-      "checkedAt": "2026-12-22T06:00:02.634Z",
+      "checkedAt": "2026-12-23T05:17:14.253Z",
       "status": "ready",
       "files": [
         {
@@ -1254,7 +1254,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1970184": {
-      "checkedAt": "2026-12-22T06:00:03.119Z",
+      "checkedAt": "2026-12-23T05:17:14.409Z",
       "status": "ready",
       "files": [
         {
@@ -1265,7 +1265,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1970099": {
-      "checkedAt": "2026-12-22T06:00:03.620Z",
+      "checkedAt": "2026-12-23T05:17:14.861Z",
       "status": "ready",
       "files": [
         {
@@ -1276,7 +1276,7 @@
       ]
     },
     "https://naejeong-e.goesn.kr/naejeong-e/na/ntt/selectNttInfo.do?bbsId=10721&nttSn=1970101": {
-      "checkedAt": "2026-12-22T06:00:04.051Z",
+      "checkedAt": "2026-12-23T05:17:15.521Z",
       "status": "ready",
       "files": [
         {
@@ -1287,7 +1287,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1970097": {
-      "checkedAt": "2026-12-22T06:00:04.718Z",
+      "checkedAt": "2026-12-23T05:17:15.542Z",
       "status": "ready",
       "files": [
         {
@@ -1298,7 +1298,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1970121": {
-      "checkedAt": "2026-12-22T06:00:05.007Z",
+      "checkedAt": "2026-12-23T05:17:15.992Z",
       "status": "ready",
       "files": [
         {
@@ -1319,7 +1319,7 @@
       ]
     },
     "https://anmal-e.goesn.kr/anmal-e/na/ntt/selectNttInfo.do?bbsId=13238&nttSn=1970103": {
-      "checkedAt": "2026-12-22T06:00:05.878Z",
+      "checkedAt": "2026-12-23T05:17:16.699Z",
       "status": "ready",
       "files": [
         {
@@ -1330,7 +1330,7 @@
       ]
     },
     "https://hwarang-e.goesn.kr/hwarang-e/na/ntt/selectNttInfo.do?bbsId=12766&nttSn=1970123": {
-      "checkedAt": "2026-12-22T06:00:05.924Z",
+      "checkedAt": "2026-12-23T05:17:17.314Z",
       "status": "ready",
       "files": [
         {
@@ -1351,17 +1351,17 @@
       ]
     },
     "https://dangchon-e.goesn.kr/dangchon-e/na/ntt/selectNttInfo.do?bbsId=10883&nttSn=1970433": {
-      "checkedAt": "2026-12-22T13:08:38.832Z",
+      "checkedAt": "2026-12-23T05:17:18.502Z",
       "status": "unavailable",
       "files": []
     },
     "https://dangchon-e.goesn.kr/dangchon-e/na/ntt/selectNttInfo.do?bbsId=10883&nttSn=1970435": {
-      "checkedAt": "2026-12-22T13:08:38.831Z",
+      "checkedAt": "2026-12-23T05:17:18.729Z",
       "status": "unavailable",
       "files": []
     },
     "https://kumi-e.goesn.kr/kumi-e/na/ntt/selectNttInfo.do?bbsId=10414&nttSn=1970476": {
-      "checkedAt": "2026-12-22T05:58:50.725Z",
+      "checkedAt": "2026-12-23T05:17:19.544Z",
       "status": "ready",
       "files": [
         {
@@ -1372,12 +1372,12 @@
       ]
     },
     "https://dangchon-e.goesn.kr/dangchon-e/na/ntt/selectNttInfo.do?bbsId=10883&nttSn=1970431": {
-      "checkedAt": "2026-12-22T13:08:39.459Z",
+      "checkedAt": "2026-12-23T05:17:19.734Z",
       "status": "unavailable",
       "files": []
     },
     "https://seodang-e.goesn.kr/seodang-e/na/ntt/selectNttInfo.do?bbsId=15387&nttSn=1970440": {
-      "checkedAt": "2026-12-22T05:58:52.652Z",
+      "checkedAt": "2026-12-23T05:17:20.116Z",
       "status": "ready",
       "files": [
         {
@@ -1393,7 +1393,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1970492": {
-      "checkedAt": "2026-12-22T06:00:07.728Z",
+      "checkedAt": "2026-12-23T05:17:20.685Z",
       "status": "ready",
       "files": [
         {
@@ -1404,12 +1404,12 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1970591": {
-      "checkedAt": "2026-12-22T13:08:46.355Z",
+      "checkedAt": "2026-12-23T05:17:21.488Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1970481": {
-      "checkedAt": "2026-12-22T06:00:08.215Z",
+      "checkedAt": "2026-12-23T05:17:22.204Z",
       "status": "ready",
       "files": [
         {
@@ -1420,7 +1420,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1970464": {
-      "checkedAt": "2026-12-22T06:00:09.078Z",
+      "checkedAt": "2026-12-23T05:17:22.327Z",
       "status": "ready",
       "files": [
         {
@@ -1431,7 +1431,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1970488": {
-      "checkedAt": "2026-12-22T06:00:09.387Z",
+      "checkedAt": "2026-12-23T05:17:22.849Z",
       "status": "ready",
       "files": [
         {
@@ -1452,7 +1452,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1970416": {
-      "checkedAt": "2026-12-22T06:00:10.052Z",
+      "checkedAt": "2026-12-23T05:17:23.643Z",
       "status": "ready",
       "files": [
         {
@@ -1468,7 +1468,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1970401": {
-      "checkedAt": "2026-12-22T06:00:10.425Z",
+      "checkedAt": "2026-12-23T05:17:23.714Z",
       "status": "ready",
       "files": [
         {
@@ -1479,12 +1479,12 @@
       ]
     },
     "https://snb-e.goesn.kr/snb-e/na/ntt/selectNttInfo.do?bbsId=10469&nttSn=1970442": {
-      "checkedAt": "2026-12-22T13:08:39.801Z",
+      "checkedAt": "2026-12-23T05:17:24.987Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1970399": {
-      "checkedAt": "2026-12-22T06:00:11.610Z",
+      "checkedAt": "2026-12-23T05:17:25.796Z",
       "status": "ready",
       "files": [
         {
@@ -1500,7 +1500,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1970397": {
-      "checkedAt": "2026-12-22T06:00:12.169Z",
+      "checkedAt": "2026-12-23T05:17:26.082Z",
       "status": "ready",
       "files": [
         {
@@ -1516,22 +1516,22 @@
       ]
     },
     "https://snsg-e.goesn.kr/snsg-e/na/ntt/selectNttInfo.do?bbsId=21137&nttSn=1970489": {
-      "checkedAt": "2026-12-22T13:08:40.254Z",
+      "checkedAt": "2026-12-23T05:17:26.224Z",
       "status": "unavailable",
       "files": []
     },
     "https://sn-e.goesn.kr/sn-e/na/ntt/selectNttInfo.do?bbsId=12997&nttSn=1970586": {
-      "checkedAt": "2026-12-22T13:08:40.698Z",
+      "checkedAt": "2026-12-23T05:17:27.245Z",
       "status": "unavailable",
       "files": []
     },
     "https://whb-e.goesn.kr/whb-e/na/ntt/selectNttInfo.do?bbsId=10450&nttSn=1970589": {
-      "checkedAt": "2026-12-22T13:08:40.754Z",
+      "checkedAt": "2026-12-23T05:17:27.924Z",
       "status": "unavailable",
       "files": []
     },
     "https://whb-e.goesn.kr/whb-e/na/ntt/selectNttInfo.do?bbsId=10373&nttSn=1970587": {
-      "checkedAt": "2026-12-22T05:58:54.598Z",
+      "checkedAt": "2026-12-23T05:17:28.076Z",
       "status": "ready",
       "files": [
         {
@@ -1547,12 +1547,12 @@
       ]
     },
     "https://bokjeong-e.goesn.kr/bokjeong-e/na/ntt/selectNttInfo.do?bbsId=11334&nttSn=1970692": {
-      "checkedAt": "2026-12-22T13:08:39.773Z",
+      "checkedAt": "2026-12-23T05:17:28.362Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1970656": {
-      "checkedAt": "2026-12-22T06:00:12.340Z",
+      "checkedAt": "2026-12-23T05:17:29.001Z",
       "status": "ready",
       "files": [
         {
@@ -1573,7 +1573,7 @@
       ]
     },
     "https://naejeong-e.goesn.kr/naejeong-e/na/ntt/selectNttInfo.do?bbsId=10721&nttSn=1970715": {
-      "checkedAt": "2026-12-22T05:58:36.845Z",
+      "checkedAt": "2026-12-23T05:16:09.441Z",
       "status": "ready",
       "files": [
         {
@@ -1584,7 +1584,7 @@
       ]
     },
     "https://daeha-e.goesn.kr/daeha-e/na/ntt/selectNttInfo.do?bbsId=11001&nttSn=1971018": {
-      "checkedAt": "2026-12-22T05:58:39.657Z",
+      "checkedAt": "2026-12-23T05:16:10.023Z",
       "status": "ready",
       "files": [
         {
@@ -1595,7 +1595,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1971009": {
-      "checkedAt": "2026-12-22T06:00:13.736Z",
+      "checkedAt": "2026-12-23T05:17:29.418Z",
       "status": "ready",
       "files": [
         {
@@ -1606,7 +1606,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1971017": {
-      "checkedAt": "2026-12-22T06:00:14.273Z",
+      "checkedAt": "2026-12-23T05:17:30.396Z",
       "status": "ready",
       "files": [
         {
@@ -1617,7 +1617,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1970824": {
-      "checkedAt": "2026-12-22T06:00:14.995Z",
+      "checkedAt": "2026-12-23T05:17:30.678Z",
       "status": "ready",
       "files": [
         {
@@ -1628,7 +1628,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1970770": {
-      "checkedAt": "2026-12-22T06:00:15.483Z",
+      "checkedAt": "2026-12-23T05:17:31.668Z",
       "status": "ready",
       "files": [
         {
@@ -1639,7 +1639,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1970970": {
-      "checkedAt": "2026-12-22T06:00:15.859Z",
+      "checkedAt": "2026-12-23T05:17:31.862Z",
       "status": "ready",
       "files": [
         {
@@ -1650,7 +1650,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1970745": {
-      "checkedAt": "2026-12-22T06:00:16.191Z",
+      "checkedAt": "2026-12-23T05:17:32.020Z",
       "status": "ready",
       "files": [
         {
@@ -1661,7 +1661,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1970713": {
-      "checkedAt": "2026-12-22T06:00:16.687Z",
+      "checkedAt": "2026-12-23T05:17:33.160Z",
       "status": "ready",
       "files": [
         {
@@ -1672,7 +1672,7 @@
       ]
     },
     "https://snsonghyeon-e.goesn.kr/snsonghyeon-e/na/ntt/selectNttInfo.do?bbsId=11987&nttSn=1970835": {
-      "checkedAt": "2026-12-22T05:58:40.748Z",
+      "checkedAt": "2026-12-23T05:16:10.276Z",
       "status": "ready",
       "files": [
         {
@@ -1683,12 +1683,12 @@
       ]
     },
     "https://whb-e.goesn.kr/whb-e/na/ntt/selectNttInfo.do?bbsId=10456&nttSn=1970720": {
-      "checkedAt": "2026-12-22T13:08:38.141Z",
+      "checkedAt": "2026-12-23T05:16:12.223Z",
       "status": "unavailable",
       "files": []
     },
     "https://hwarang-e.goesn.kr/hwarang-e/na/ntt/selectNttInfo.do?bbsId=12766&nttSn=1970968": {
-      "checkedAt": "2026-12-22T05:58:41.573Z",
+      "checkedAt": "2026-12-23T05:16:11.228Z",
       "status": "ready",
       "files": [
         {
@@ -1699,12 +1699,12 @@
       ]
     },
     "https://pangyo-e.goesn.kr/pangyo-e/na/ntt/selectNttInfo.do?bbsId=11970&nttSn=1970972": {
-      "checkedAt": "2026-12-22T13:08:38.517Z",
+      "checkedAt": "2026-12-23T05:16:13.142Z",
       "status": "unavailable",
       "files": []
     },
     "https://yatap-e.goesn.kr/yatap-e/na/ntt/selectNttInfo.do?bbsId=13215&nttSn=1970989": {
-      "checkedAt": "2026-12-22T05:58:46.632Z",
+      "checkedAt": "2026-12-23T05:16:12.017Z",
       "status": "ready",
       "files": [
         {
@@ -1725,7 +1725,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1971167": {
-      "checkedAt": "2026-12-22T06:00:17.388Z",
+      "checkedAt": "2026-12-23T05:17:33.864Z",
       "status": "ready",
       "files": [
         {
@@ -1736,7 +1736,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1971154": {
-      "checkedAt": "2026-12-22T06:00:17.833Z",
+      "checkedAt": "2026-12-23T05:17:33.864Z",
       "status": "ready",
       "files": [
         {
@@ -1747,12 +1747,12 @@
       ]
     },
     "https://wrjungang-e.goesn.kr/wrjungang-e/na/ntt/selectNttInfo.do?bbsId=10183&nttSn=1971219": {
-      "checkedAt": "2026-12-22T13:08:37.908Z",
+      "checkedAt": "2026-12-23T05:16:08.766Z",
       "status": "unavailable",
       "files": []
     },
     "https://sn-e.goesn.kr/sn-e/na/ntt/selectNttInfo.do?bbsId=12839&nttSn=1971231": {
-      "checkedAt": "2026-12-22T05:58:35.146Z",
+      "checkedAt": "2026-12-23T05:16:07.547Z",
       "status": "ready",
       "files": [
         {
@@ -1763,7 +1763,7 @@
       ]
     },
     "https://anmal-e.goesn.kr/anmal-e/na/ntt/selectNttInfo.do?bbsId=13238&nttSn=1971147": {
-      "checkedAt": "2026-12-22T05:58:35.903Z",
+      "checkedAt": "2026-12-23T05:16:08.243Z",
       "status": "ready",
       "files": [
         {
@@ -1774,7 +1774,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1971584": {
-      "checkedAt": "2026-12-22T06:00:18.435Z",
+      "checkedAt": "2026-12-23T05:17:34.712Z",
       "status": "ready",
       "files": [
         {
@@ -1785,7 +1785,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1971585": {
-      "checkedAt": "2026-12-22T06:00:18.761Z",
+      "checkedAt": "2026-12-23T05:17:35.174Z",
       "status": "ready",
       "files": [
         {
@@ -1796,12 +1796,12 @@
       ]
     },
     "https://snsj-e.goesn.kr/snsj-e/na/ntt/selectNttInfo.do?bbsId=12175&nttSn=1971621": {
-      "checkedAt": "2026-12-22T13:08:46.453Z",
+      "checkedAt": "2026-12-23T05:17:36.114Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1971559": {
-      "checkedAt": "2026-12-22T06:00:19.993Z",
+      "checkedAt": "2026-12-23T05:17:36.183Z",
       "status": "ready",
       "files": [
         {
@@ -1812,7 +1812,7 @@
       ]
     },
     "https://dolma-e.goesn.kr/dolma-e/na/ntt/selectNttInfo.do?bbsId=11024&nttSn=1971561": {
-      "checkedAt": "2026-12-22T05:58:33.453Z",
+      "checkedAt": "2026-12-23T05:16:05.715Z",
       "status": "ready",
       "files": [
         {
@@ -1823,7 +1823,7 @@
       ]
     },
     "https://snjungang-e.goesn.kr/snjungang-e/na/ntt/selectNttInfo.do?bbsId=12583&nttSn=1971505": {
-      "checkedAt": "2026-12-22T05:58:34.530Z",
+      "checkedAt": "2026-12-23T05:16:06.627Z",
       "status": "ready",
       "files": [
         {
@@ -1834,7 +1834,7 @@
       ]
     },
     "https://snjungang-e.goesn.kr/snjungang-e/na/ntt/selectNttInfo.do?bbsId=12583&nttSn=1971508": {
-      "checkedAt": "2026-12-22T05:58:34.255Z",
+      "checkedAt": "2026-12-23T05:16:06.617Z",
       "status": "ready",
       "files": [
         {
@@ -1845,7 +1845,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1972020": {
-      "checkedAt": "2026-12-22T06:00:20.109Z",
+      "checkedAt": "2026-12-23T05:17:36.607Z",
       "status": "ready",
       "files": [
         {
@@ -1856,7 +1856,7 @@
       ]
     },
     "https://dannam-e.goesn.kr/dannam-e/na/ntt/selectNttInfo.do?bbsId=10069&nttSn=1971861": {
-      "checkedAt": "2026-12-22T05:58:31.666Z",
+      "checkedAt": "2026-12-23T05:16:03.901Z",
       "status": "ready",
       "files": [
         {
@@ -1867,7 +1867,7 @@
       ]
     },
     "https://dannam-e.goesn.kr/dannam-e/na/ntt/selectNttInfo.do?bbsId=10069&nttSn=1971862": {
-      "checkedAt": "2026-12-22T05:58:31.487Z",
+      "checkedAt": "2026-12-23T05:16:03.736Z",
       "status": "ready",
       "files": [
         {
@@ -1878,7 +1878,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1971867": {
-      "checkedAt": "2026-12-22T06:00:21.190Z",
+      "checkedAt": "2026-12-23T05:17:37.395Z",
       "status": "ready",
       "files": [
         {
@@ -1889,7 +1889,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1971858": {
-      "checkedAt": "2026-12-22T06:00:21.292Z",
+      "checkedAt": "2026-12-23T05:17:37.701Z",
       "status": "ready",
       "files": [
         {
@@ -1900,7 +1900,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1971935": {
-      "checkedAt": "2026-12-22T06:00:22.561Z",
+      "checkedAt": "2026-12-23T05:17:38.460Z",
       "status": "ready",
       "files": [
         {
@@ -1911,7 +1911,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1971850": {
-      "checkedAt": "2026-12-22T06:00:22.631Z",
+      "checkedAt": "2026-12-23T05:17:38.731Z",
       "status": "ready",
       "files": [
         {
@@ -1922,7 +1922,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1971848": {
-      "checkedAt": "2026-12-22T06:00:23.909Z",
+      "checkedAt": "2026-12-23T05:17:39.023Z",
       "status": "ready",
       "files": [
         {
@@ -1933,7 +1933,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1971931": {
-      "checkedAt": "2026-12-22T06:00:23.972Z",
+      "checkedAt": "2026-12-23T05:17:39.792Z",
       "status": "ready",
       "files": [
         {
@@ -1949,17 +1949,17 @@
       ]
     },
     "https://whb-e.goesn.kr/whb-e/na/ntt/selectNttInfo.do?bbsId=10456&nttSn=1971934": {
-      "checkedAt": "2026-12-22T13:08:37.393Z",
+      "checkedAt": "2026-12-23T05:16:05.540Z",
       "status": "unavailable",
       "files": []
     },
     "https://imae-e.goesn.kr/imae-e/na/ntt/selectNttInfo.do?bbsId=13578&nttSn=1971932": {
-      "checkedAt": "2026-12-22T13:08:37.902Z",
+      "checkedAt": "2026-12-23T05:16:05.545Z",
       "status": "unavailable",
       "files": []
     },
     "https://snys-e.goesn.kr/snys-e/na/ntt/selectNttInfo.do?bbsId=12070&nttSn=1972019": {
-      "checkedAt": "2026-12-22T05:58:32.145Z",
+      "checkedAt": "2026-12-23T05:16:04.411Z",
       "status": "ready",
       "files": [
         {
@@ -1970,7 +1970,7 @@
       ]
     },
     "https://bundang-e.goesn.kr/bundang-e/na/ntt/selectNttInfo.do?bbsId=11151&nttSn=1972157": {
-      "checkedAt": "2026-12-22T05:58:25.122Z",
+      "checkedAt": "2026-12-23T05:15:57.423Z",
       "status": "ready",
       "files": [
         {
@@ -1981,7 +1981,7 @@
       ]
     },
     "https://baekhyeon-e.goesn.kr/baekhyeon-e/na/ntt/selectNttInfo.do?bbsId=11032&nttSn=1972423": {
-      "checkedAt": "2026-12-22T05:58:25.047Z",
+      "checkedAt": "2026-12-23T05:15:57.401Z",
       "status": "ready",
       "files": [
         {
@@ -1992,7 +1992,7 @@
       ]
     },
     "https://geumbit-e.goesn.kr/geumbit-e/na/ntt/selectNttInfo.do?bbsId=10530&nttSn=1972329": {
-      "checkedAt": "2026-12-22T05:58:24.920Z",
+      "checkedAt": "2026-12-23T05:15:56.999Z",
       "status": "ready",
       "files": [
         {
@@ -2003,12 +2003,12 @@
       ]
     },
     "https://sangwon-e.goesn.kr/sangwon-e/na/ntt/selectNttInfo.do?bbsId=11572&nttSn=1972293": {
-      "checkedAt": "2026-12-22T13:08:36.245Z",
+      "checkedAt": "2026-12-23T05:15:59.173Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1972534": {
-      "checkedAt": "2026-12-22T06:00:25.248Z",
+      "checkedAt": "2026-12-23T05:17:40.054Z",
       "status": "ready",
       "files": [
         {
@@ -2019,7 +2019,7 @@
       ]
     },
     "https://bundang-e.goesn.kr/bundang-e/na/ntt/selectNttInfo.do?bbsId=11151&nttSn=1972156": {
-      "checkedAt": "2026-12-22T05:58:26.951Z",
+      "checkedAt": "2026-12-23T05:15:59.046Z",
       "status": "ready",
       "files": [
         {
@@ -2030,7 +2030,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1972344": {
-      "checkedAt": "2026-12-22T06:00:26.059Z",
+      "checkedAt": "2026-12-23T05:17:40.367Z",
       "status": "ready",
       "files": [
         {
@@ -2041,7 +2041,7 @@
       ]
     },
     "https://sangwon-e.goesn.kr/sangwon-e/na/ntt/selectNttInfo.do?bbsId=11555&nttSn=1972290": {
-      "checkedAt": "2026-12-22T05:58:26.985Z",
+      "checkedAt": "2026-12-23T05:15:59.068Z",
       "status": "ready",
       "files": [
         {
@@ -2052,7 +2052,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1972335": {
-      "checkedAt": "2026-12-22T06:00:26.615Z",
+      "checkedAt": "2026-12-23T05:17:41.388Z",
       "status": "ready",
       "files": [
         {
@@ -2063,7 +2063,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1972325": {
-      "checkedAt": "2026-12-22T06:00:27.204Z",
+      "checkedAt": "2026-12-23T05:17:41.687Z",
       "status": "ready",
       "files": [
         {
@@ -2074,7 +2074,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1972527": {
-      "checkedAt": "2026-12-22T06:00:27.794Z",
+      "checkedAt": "2026-12-23T05:17:41.782Z",
       "status": "ready",
       "files": [
         {
@@ -2085,12 +2085,12 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1972307": {
-      "checkedAt": "2026-12-22T13:08:46.468Z",
+      "checkedAt": "2026-12-23T05:17:42.752Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1972287": {
-      "checkedAt": "2026-12-22T06:00:28.772Z",
+      "checkedAt": "2026-12-23T05:17:42.899Z",
       "status": "ready",
       "files": [
         {
@@ -2101,7 +2101,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1972298": {
-      "checkedAt": "2026-12-22T06:00:29.139Z",
+      "checkedAt": "2026-12-23T05:17:42.945Z",
       "status": "ready",
       "files": [
         {
@@ -2112,7 +2112,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1972200": {
-      "checkedAt": "2026-12-22T06:00:29.956Z",
+      "checkedAt": "2026-12-23T05:17:43.334Z",
       "status": "ready",
       "files": [
         {
@@ -2123,7 +2123,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1972182": {
-      "checkedAt": "2026-12-22T06:00:30.480Z",
+      "checkedAt": "2026-12-23T05:17:44.017Z",
       "status": "ready",
       "files": [
         {
@@ -2134,7 +2134,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1972154": {
-      "checkedAt": "2026-12-22T06:00:31.154Z",
+      "checkedAt": "2026-12-23T05:17:44.226Z",
       "status": "ready",
       "files": [
         {
@@ -2145,7 +2145,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1972153": {
-      "checkedAt": "2026-12-22T06:00:31.651Z",
+      "checkedAt": "2026-12-23T05:17:44.603Z",
       "status": "ready",
       "files": [
         {
@@ -2156,12 +2156,12 @@
       ]
     },
     "https://snsg-e.goesn.kr/snsg-e/na/ntt/selectNttInfo.do?bbsId=17145&nttSn=1972580": {
-      "checkedAt": "2026-12-22T13:08:36.335Z",
+      "checkedAt": "2026-12-23T05:16:00.145Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1972205": {
-      "checkedAt": "2026-12-22T06:00:32.327Z",
+      "checkedAt": "2026-12-23T05:17:45.173Z",
       "status": "ready",
       "files": [
         {
@@ -2172,7 +2172,7 @@
       ]
     },
     "https://snys-e.goesn.kr/snys-e/na/ntt/selectNttInfo.do?bbsId=12070&nttSn=1972538": {
-      "checkedAt": "2026-12-22T05:58:28.473Z",
+      "checkedAt": "2026-12-23T05:16:00.357Z",
       "status": "ready",
       "files": [
         {
@@ -2183,17 +2183,17 @@
       ]
     },
     "https://pangyodaejang-e.goesn.kr/pangyodaejang-e/na/ntt/selectNttInfo.do?bbsId=11714&nttSn=1972203": {
-      "checkedAt": "2026-12-22T13:08:36.537Z",
+      "checkedAt": "2026-12-23T05:16:02.160Z",
       "status": "unavailable",
       "files": []
     },
     "https://pangyodaejang-e.goesn.kr/pangyodaejang-e/na/ntt/selectNttInfo.do?bbsId=20817&nttSn=1972338": {
-      "checkedAt": "2026-12-22T13:08:37.065Z",
+      "checkedAt": "2026-12-23T05:16:02.670Z",
       "status": "unavailable",
       "files": []
     },
     "https://snys-e.goesn.kr/snys-e/na/ntt/selectNttInfo.do?bbsId=12070&nttSn=1972537": {
-      "checkedAt": "2026-12-22T05:58:28.830Z",
+      "checkedAt": "2026-12-23T05:16:00.881Z",
       "status": "ready",
       "files": [
         {
@@ -2204,12 +2204,12 @@
       ]
     },
     "https://hmd-e.goesn.kr/hmd-e/na/ntt/selectNttInfo.do?bbsId=13307&nttSn=1972294": {
-      "checkedAt": "2026-12-22T13:08:37.157Z",
+      "checkedAt": "2026-12-23T05:16:03.240Z",
       "status": "unavailable",
       "files": []
     },
     "https://snjungang-e.goesn.kr/snjungang-e/na/ntt/selectNttInfo.do?bbsId=12583&nttSn=1972198": {
-      "checkedAt": "2026-12-22T05:58:29.138Z",
+      "checkedAt": "2026-12-23T05:16:01.386Z",
       "status": "ready",
       "files": [
         {
@@ -2220,7 +2220,7 @@
       ]
     },
     "https://npr-e.goesn.kr/npr-e/na/ntt/selectNttInfo.do?bbsId=10776&nttSn=1973196": {
-      "checkedAt": "2026-12-22T05:58:18.361Z",
+      "checkedAt": "2026-12-23T05:15:49.973Z",
       "status": "ready",
       "files": [
         {
@@ -2231,7 +2231,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1973019": {
-      "checkedAt": "2026-12-22T06:00:32.828Z",
+      "checkedAt": "2026-12-23T05:17:45.440Z",
       "status": "ready",
       "files": [
         {
@@ -2242,7 +2242,7 @@
       ]
     },
     "https://sanun-e.goesn.kr/sanun-e/na/ntt/selectNttInfo.do?bbsId=11368&nttSn=1972926": {
-      "checkedAt": "2026-12-22T05:58:20.190Z",
+      "checkedAt": "2026-12-23T05:15:51.896Z",
       "status": "ready",
       "files": [
         {
@@ -2253,7 +2253,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1972948": {
-      "checkedAt": "2026-12-22T06:00:34.184Z",
+      "checkedAt": "2026-12-23T05:17:45.716Z",
       "status": "ready",
       "files": [
         {
@@ -2264,18 +2264,12 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1972937": {
-      "checkedAt": "2026-12-22T06:00:34.349Z",
-      "status": "ready",
-      "files": [
-        {
-          "name": "2027학년도 돌봄교실 특기적성강사 채용공고(산운초).hwp",
-          "previewUrl": "https://ub01.viewstory.net/external/resources/upload/goesn/convert/2026/12/01/hwpb788b95b-19e0-487f-b462-3056448205d7.html/hwpb788b95b-19e0-487f-b462-3056448205d7.html",
-          "downloadUrl": "https://www.goesn.kr/upload/goesn/na/bbs_17872/2026/12/bc887ae6-98a9-4814-b042-93e5fa9c3a5f.hwp"
-        }
-      ]
+      "checkedAt": "2026-12-23T05:17:46.963Z",
+      "status": "failed",
+      "files": []
     },
     "https://bokjeong-e.goesn.kr/bokjeong-e/na/ntt/selectNttInfo.do?bbsId=11211&nttSn=1972786": {
-      "checkedAt": "2026-12-22T05:58:18.365Z",
+      "checkedAt": "2026-12-23T05:15:51.210Z",
       "status": "ready",
       "files": [
         {
@@ -2286,29 +2280,17 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1972917": {
-      "checkedAt": "2026-12-22T06:00:35.551Z",
-      "status": "ready",
-      "files": [
-        {
-          "name": "2027학년도 방과후 돌봄 개인위탁 외부강사 공고문.hwp",
-          "previewUrl": "https://ub01.viewstory.net/external/resources/upload/goesn/convert/2026/12/01/hwpe02a09d8-24d2-4182-95ca-6e62835c5a0f.html/hwpe02a09d8-24d2-4182-95ca-6e62835c5a0f.html",
-          "downloadUrl": "https://www.goesn.kr/upload/goesn/na/bbs_17872/2026/12/8d4a5437-4211-405f-ae1a-94b77bd9f87c.hwp"
-        }
-      ]
+      "checkedAt": "2026-12-23T05:17:47.020Z",
+      "status": "failed",
+      "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1972803": {
-      "checkedAt": "2026-12-22T06:00:35.633Z",
-      "status": "ready",
-      "files": [
-        {
-          "name": "2027학년 방과후돌봄 강사 선정 공고(수진초).hwp",
-          "previewUrl": "https://ub01.viewstory.net/external/resources/upload/goesn/convert/2026/12/01/hwp8d326de8-e5dd-43b5-8923-2b69b32158db.html/hwp8d326de8-e5dd-43b5-8923-2b69b32158db.html",
-          "downloadUrl": "https://www.goesn.kr/upload/goesn/na/bbs_17872/2026/12/14ab498c-853e-417d-835d-9fd5cbd35bcc.hwp"
-        }
-      ]
+      "checkedAt": "2026-12-23T05:17:47.032Z",
+      "status": "failed",
+      "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1972765": {
-      "checkedAt": "2026-12-22T06:00:36.908Z",
+      "checkedAt": "2026-12-23T05:18:11.964Z",
       "status": "ready",
       "files": [
         {
@@ -2319,7 +2301,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1972797": {
-      "checkedAt": "2026-12-22T06:00:37.055Z",
+      "checkedAt": "2026-12-23T05:18:12.021Z",
       "status": "ready",
       "files": [
         {
@@ -2330,7 +2312,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1972749": {
-      "checkedAt": "2026-12-22T06:00:38.453Z",
+      "checkedAt": "2026-12-23T05:18:12.033Z",
       "status": "ready",
       "files": [
         {
@@ -2341,17 +2323,17 @@
       ]
     },
     "https://snms-e.goesn.kr/snms-e/na/ntt/selectNttInfo.do?bbsId=11788&nttSn=1972755": {
-      "checkedAt": "2026-12-22T13:08:35.267Z",
+      "checkedAt": "2026-12-23T05:15:53.146Z",
       "status": "unavailable",
       "files": []
     },
     "https://sn-e.goesn.kr/sn-e/na/ntt/selectNttInfo.do?bbsId=20386&nttSn=1972810": {
-      "checkedAt": "2026-12-22T13:08:35.338Z",
+      "checkedAt": "2026-12-23T05:15:54.434Z",
       "status": "unavailable",
       "files": []
     },
     "https://sn-e.goesn.kr/sn-e/na/ntt/selectNttInfo.do?bbsId=12839&nttSn=1972809": {
-      "checkedAt": "2026-12-22T05:58:22.215Z",
+      "checkedAt": "2026-12-23T05:15:53.776Z",
       "status": "ready",
       "files": [
         {
@@ -2362,7 +2344,7 @@
       ]
     },
     "https://yatap-e.goesn.kr/yatap-e/na/ntt/selectNttInfo.do?bbsId=13215&nttSn=1972929": {
-      "checkedAt": "2026-12-22T05:58:23.250Z",
+      "checkedAt": "2026-12-23T05:15:55.585Z",
       "status": "ready",
       "files": [
         {
@@ -2373,7 +2355,7 @@
       ]
     },
     "https://seongnamseo-e.goesn.kr/seongnamseo-e/na/ntt/selectNttInfo.do?bbsId=11828&nttSn=1973051": {
-      "checkedAt": "2026-12-22T05:58:21.154Z",
+      "checkedAt": "2026-12-23T05:15:53.638Z",
       "status": "ready",
       "files": [
         {
@@ -2384,12 +2366,12 @@
       ]
     },
     "https://hatap-e.goesn.kr/hatap-e/na/ntt/selectNttInfo.do?bbsId=12581&nttSn=1972766": {
-      "checkedAt": "2026-12-22T13:08:35.485Z",
+      "checkedAt": "2026-12-23T05:15:55.613Z",
       "status": "unavailable",
       "files": []
     },
     "https://sujin-e.goesn.kr/sujin-e/na/ntt/selectNttInfo.do?bbsId=13018&nttSn=1972791": {
-      "checkedAt": "2026-12-22T05:58:23.215Z",
+      "checkedAt": "2026-12-23T05:15:55.574Z",
       "status": "ready",
       "files": [
         {
@@ -2400,7 +2382,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1973223": {
-      "checkedAt": "2026-12-22T06:00:39.090Z",
+      "checkedAt": "2026-12-23T05:18:13.946Z",
       "status": "ready",
       "files": [
         {
@@ -2416,12 +2398,12 @@
       ]
     },
     "https://uj-e.goesn.kr/uj-e/na/ntt/selectNttInfo.do?bbsId=13574&nttSn=1973240": {
-      "checkedAt": "2026-12-22T13:08:34.807Z",
+      "checkedAt": "2026-12-23T05:15:49.317Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1973226": {
-      "checkedAt": "2026-12-22T06:00:44.200Z",
+      "checkedAt": "2026-12-23T05:18:14.148Z",
       "status": "ready",
       "files": [
         {
@@ -2437,12 +2419,12 @@
       ]
     },
     "https://bulgok-e.goesn.kr/bulgok-e/na/ntt/selectNttInfo.do?bbsId=11218&nttSn=1973314": {
-      "checkedAt": "2026-12-22T13:08:34.555Z",
+      "checkedAt": "2026-12-23T05:15:48.308Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1973503": {
-      "checkedAt": "2026-12-22T06:00:57.304Z",
+      "checkedAt": "2026-12-23T05:18:14.604Z",
       "status": "ready",
       "files": [
         {
@@ -2458,7 +2440,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1973431": {
-      "checkedAt": "2026-12-22T06:00:58.048Z",
+      "checkedAt": "2026-12-23T05:18:16.444Z",
       "status": "ready",
       "files": [
         {
@@ -2474,7 +2456,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1973401": {
-      "checkedAt": "2026-12-22T06:00:58.086Z",
+      "checkedAt": "2026-12-23T05:18:16.588Z",
       "status": "ready",
       "files": [
         {
@@ -2485,7 +2467,7 @@
       ]
     },
     "https://daeil-e.goesn.kr/daeil-e/na/ntt/selectNttInfo.do?bbsId=10965&nttSn=1973295": {
-      "checkedAt": "2026-12-22T05:58:06.988Z",
+      "checkedAt": "2026-12-23T05:15:47.346Z",
       "status": "ready",
       "files": [
         {
@@ -2496,7 +2478,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1973305": {
-      "checkedAt": "2026-12-22T06:00:59.917Z",
+      "checkedAt": "2026-12-23T05:18:16.682Z",
       "status": "ready",
       "files": [
         {
@@ -2507,7 +2489,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1973316": {
-      "checkedAt": "2026-12-22T06:01:00.042Z",
+      "checkedAt": "2026-12-23T05:18:17.916Z",
       "status": "ready",
       "files": [
         {
@@ -2528,12 +2510,12 @@
       ]
     },
     "https://uj-e.goesn.kr/uj-e/na/ntt/selectNttInfo.do?bbsId=13574&nttSn=1973251": {
-      "checkedAt": "2026-12-22T13:08:34.639Z",
+      "checkedAt": "2026-12-23T05:15:49.273Z",
       "status": "unavailable",
       "files": []
     },
     "https://chorim-e.goesn.kr/chorim-e/na/ntt/selectNttInfo.do?bbsId=13780&nttSn=1973418": {
-      "checkedAt": "2026-12-22T05:58:16.429Z",
+      "checkedAt": "2026-12-23T05:15:49.339Z",
       "status": "ready",
       "files": [
         {
@@ -2544,7 +2526,7 @@
       ]
     },
     "https://chorim-e.goesn.kr/chorim-e/na/ntt/selectNttInfo.do?bbsId=13780&nttSn=1973334": {
-      "checkedAt": "2026-12-22T05:58:18.341Z",
+      "checkedAt": "2026-12-23T05:15:49.961Z",
       "status": "ready",
       "files": [
         {
@@ -2565,12 +2547,12 @@
       ]
     },
     "https://naejeong-e.goesn.kr/naejeong-e/na/ntt/selectNttInfo.do?bbsId=10765&nttSn=1973744": {
-      "checkedAt": "2026-12-22T13:08:34.034Z",
+      "checkedAt": "2026-12-23T05:15:46.271Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1973691": {
-      "checkedAt": "2026-12-22T06:01:00.465Z",
+      "checkedAt": "2026-12-23T05:18:17.999Z",
       "status": "ready",
       "files": [
         {
@@ -2581,7 +2563,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1973666": {
-      "checkedAt": "2026-12-22T06:01:01.334Z",
+      "checkedAt": "2026-12-23T05:18:18.515Z",
       "status": "ready",
       "files": [
         {
@@ -2592,7 +2574,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1973619": {
-      "checkedAt": "2026-12-22T06:01:01.885Z",
+      "checkedAt": "2026-12-23T05:18:19.342Z",
       "status": "ready",
       "files": [
         {
@@ -2608,12 +2590,12 @@
       ]
     },
     "https://whb-e.goesn.kr/whb-e/na/ntt/selectNttInfo.do?bbsId=10458&nttSn=1973764": {
-      "checkedAt": "2026-12-22T13:08:34.119Z",
+      "checkedAt": "2026-12-23T05:15:47.276Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1973807": {
-      "checkedAt": "2026-12-22T06:01:02.733Z",
+      "checkedAt": "2026-12-23T05:18:20.002Z",
       "status": "ready",
       "files": [
         {
@@ -2624,7 +2606,7 @@
       ]
     },
     "https://snjj-e.goesn.kr/snjj-e/na/ntt/selectNttInfo.do?bbsId=12354&nttSn=1973613": {
-      "checkedAt": "2026-12-22T05:58:05.898Z",
+      "checkedAt": "2026-12-23T05:15:46.804Z",
       "status": "ready",
       "files": [
         {
@@ -2640,27 +2622,27 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1973841": {
-      "checkedAt": "2026-12-22T13:08:46.558Z",
+      "checkedAt": "2026-12-23T05:18:21.199Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1973843": {
-      "checkedAt": "2026-12-22T13:08:46.670Z",
+      "checkedAt": "2026-12-23T05:18:21.406Z",
       "status": "unavailable",
       "files": []
     },
     "https://naejeong-e.goesn.kr/naejeong-e/na/ntt/selectNttInfo.do?bbsId=10765&nttSn=1973990": {
-      "checkedAt": "2026-12-22T13:08:33.538Z",
+      "checkedAt": "2026-12-23T05:15:43.638Z",
       "status": "unavailable",
       "files": []
     },
     "https://sangtap-e.goesn.kr/sangtap-e/na/ntt/selectNttInfo.do?bbsId=11761&nttSn=1973969": {
-      "checkedAt": "2026-12-22T13:08:33.547Z",
+      "checkedAt": "2026-12-23T05:15:44.711Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1974100": {
-      "checkedAt": "2026-12-22T06:01:03.382Z",
+      "checkedAt": "2026-12-23T05:18:21.576Z",
       "status": "ready",
       "files": [
         {
@@ -2671,7 +2653,7 @@
       ]
     },
     "https://sangtap-e.goesn.kr/sangtap-e/na/ntt/selectNttInfo.do?bbsId=11618&nttSn=1973984": {
-      "checkedAt": "2026-12-22T05:58:03.199Z",
+      "checkedAt": "2026-12-23T05:15:44.340Z",
       "status": "ready",
       "files": [
         {
@@ -2682,7 +2664,7 @@
       ]
     },
     "https://geumbit-e.goesn.kr/geumbit-e/na/ntt/selectNttInfo.do?bbsId=10530&nttSn=1974031": {
-      "checkedAt": "2026-12-22T05:58:02.647Z",
+      "checkedAt": "2026-12-23T05:15:43.369Z",
       "status": "ready",
       "files": [
         {
@@ -2693,7 +2675,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1974097": {
-      "checkedAt": "2026-12-22T06:01:04.026Z",
+      "checkedAt": "2026-12-23T05:18:21.625Z",
       "status": "ready",
       "files": [
         {
@@ -2704,7 +2686,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1973986": {
-      "checkedAt": "2026-12-22T06:01:04.091Z",
+      "checkedAt": "2026-12-23T05:18:21.652Z",
       "status": "ready",
       "files": [
         {
@@ -2715,7 +2697,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1974089": {
-      "checkedAt": "2026-12-22T06:01:05.189Z",
+      "checkedAt": "2026-12-23T05:18:22.940Z",
       "status": "ready",
       "files": [
         {
@@ -2726,7 +2708,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1974029": {
-      "checkedAt": "2026-12-22T06:01:05.428Z",
+      "checkedAt": "2026-12-23T05:18:22.965Z",
       "status": "ready",
       "files": [
         {
@@ -2737,7 +2719,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1973971": {
-      "checkedAt": "2026-12-22T06:01:05.779Z",
+      "checkedAt": "2026-12-23T05:18:22.968Z",
       "status": "ready",
       "files": [
         {
@@ -2748,7 +2730,7 @@
       ]
     },
     "https://snd-e.goesn.kr/snd-e/na/ntt/selectNttInfo.do?bbsId=11619&nttSn=1973967": {
-      "checkedAt": "2026-12-22T05:58:04.762Z",
+      "checkedAt": "2026-12-23T05:15:45.504Z",
       "status": "ready",
       "files": [
         {
@@ -2759,7 +2741,7 @@
       ]
     },
     "https://snjungang-e.goesn.kr/snjungang-e/na/ntt/selectNttInfo.do?bbsId=12583&nttSn=1974094": {
-      "checkedAt": "2026-12-22T05:58:05.130Z",
+      "checkedAt": "2026-12-23T05:15:45.581Z",
       "status": "ready",
       "files": [
         {
@@ -2770,7 +2752,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1974473": {
-      "checkedAt": "2026-12-22T06:01:06.381Z",
+      "checkedAt": "2026-12-23T05:18:24.219Z",
       "status": "ready",
       "files": [
         {
@@ -2781,7 +2763,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1974446": {
-      "checkedAt": "2026-12-22T06:01:06.957Z",
+      "checkedAt": "2026-12-23T05:18:24.248Z",
       "status": "ready",
       "files": [
         {
@@ -2792,7 +2774,7 @@
       ]
     },
     "https://dannam-e.goesn.kr/dannam-e/na/ntt/selectNttInfo.do?bbsId=10069&nttSn=1974440": {
-      "checkedAt": "2026-12-22T05:57:59.981Z",
+      "checkedAt": "2026-12-23T05:15:40.775Z",
       "status": "ready",
       "files": [
         {
@@ -2803,7 +2785,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1974575": {
-      "checkedAt": "2026-12-22T06:01:06.958Z",
+      "checkedAt": "2026-12-23T05:18:24.452Z",
       "status": "ready",
       "files": [
         {
@@ -2814,7 +2796,7 @@
       ]
     },
     "https://jungbu-e.goesn.kr/jungbu-e/na/ntt/selectNttInfo.do?bbsId=13564&nttSn=1974330": {
-      "checkedAt": "2026-12-22T05:58:00.732Z",
+      "checkedAt": "2026-12-23T05:15:41.806Z",
       "status": "ready",
       "files": [
         {
@@ -2825,7 +2807,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1974606": {
-      "checkedAt": "2026-12-22T06:01:07.556Z",
+      "checkedAt": "2026-12-23T05:18:25.429Z",
       "status": "ready",
       "files": [
         {
@@ -2836,7 +2818,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1974603": {
-      "checkedAt": "2026-12-22T06:01:08.118Z",
+      "checkedAt": "2026-12-23T05:18:25.562Z",
       "status": "ready",
       "files": [
         {
@@ -2847,7 +2829,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1974586": {
-      "checkedAt": "2026-12-22T06:01:08.135Z",
+      "checkedAt": "2026-12-23T05:18:25.802Z",
       "status": "ready",
       "files": [
         {
@@ -2858,12 +2840,12 @@
       ]
     },
     "https://pangyodaejang-e.goesn.kr/pangyodaejang-e/na/ntt/selectNttInfo.do?bbsId=20817&nttSn=1974609": {
-      "checkedAt": "2026-12-22T13:08:33.177Z",
+      "checkedAt": "2026-12-23T05:15:42.547Z",
       "status": "unavailable",
       "files": []
     },
     "https://sujin-e.goesn.kr/sujin-e/na/ntt/selectNttInfo.do?bbsId=13018&nttSn=1974602": {
-      "checkedAt": "2026-12-22T05:58:00.731Z",
+      "checkedAt": "2026-12-23T05:15:41.591Z",
       "status": "ready",
       "files": [
         {
@@ -2874,12 +2856,12 @@
       ]
     },
     "https://naksaeng-e.goesn.kr/naksaeng-e/na/ntt/selectNttInfo.do?bbsId=18371&nttSn=1974766": {
-      "checkedAt": "2026-12-22T13:08:32.757Z",
+      "checkedAt": "2026-12-23T05:15:36.416Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1974886": {
-      "checkedAt": "2026-12-22T06:01:08.744Z",
+      "checkedAt": "2026-12-23T05:18:26.865Z",
       "status": "ready",
       "files": [
         {
@@ -2890,7 +2872,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1974868": {
-      "checkedAt": "2026-12-22T06:01:09.346Z",
+      "checkedAt": "2026-12-23T05:18:26.891Z",
       "status": "ready",
       "files": [
         {
@@ -2901,7 +2883,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1974860": {
-      "checkedAt": "2026-12-22T06:01:09.505Z",
+      "checkedAt": "2026-12-23T05:18:27.109Z",
       "status": "ready",
       "files": [
         {
@@ -2912,7 +2894,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1974805": {
-      "checkedAt": "2026-12-22T06:01:10.105Z",
+      "checkedAt": "2026-12-23T05:18:28.339Z",
       "status": "ready",
       "files": [
         {
@@ -2923,7 +2905,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1974759": {
-      "checkedAt": "2026-12-22T06:01:10.684Z",
+      "checkedAt": "2026-12-23T05:18:28.373Z",
       "status": "ready",
       "files": [
         {
@@ -2939,7 +2921,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1974749": {
-      "checkedAt": "2026-12-22T06:01:10.875Z",
+      "checkedAt": "2026-12-23T05:18:28.418Z",
       "status": "ready",
       "files": [
         {
@@ -2950,7 +2932,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1974857": {
-      "checkedAt": "2026-12-22T06:01:11.300Z",
+      "checkedAt": "2026-12-23T05:18:29.694Z",
       "status": "ready",
       "files": [
         {
@@ -2961,7 +2943,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1974729": {
-      "checkedAt": "2026-12-22T06:01:12.262Z",
+      "checkedAt": "2026-12-23T05:18:29.902Z",
       "status": "ready",
       "files": [
         {
@@ -2972,7 +2954,7 @@
       ]
     },
     "https://seongnamseo-e.goesn.kr/seongnamseo-e/na/ntt/selectNttInfo.do?bbsId=11828&nttSn=1974873": {
-      "checkedAt": "2026-12-22T05:57:56.791Z",
+      "checkedAt": "2026-12-23T05:15:37.482Z",
       "status": "ready",
       "files": [
         {
@@ -2983,7 +2965,7 @@
       ]
     },
     "https://seongnamseo-e.goesn.kr/seongnamseo-e/na/ntt/selectNttInfo.do?bbsId=11828&nttSn=1974871": {
-      "checkedAt": "2026-12-22T05:57:56.935Z",
+      "checkedAt": "2026-12-23T05:15:38.012Z",
       "status": "ready",
       "files": [
         {
@@ -2994,7 +2976,7 @@
       ]
     },
     "https://snjangan-e.goesn.kr/snjangan-e/na/ntt/selectNttInfo.do?bbsId=12792&nttSn=1974806": {
-      "checkedAt": "2026-12-22T05:57:57.348Z",
+      "checkedAt": "2026-12-23T05:15:38.176Z",
       "status": "ready",
       "files": [
         {
@@ -3005,7 +2987,7 @@
       ]
     },
     "https://snjangan-e.goesn.kr/snjangan-e/na/ntt/selectNttInfo.do?bbsId=12792&nttSn=1974761": {
-      "checkedAt": "2026-12-22T05:57:58.626Z",
+      "checkedAt": "2026-12-23T05:15:39.462Z",
       "status": "ready",
       "files": [
         {
@@ -3016,7 +2998,7 @@
       ]
     },
     "https://seongsu-e.goesn.kr/seongsu-e/na/ntt/selectNttInfo.do?bbsId=13092&nttSn=1974893": {
-      "checkedAt": "2026-12-22T05:57:58.832Z",
+      "checkedAt": "2026-12-23T05:15:39.665Z",
       "status": "ready",
       "files": [
         {
@@ -3027,7 +3009,7 @@
       ]
     },
     "https://ori-e.goesn.kr/ori-e/na/ntt/selectNttInfo.do?bbsId=13505&nttSn=1974855": {
-      "checkedAt": "2026-12-22T05:57:58.885Z",
+      "checkedAt": "2026-12-23T05:15:40.038Z",
       "status": "ready",
       "files": [
         {
@@ -3038,7 +3020,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1974992": {
-      "checkedAt": "2026-12-22T06:01:12.627Z",
+      "checkedAt": "2026-12-23T05:18:30.325Z",
       "status": "ready",
       "files": [
         {
@@ -3049,12 +3031,12 @@
       ]
     },
     "https://naksaeng-e.goesn.kr/naksaeng-e/na/ntt/selectNttInfo.do?bbsId=18371&nttSn=1975250": {
-      "checkedAt": "2026-12-22T13:08:32.711Z",
+      "checkedAt": "2026-12-23T05:15:35.830Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1975251": {
-      "checkedAt": "2026-12-22T06:01:12.651Z",
+      "checkedAt": "2026-12-23T05:18:31.014Z",
       "status": "ready",
       "files": [
         {
@@ -3065,12 +3047,12 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1975073": {
-      "checkedAt": "2026-12-22T13:08:46.873Z",
+      "checkedAt": "2026-12-23T05:18:31.395Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1975249": {
-      "checkedAt": "2026-12-22T06:01:13.731Z",
+      "checkedAt": "2026-12-23T05:18:31.512Z",
       "status": "ready",
       "files": [
         {
@@ -3086,7 +3068,7 @@
       ]
     },
     "https://snjangan-e.goesn.kr/snjangan-e/na/ntt/selectNttInfo.do?bbsId=12792&nttSn=1975146": {
-      "checkedAt": "2026-12-22T05:57:55.352Z",
+      "checkedAt": "2026-12-23T05:15:36.003Z",
       "status": "ready",
       "files": [
         {
@@ -3097,12 +3079,12 @@
       ]
     },
     "https://naksaeng-e.goesn.kr/naksaeng-e/na/ntt/selectNttInfo.do?bbsId=10627&nttSn=1975357": {
-      "checkedAt": "2026-12-22T13:08:32.257Z",
+      "checkedAt": "2026-12-23T05:15:32.875Z",
       "status": "unavailable",
       "files": []
     },
     "https://bp-e.goesn.kr/bp-e/na/ntt/selectNttInfo.do?bbsId=11157&nttSn=1975597": {
-      "checkedAt": "2026-12-22T05:57:53.340Z",
+      "checkedAt": "2026-12-23T05:15:33.933Z",
       "status": "ready",
       "files": [
         {
@@ -3113,7 +3095,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1975596": {
-      "checkedAt": "2026-12-22T06:01:14.000Z",
+      "checkedAt": "2026-12-23T05:18:31.598Z",
       "status": "ready",
       "files": [
         {
@@ -3124,7 +3106,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1975572": {
-      "checkedAt": "2026-12-22T06:01:14.366Z",
+      "checkedAt": "2026-12-23T05:18:32.178Z",
       "status": "ready",
       "files": [
         {
@@ -3135,7 +3117,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1975570": {
-      "checkedAt": "2026-12-22T06:01:15.381Z",
+      "checkedAt": "2026-12-23T05:18:32.947Z",
       "status": "ready",
       "files": [
         {
@@ -3146,7 +3128,7 @@
       ]
     },
     "https://npr-e.goesn.kr/npr-e/na/ntt/selectNttInfo.do?bbsId=10776&nttSn=1975280": {
-      "checkedAt": "2026-12-22T05:57:52.476Z",
+      "checkedAt": "2026-12-23T05:15:33.800Z",
       "status": "ready",
       "files": [
         {
@@ -3157,7 +3139,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1975569": {
-      "checkedAt": "2026-12-22T06:01:15.712Z",
+      "checkedAt": "2026-12-23T05:18:33.339Z",
       "status": "ready",
       "files": [
         {
@@ -3168,7 +3150,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1975557": {
-      "checkedAt": "2026-12-22T06:01:15.890Z",
+      "checkedAt": "2026-12-23T05:18:33.416Z",
       "status": "ready",
       "files": [
         {
@@ -3179,7 +3161,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1975395": {
-      "checkedAt": "2026-12-22T06:01:16.710Z",
+      "checkedAt": "2026-12-23T05:18:34.154Z",
       "status": "ready",
       "files": [
         {
@@ -3190,7 +3172,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1975345": {
-      "checkedAt": "2026-12-22T06:01:17.245Z",
+      "checkedAt": "2026-12-23T05:18:34.582Z",
       "status": "ready",
       "files": [
         {
@@ -3206,7 +3188,7 @@
       ]
     },
     "https://snji-e.goesn.kr/snji-e/na/ntt/selectNttInfo.do?bbsId=12545&nttSn=1975346": {
-      "checkedAt": "2026-12-22T05:57:54.327Z",
+      "checkedAt": "2026-12-23T05:15:35.607Z",
       "status": "ready",
       "files": [
         {
@@ -3222,7 +3204,7 @@
       ]
     },
     "https://snys-e.goesn.kr/snys-e/na/ntt/selectNttInfo.do?bbsId=12070&nttSn=1975556": {
-      "checkedAt": "2026-12-22T05:57:53.565Z",
+      "checkedAt": "2026-12-23T05:15:34.153Z",
       "status": "ready",
       "files": [
         {
@@ -3233,7 +3215,7 @@
       ]
     },
     "https://gomdan-e.goesn.kr/gomdan-e/na/ntt/selectNttInfo.do?bbsId=10408&nttSn=1975844": {
-      "checkedAt": "2026-12-22T05:57:45.469Z",
+      "checkedAt": "2026-12-23T05:15:25.946Z",
       "status": "ready",
       "files": [
         {
@@ -3244,7 +3226,7 @@
       ]
     },
     "https://daeha-e.goesn.kr/daeha-e/na/ntt/selectNttInfo.do?bbsId=11001&nttSn=1975821": {
-      "checkedAt": "2026-12-22T05:57:46.420Z",
+      "checkedAt": "2026-12-23T05:15:27.338Z",
       "status": "ready",
       "files": [
         {
@@ -3255,7 +3237,7 @@
       ]
     },
     "https://geumbit-e.goesn.kr/geumbit-e/na/ntt/selectNttInfo.do?bbsId=10530&nttSn=1975827": {
-      "checkedAt": "2026-12-22T05:57:46.019Z",
+      "checkedAt": "2026-12-23T05:15:27.279Z",
       "status": "ready",
       "files": [
         {
@@ -3266,17 +3248,17 @@
       ]
     },
     "https://daeha-e.goesn.kr/daeha-e/na/ntt/selectNttInfo.do?bbsId=11013&nttSn=1975826": {
-      "checkedAt": "2026-12-22T13:08:30.355Z",
+      "checkedAt": "2026-12-23T05:15:29.526Z",
       "status": "unavailable",
       "files": []
     },
     "https://daeha-e.goesn.kr/daeha-e/na/ntt/selectNttInfo.do?bbsId=11013&nttSn=1975825": {
-      "checkedAt": "2026-12-22T13:08:30.793Z",
+      "checkedAt": "2026-12-23T05:15:29.533Z",
       "status": "unavailable",
       "files": []
     },
     "https://daeha-e.goesn.kr/daeha-e/na/ntt/selectNttInfo.do?bbsId=11001&nttSn=1975820": {
-      "checkedAt": "2026-12-22T05:57:47.165Z",
+      "checkedAt": "2026-12-23T05:15:27.339Z",
       "status": "ready",
       "files": [
         {
@@ -3287,22 +3269,22 @@
       ]
     },
     "https://daeha-e.goesn.kr/daeha-e/na/ntt/selectNttInfo.do?bbsId=11013&nttSn=1975823": {
-      "checkedAt": "2026-12-22T13:08:31.007Z",
+      "checkedAt": "2026-12-23T05:15:30.046Z",
       "status": "unavailable",
       "files": []
     },
     "https://dolma-e.goesn.kr/dolma-e/na/ntt/selectNttInfo.do?bbsId=11024&nttSn=1975847": {
-      "checkedAt": "2026-12-22T13:08:31.306Z",
+      "checkedAt": "2026-12-23T05:15:30.382Z",
       "status": "unavailable",
       "files": []
     },
     "https://baekhyeon-e.goesn.kr/baekhyeon-e/na/ntt/selectNttInfo.do?bbsId=11099&nttSn=1975903": {
-      "checkedAt": "2026-12-22T13:08:31.675Z",
+      "checkedAt": "2026-12-23T05:15:30.431Z",
       "status": "unavailable",
       "files": []
     },
     "https://daeha-e.goesn.kr/daeha-e/na/ntt/selectNttInfo.do?bbsId=11001&nttSn=1975816": {
-      "checkedAt": "2026-12-22T05:57:48.073Z",
+      "checkedAt": "2026-12-23T05:15:29.266Z",
       "status": "ready",
       "files": [
         {
@@ -3313,7 +3295,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1975911": {
-      "checkedAt": "2026-12-22T06:01:17.257Z",
+      "checkedAt": "2026-12-23T05:18:34.641Z",
       "status": "ready",
       "files": [
         {
@@ -3324,7 +3306,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1975902": {
-      "checkedAt": "2026-12-22T06:01:18.075Z",
+      "checkedAt": "2026-12-23T05:18:35.397Z",
       "status": "ready",
       "files": [
         {
@@ -3335,7 +3317,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1975878": {
-      "checkedAt": "2026-12-22T06:01:18.947Z",
+      "checkedAt": "2026-12-23T05:18:36.119Z",
       "status": "ready",
       "files": [
         {
@@ -3346,7 +3328,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1975840": {
-      "checkedAt": "2026-12-22T06:01:19.317Z",
+      "checkedAt": "2026-12-23T05:18:36.541Z",
       "status": "ready",
       "files": [
         {
@@ -3357,7 +3339,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1975813": {
-      "checkedAt": "2026-12-22T06:01:19.439Z",
+      "checkedAt": "2026-12-23T05:18:36.628Z",
       "status": "ready",
       "files": [
         {
@@ -3368,7 +3350,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1975809": {
-      "checkedAt": "2026-12-22T06:01:20.174Z",
+      "checkedAt": "2026-12-23T05:18:37.316Z",
       "status": "ready",
       "files": [
         {
@@ -3379,7 +3361,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1975806": {
-      "checkedAt": "2026-12-22T06:01:20.645Z",
+      "checkedAt": "2026-12-23T05:18:37.865Z",
       "status": "ready",
       "files": [
         {
@@ -3390,7 +3372,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1975804": {
-      "checkedAt": "2026-12-22T06:01:20.855Z",
+      "checkedAt": "2026-12-23T05:18:37.964Z",
       "status": "ready",
       "files": [
         {
@@ -3401,7 +3383,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1975803": {
-      "checkedAt": "2026-12-22T06:01:21.482Z",
+      "checkedAt": "2026-12-23T05:18:38.522Z",
       "status": "ready",
       "files": [
         {
@@ -3412,7 +3394,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1975797": {
-      "checkedAt": "2026-12-22T06:01:22.075Z",
+      "checkedAt": "2026-12-23T05:18:38.998Z",
       "status": "ready",
       "files": [
         {
@@ -3423,7 +3405,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1975697": {
-      "checkedAt": "2026-12-22T06:01:22.202Z",
+      "checkedAt": "2026-12-23T05:18:39.643Z",
       "status": "ready",
       "files": [
         {
@@ -3434,7 +3416,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1975679": {
-      "checkedAt": "2026-12-22T06:01:22.684Z",
+      "checkedAt": "2026-12-23T05:18:39.668Z",
       "status": "ready",
       "files": [
         {
@@ -3445,7 +3427,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1975626": {
-      "checkedAt": "2026-12-22T06:01:23.267Z",
+      "checkedAt": "2026-12-23T05:18:40.123Z",
       "status": "ready",
       "files": [
         {
@@ -3456,12 +3438,12 @@
       ]
     },
     "https://snsj-e.goesn.kr/snsj-e/na/ntt/selectNttInfo.do?bbsId=11932&nttSn=1975684": {
-      "checkedAt": "2026-12-22T13:08:31.761Z",
+      "checkedAt": "2026-12-23T05:15:31.458Z",
       "status": "unavailable",
       "files": []
     },
     "https://snsj-e.goesn.kr/snsj-e/na/ntt/selectNttInfo.do?bbsId=11932&nttSn=1975705": {
-      "checkedAt": "2026-12-22T05:57:50.413Z",
+      "checkedAt": "2026-12-23T05:15:31.431Z",
       "status": "ready",
       "files": [
         {
@@ -3472,12 +3454,12 @@
       ]
     },
     "https://wrhs-e.goesn.kr/wrhs-e/na/ntt/selectNttInfo.do?bbsId=21015&nttSn=1975791": {
-      "checkedAt": "2026-12-22T13:08:32.253Z",
+      "checkedAt": "2026-12-23T05:15:32.598Z",
       "status": "unavailable",
       "files": []
     },
     "https://snd-e.goesn.kr/snd-e/na/ntt/selectNttInfo.do?bbsId=11619&nttSn=1975901": {
-      "checkedAt": "2026-12-22T05:57:49.903Z",
+      "checkedAt": "2026-12-23T05:15:30.744Z",
       "status": "ready",
       "files": [
         {
@@ -3488,12 +3470,12 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1975946": {
-      "checkedAt": "2026-12-22T13:08:47.023Z",
+      "checkedAt": "2026-12-23T05:18:40.925Z",
       "status": "unavailable",
       "files": []
     },
     "https://naejeong-e.goesn.kr/naejeong-e/na/ntt/selectNttInfo.do?bbsId=10721&nttSn=1976078": {
-      "checkedAt": "2026-12-22T05:57:41.042Z",
+      "checkedAt": "2026-12-23T05:15:22.641Z",
       "status": "ready",
       "files": [
         {
@@ -3504,7 +3486,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1976175": {
-      "checkedAt": "2026-12-22T06:01:23.787Z",
+      "checkedAt": "2026-12-23T05:18:40.947Z",
       "status": "ready",
       "files": [
         {
@@ -3515,7 +3497,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1976131": {
-      "checkedAt": "2026-12-22T06:01:23.873Z",
+      "checkedAt": "2026-12-23T05:18:41.115Z",
       "status": "ready",
       "files": [
         {
@@ -3526,7 +3508,7 @@
       ]
     },
     "https://gomdan-e.goesn.kr/gomdan-e/na/ntt/selectNttInfo.do?bbsId=10408&nttSn=1976058": {
-      "checkedAt": "2026-12-22T05:57:39.438Z",
+      "checkedAt": "2026-12-23T05:15:22.355Z",
       "status": "ready",
       "files": [
         {
@@ -3537,7 +3519,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1976076": {
-      "checkedAt": "2026-12-22T06:01:24.454Z",
+      "checkedAt": "2026-12-23T05:18:41.929Z",
       "status": "ready",
       "files": [
         {
@@ -3548,7 +3530,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1976061": {
-      "checkedAt": "2026-12-22T06:01:24.958Z",
+      "checkedAt": "2026-12-23T05:18:42.263Z",
       "status": "ready",
       "files": [
         {
@@ -3559,7 +3541,7 @@
       ]
     },
     "https://buljung-e.goesn.kr/buljung-e/na/ntt/selectNttInfo.do?bbsId=11390&nttSn=1976035": {
-      "checkedAt": "2026-12-22T05:57:41.366Z",
+      "checkedAt": "2026-12-23T05:15:24.131Z",
       "status": "ready",
       "files": [
         {
@@ -3570,7 +3552,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1976036": {
-      "checkedAt": "2026-12-22T06:01:25.550Z",
+      "checkedAt": "2026-12-23T05:18:43.227Z",
       "status": "ready",
       "files": [
         {
@@ -3581,7 +3563,7 @@
       ]
     },
     "https://tp-e.goesn.kr/tp-e/na/ntt/selectNttInfo.do?bbsId=11410&nttSn=1976101": {
-      "checkedAt": "2026-12-22T05:57:44.371Z",
+      "checkedAt": "2026-12-23T05:15:24.947Z",
       "status": "ready",
       "files": [
         {
@@ -3592,7 +3574,7 @@
       ]
     },
     "https://snjungang-e.goesn.kr/snjungang-e/na/ntt/selectNttInfo.do?bbsId=12583&nttSn=1976134": {
-      "checkedAt": "2026-12-22T05:57:42.161Z",
+      "checkedAt": "2026-12-23T05:15:24.630Z",
       "status": "ready",
       "files": [
         {
@@ -3603,7 +3585,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1976398": {
-      "checkedAt": "2026-12-22T06:01:25.643Z",
+      "checkedAt": "2026-12-23T05:18:43.328Z",
       "status": "ready",
       "files": [
         {
@@ -3614,7 +3596,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1976413": {
-      "checkedAt": "2026-12-22T06:01:26.130Z",
+      "checkedAt": "2026-12-23T05:18:43.384Z",
       "status": "ready",
       "files": [
         {
@@ -3625,7 +3607,7 @@
       ]
     },
     "https://geumbit-e.goesn.kr/geumbit-e/na/ntt/selectNttInfo.do?bbsId=10530&nttSn=1976415": {
-      "checkedAt": "2026-12-22T05:57:37.562Z",
+      "checkedAt": "2026-12-23T05:15:20.224Z",
       "status": "ready",
       "files": [
         {
@@ -3636,7 +3618,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1976383": {
-      "checkedAt": "2026-12-22T06:01:26.730Z",
+      "checkedAt": "2026-12-23T05:18:44.532Z",
       "status": "ready",
       "files": [
         {
@@ -3647,7 +3629,7 @@
       ]
     },
     "https://wrjungang-e.goesn.kr/wrjungang-e/na/ntt/selectNttInfo.do?bbsId=10130&nttSn=1976416": {
-      "checkedAt": "2026-12-22T05:57:38.951Z",
+      "checkedAt": "2026-12-23T05:15:20.323Z",
       "status": "ready",
       "files": [
         {
@@ -3658,7 +3640,7 @@
       ]
     },
     "https://wiryepureun-e.goesn.kr/wiryepureun-e/na/ntt/selectNttInfo.do?bbsId=10571&nttSn=1976286": {
-      "checkedAt": "2026-12-22T05:57:39.410Z",
+      "checkedAt": "2026-12-23T05:15:21.987Z",
       "status": "ready",
       "files": [
         {
@@ -3674,7 +3656,7 @@
       ]
     },
     "https://snys-e.goesn.kr/snys-e/na/ntt/selectNttInfo.do?bbsId=12070&nttSn=1976396": {
-      "checkedAt": "2026-12-22T05:57:37.776Z",
+      "checkedAt": "2026-12-23T05:15:20.232Z",
       "status": "ready",
       "files": [
         {
@@ -3685,12 +3667,12 @@
       ]
     },
     "https://whb-e.goesn.kr/whb-e/na/ntt/selectNttInfo.do?bbsId=10456&nttSn=1976552": {
-      "checkedAt": "2026-12-22T13:08:30.075Z",
+      "checkedAt": "2026-12-23T05:15:19.088Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1976547": {
-      "checkedAt": "2026-12-22T06:01:26.998Z",
+      "checkedAt": "2026-12-23T05:18:44.639Z",
       "status": "ready",
       "files": [
         {
@@ -3706,12 +3688,12 @@
       ]
     },
     "https://sangtap-e.goesn.kr/sangtap-e/na/ntt/selectNttInfo.do?bbsId=19795&nttSn=1976603": {
-      "checkedAt": "2026-12-22T13:08:29.724Z",
+      "checkedAt": "2026-12-23T05:15:18.021Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1976759": {
-      "checkedAt": "2026-12-22T06:01:27.514Z",
+      "checkedAt": "2026-12-23T05:18:44.856Z",
       "status": "ready",
       "files": [
         {
@@ -3722,7 +3704,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1976611": {
-      "checkedAt": "2026-12-22T06:01:28.095Z",
+      "checkedAt": "2026-12-23T05:18:45.821Z",
       "status": "ready",
       "files": [
         {
@@ -3733,7 +3715,7 @@
       ]
     },
     "https://seongnamseo-e.goesn.kr/seongnamseo-e/na/ntt/selectNttInfo.do?bbsId=11828&nttSn=1976755": {
-      "checkedAt": "2026-12-22T05:57:36.784Z",
+      "checkedAt": "2026-12-23T05:15:18.786Z",
       "status": "ready",
       "files": [
         {
@@ -3744,7 +3726,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1976821": {
-      "checkedAt": "2026-12-22T06:01:28.901Z",
+      "checkedAt": "2026-12-23T05:18:46.205Z",
       "status": "ready",
       "files": [
         {
@@ -3755,7 +3737,7 @@
       ]
     },
     "https://anmal-e.goesn.kr/anmal-e/na/ntt/selectNttInfo.do?bbsId=13238&nttSn=1976824": {
-      "checkedAt": "2026-12-22T05:57:33.367Z",
+      "checkedAt": "2026-12-23T05:15:17.891Z",
       "status": "ready",
       "files": [
         {
@@ -3766,7 +3748,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1976988": {
-      "checkedAt": "2026-12-22T06:01:28.957Z",
+      "checkedAt": "2026-12-23T05:18:46.644Z",
       "status": "ready",
       "files": [
         {
@@ -3777,7 +3759,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1977017": {
-      "checkedAt": "2026-12-22T06:01:29.521Z",
+      "checkedAt": "2026-12-23T05:18:46.874Z",
       "status": "ready",
       "files": [
         {
@@ -3788,7 +3770,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1977019": {
-      "checkedAt": "2026-12-22T06:01:30.092Z",
+      "checkedAt": "2026-12-23T05:18:47.493Z",
       "status": "ready",
       "files": [
         {
@@ -3799,12 +3781,12 @@
       ]
     },
     "https://jungbu-e.goesn.kr/jungbu-e/na/ntt/selectNttInfo.do?bbsId=13564&nttSn=1977112": {
-      "checkedAt": "2026-12-22T13:08:29.152Z",
+      "checkedAt": "2026-12-23T05:15:16.648Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1977059": {
-      "checkedAt": "2026-12-22T05:57:30.984Z",
+      "checkedAt": "2026-12-23T05:18:47.923Z",
       "status": "ready",
       "files": [
         {
@@ -3815,7 +3797,7 @@
       ]
     },
     "https://seongnamseo-e.goesn.kr/seongnamseo-e/na/ntt/selectNttInfo.do?bbsId=11828&nttSn=1977061": {
-      "checkedAt": "2026-12-22T05:57:31.002Z",
+      "checkedAt": "2026-12-23T05:15:14.614Z",
       "status": "ready",
       "files": [
         {
@@ -3826,12 +3808,12 @@
       ]
     },
     "https://naksaeng-e.goesn.kr/naksaeng-e/na/ntt/selectNttInfo.do?bbsId=18371&nttSn=1977291": {
-      "checkedAt": "2026-12-22T13:08:28.817Z",
+      "checkedAt": "2026-12-23T05:15:13.374Z",
       "status": "unavailable",
       "files": []
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1977289": {
-      "checkedAt": "2026-12-22T05:57:28.827Z",
+      "checkedAt": "2026-12-23T05:15:14.610Z",
       "status": "ready",
       "files": [
         {
@@ -3847,7 +3829,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1977279": {
-      "checkedAt": "2026-12-22T05:57:29.622Z",
+      "checkedAt": "2026-12-23T05:18:48.141Z",
       "status": "ready",
       "files": [
         {
@@ -3858,7 +3840,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1977273": {
-      "checkedAt": "2026-12-22T05:57:30.044Z",
+      "checkedAt": "2026-12-23T05:18:49.017Z",
       "status": "ready",
       "files": [
         {
@@ -3869,7 +3851,7 @@
       ]
     },
     "https://ori-e.goesn.kr/ori-e/na/ntt/selectNttInfo.do?bbsId=13505&nttSn=1977272": {
-      "checkedAt": "2026-12-22T05:57:31.372Z",
+      "checkedAt": "2026-12-23T05:15:15.712Z",
       "status": "ready",
       "files": [
         {
@@ -3880,7 +3862,7 @@
       ]
     },
     "https://jungbu-e.goesn.kr/jungbu-e/na/ntt/selectNttInfo.do?bbsId=13564&nttSn=1977284": {
-      "checkedAt": "2026-12-22T05:57:32.364Z",
+      "checkedAt": "2026-12-23T05:15:16.646Z",
       "status": "ready",
       "files": [
         {
@@ -3891,17 +3873,17 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1977458": {
-      "checkedAt": "2026-12-22T13:08:28.121Z",
+      "checkedAt": "2026-12-23T05:15:11.890Z",
       "status": "unavailable",
       "files": []
     },
     "https://snsj-e.goesn.kr/snsj-e/na/ntt/selectNttInfo.do?bbsId=11932&nttSn=1977462": {
-      "checkedAt": "2026-12-22T13:08:28.214Z",
+      "checkedAt": "2026-12-23T05:15:12.276Z",
       "status": "unavailable",
       "files": []
     },
     "https://snyj-e.goesn.kr/snyj-e/na/ntt/selectNttInfo.do?bbsId=12277&nttSn=1977371": {
-      "checkedAt": "2026-12-22T05:57:27.848Z",
+      "checkedAt": "2026-12-23T05:15:13.366Z",
       "status": "ready",
       "files": [
         {
@@ -3912,7 +3894,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1977367": {
-      "checkedAt": "2026-12-22T05:57:26.647Z",
+      "checkedAt": "2026-12-23T05:15:12.012Z",
       "status": "ready",
       "files": [
         {
@@ -3923,7 +3905,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1977366": {
-      "checkedAt": "2026-12-22T05:57:27.271Z",
+      "checkedAt": "2026-12-23T05:15:12.213Z",
       "status": "ready",
       "files": [
         {
@@ -3978,7 +3960,7 @@
       ]
     },
     "https://daeil-e.goesn.kr/daeil-e/na/ntt/selectNttInfo.do?bbsId=10965&nttSn=1977786": {
-      "checkedAt": "2026-12-22T05:57:12.102Z",
+      "checkedAt": "2026-12-23T05:15:03.128Z",
       "status": "ready",
       "files": [
         {
@@ -3989,12 +3971,12 @@
       ]
     },
     "https://sdc-e.goesn.kr/sdc-e/na/ntt/selectNttInfo.do?bbsId=14060&nttSn=1977759": {
-      "checkedAt": "2026-12-22T13:08:25.096Z",
+      "checkedAt": "2026-12-23T05:15:06.242Z",
       "status": "unavailable",
       "files": []
     },
     "https://daeil-e.goesn.kr/daeil-e/na/ntt/selectNttInfo.do?bbsId=10965&nttSn=1977785": {
-      "checkedAt": "2026-12-22T05:57:12.104Z",
+      "checkedAt": "2026-12-23T05:15:03.129Z",
       "status": "ready",
       "files": [
         {
@@ -4005,7 +3987,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1977834": {
-      "checkedAt": "2026-12-22T05:57:19.370Z",
+      "checkedAt": "2026-12-23T05:15:06.247Z",
       "status": "ready",
       "files": [
         {
@@ -4016,7 +3998,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1977783": {
-      "checkedAt": "2026-12-22T05:57:20.608Z",
+      "checkedAt": "2026-12-23T05:15:07.481Z",
       "status": "ready",
       "files": [
         {
@@ -4027,7 +4009,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1977779": {
-      "checkedAt": "2026-12-22T05:57:21.783Z",
+      "checkedAt": "2026-12-23T05:15:08.348Z",
       "status": "ready",
       "files": [
         {
@@ -4038,7 +4020,7 @@
       ]
     },
     "https://daeha-e.goesn.kr/daeha-e/na/ntt/selectNttInfo.do?bbsId=11001&nttSn=1977610": {
-      "checkedAt": "2026-12-22T05:57:12.105Z",
+      "checkedAt": "2026-12-23T05:15:06.178Z",
       "status": "ready",
       "files": [
         {
@@ -4049,7 +4031,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1977770": {
-      "checkedAt": "2026-12-22T05:57:22.911Z",
+      "checkedAt": "2026-12-23T05:15:08.760Z",
       "status": "ready",
       "files": [
         {
@@ -4060,7 +4042,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1977710": {
-      "checkedAt": "2026-12-22T05:57:24.075Z",
+      "checkedAt": "2026-12-23T05:15:09.619Z",
       "status": "ready",
       "files": [
         {
@@ -4071,7 +4053,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1977782": {
-      "checkedAt": "2026-12-22T05:57:21.286Z",
+      "checkedAt": "2026-12-23T05:15:07.530Z",
       "status": "ready",
       "files": [
         {
@@ -4082,7 +4064,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1977758": {
-      "checkedAt": "2026-12-22T05:57:23.620Z",
+      "checkedAt": "2026-12-23T05:15:09.450Z",
       "status": "ready",
       "files": [
         {
@@ -4103,7 +4085,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1977652": {
-      "checkedAt": "2026-12-22T05:57:25.286Z",
+      "checkedAt": "2026-12-23T05:15:09.864Z",
       "status": "ready",
       "files": [
         {
@@ -4114,7 +4096,7 @@
       ]
     },
     "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1977609": {
-      "checkedAt": "2026-12-22T05:57:26.080Z",
+      "checkedAt": "2026-12-23T05:15:10.747Z",
       "status": "ready",
       "files": [
         {
@@ -4125,7 +4107,7 @@
       ]
     },
     "https://pangyodaejang-e.goesn.kr/pangyodaejang-e/na/ntt/selectNttInfo.do?bbsId=20817&nttSn=1977940": {
-      "checkedAt": "2026-12-22T13:08:25.098Z",
+      "checkedAt": "2026-12-23T05:15:11.171Z",
       "status": "unavailable",
       "files": []
     },
@@ -4137,6 +4119,17 @@
           "name": "2027학년도 초1~2맞춤형 책놀이 개인위탁강사 채용 재공고.hwp",
           "previewUrl": "https://ub01.viewstory.net/external/resources/upload/goesn/convert/2026/12/22/hwp54ab86b5-b0ed-4e68-b24c-a5b55033a806.html/hwp54ab86b5-b0ed-4e68-b24c-a5b55033a806.html",
           "downloadUrl": "https://www.goesn.kr/upload/goesn/na/bbs_17872/2026/12/a7d09e8f-62e6-4432-b869-b161d8f5e115.hwp"
+        }
+      ]
+    },
+    "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&nttSn=1978110": {
+      "checkedAt": "2026-12-23T05:15:03.127Z",
+      "status": "ready",
+      "files": [
+        {
+          "name": "2027학년도 특기적성 프로그램 강사 채용 재공고.hwp",
+          "previewUrl": "https://ub01.viewstory.net/external/resources/upload/goesn/convert/2026/12/23/hwp2b028829-50b4-4127-a99c-87ef1d3c1ff6.html/hwp2b028829-50b4-4127-a99c-87ef1d3c1ff6.html",
+          "downloadUrl": "https://www.goesn.kr/upload/goesn/na/bbs_17872/2026/12/b450084d-7c8f-4549-bccb-30bcf2b23ccb.hwp"
         }
       ]
     }
