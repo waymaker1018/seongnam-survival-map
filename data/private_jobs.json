@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:53:46.883Z",
+  "generatedAt": "2026-12-25T05:08:09.078Z",
   "searches": [
     {
       "id": "saramin:방과후",
@@ -7,10 +7,11 @@
       "name": "사람인",
       "keyword": "방과후",
       "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40",
-      "status": "ok",
-      "checkedAt": "2026-12-24T12:53:46.883Z",
+      "status": "error",
+      "checkedAt": "2026-12-25T05:08:09.078Z",
       "lastSuccessAt": "2026-12-24T12:53:46.883Z",
       "pages": 3,
+      "error": "fetch failed",
       "items": [
         {
           "id": "saramin:55896696",
@@ -2196,10 +2197,11 @@
       "name": "사람인",
       "keyword": "코딩강사",
       "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40",
-      "status": "ok",
-      "checkedAt": "2026-12-24T12:53:46.883Z",
+      "status": "error",
+      "checkedAt": "2026-12-25T05:08:09.078Z",
       "lastSuccessAt": "2026-12-24T12:53:46.883Z",
       "pages": 3,
+      "error": "fetch failed",
       "items": [
         {
           "id": "saramin:55552275",
@@ -4347,10 +4349,11 @@
       "name": "잡코리아",
       "keyword": "방과후",
       "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1",
-      "status": "ok",
-      "checkedAt": "2026-12-24T12:53:46.883Z",
+      "status": "error",
+      "checkedAt": "2026-12-25T05:08:09.078Z",
       "lastSuccessAt": "2026-12-24T12:53:46.883Z",
       "pages": 3,
+      "error": "fetch failed",
       "items": [
         {
           "id": "jobkorea:50300906",
@@ -5445,10 +5448,11 @@
       "name": "잡코리아",
       "keyword": "코딩강사",
       "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1",
-      "status": "ok",
-      "checkedAt": "2026-12-24T12:53:46.883Z",
+      "status": "error",
+      "checkedAt": "2026-12-25T05:08:09.078Z",
       "lastSuccessAt": "2026-12-24T12:53:46.883Z",
       "pages": 3,
+      "error": "fetch failed",
       "items": [
         {
           "id": "jobkorea:50324081",
@@ -6977,7 +6981,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55890646",
@@ -7011,7 +7015,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55894205",
@@ -7046,7 +7050,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55583756",
@@ -7080,7 +7084,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55492978",
@@ -7115,7 +7119,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55699184",
@@ -7149,7 +7153,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55869906",
@@ -7184,7 +7188,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55831249",
@@ -7218,7 +7222,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55720582",
@@ -7252,7 +7256,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55746550",
@@ -7287,7 +7291,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55522646",
@@ -7321,7 +7325,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55558975",
@@ -7355,7 +7359,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55608692",
@@ -7390,7 +7394,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55608679",
@@ -7425,7 +7429,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55693905",
@@ -7459,7 +7463,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55705153",
@@ -7494,7 +7498,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55705130",
@@ -7529,7 +7533,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55753995",
@@ -7564,7 +7568,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55780703",
@@ -7599,7 +7603,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55757973",
@@ -7633,7 +7637,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55798055",
@@ -7668,7 +7672,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55833127",
@@ -7702,7 +7706,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55871205",
@@ -7736,7 +7740,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55871210",
@@ -7770,7 +7774,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55876528",
@@ -7805,7 +7809,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55702753",
@@ -7840,7 +7844,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55794010",
@@ -7875,7 +7879,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55775319",
@@ -7910,7 +7914,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55816704",
@@ -7945,7 +7949,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55831521",
@@ -7980,7 +7984,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55546911",
@@ -8015,7 +8019,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55751280",
@@ -8050,7 +8054,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55394949",
@@ -8085,7 +8089,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55394938",
@@ -8119,7 +8123,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55608667",
@@ -8153,7 +8157,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55705134",
@@ -8188,7 +8192,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55768619",
@@ -8222,7 +8226,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55756009",
@@ -8256,7 +8260,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55788005",
@@ -8291,7 +8295,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55816656",
@@ -8326,7 +8330,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55721946",
@@ -8361,7 +8365,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55772785",
@@ -8395,7 +8399,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55833103",
@@ -8430,7 +8434,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55857001",
@@ -8464,7 +8468,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55926830",
@@ -8499,7 +8503,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55878873",
@@ -8535,7 +8539,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55713670",
@@ -8569,7 +8573,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55836878",
@@ -8603,7 +8607,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55795227",
@@ -8637,7 +8641,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55877817",
@@ -8671,7 +8675,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:52886584",
@@ -8705,7 +8709,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55481535",
@@ -8739,7 +8743,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55770915",
@@ -8773,7 +8777,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55780687",
@@ -8808,7 +8812,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55755897",
@@ -8842,7 +8846,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55905105",
@@ -8876,7 +8880,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55914278",
@@ -8911,7 +8915,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55793744",
@@ -8946,7 +8950,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55730242",
@@ -8980,7 +8984,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55670841",
@@ -9014,7 +9018,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55831422",
@@ -9048,7 +9052,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55904754",
@@ -9083,7 +9087,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55508219",
@@ -9117,7 +9121,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55775210",
@@ -9151,7 +9155,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55897166",
@@ -9185,7 +9189,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EB%B0%A9%EA%B3%BC%ED%9B%84&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55552275",
@@ -9220,7 +9224,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55416931",
@@ -9254,7 +9258,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55684623",
@@ -9288,7 +9292,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55593406",
@@ -9322,7 +9326,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55426210",
@@ -9356,7 +9360,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55858543",
@@ -9391,7 +9395,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55743263",
@@ -9426,7 +9430,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55867765",
@@ -9461,7 +9465,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55690967",
@@ -9495,7 +9499,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55428621",
@@ -9529,7 +9533,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55841468",
@@ -9563,7 +9567,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55906833",
@@ -9597,7 +9601,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55906511",
@@ -9631,7 +9635,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55900796",
@@ -9666,7 +9670,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55834645",
@@ -9700,7 +9704,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55419424",
@@ -9734,7 +9738,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55895501",
@@ -9768,7 +9772,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55747304",
@@ -9802,7 +9806,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55675869",
@@ -9837,7 +9841,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55745003",
@@ -9871,7 +9875,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55701919",
@@ -9905,7 +9909,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55886900",
@@ -9939,7 +9943,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55595285",
@@ -9973,7 +9977,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55536781",
@@ -10007,7 +10011,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55921107",
@@ -10041,7 +10045,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55826230",
@@ -10075,7 +10079,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55869151",
@@ -10109,7 +10113,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55835832",
@@ -10144,7 +10148,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55385312",
@@ -10178,7 +10182,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55747331",
@@ -10212,7 +10216,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55746195",
@@ -10247,7 +10251,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55868940",
@@ -10282,7 +10286,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55837116",
@@ -10316,7 +10320,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55402004",
@@ -10350,7 +10354,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55588716",
@@ -10385,7 +10389,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55921017",
@@ -10419,7 +10423,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55881742",
@@ -10453,7 +10457,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55414281",
@@ -10487,7 +10491,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55819048",
@@ -10522,7 +10526,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55818631",
@@ -10557,7 +10561,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55458196",
@@ -10592,7 +10596,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55472781",
@@ -10627,7 +10631,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55925649",
@@ -10661,7 +10665,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55419427",
@@ -10695,7 +10699,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55772729",
@@ -10729,7 +10733,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55453566",
@@ -10764,7 +10768,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55758169",
@@ -10799,7 +10803,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55758293",
@@ -10834,7 +10838,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55758230",
@@ -10869,7 +10873,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55881331",
@@ -10904,7 +10908,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55826493",
@@ -10939,7 +10943,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55804904",
@@ -10973,7 +10977,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55839268",
@@ -11008,7 +11012,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55895006",
@@ -11042,7 +11046,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55859206",
@@ -11077,7 +11081,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55859308",
@@ -11112,7 +11116,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55858733",
@@ -11147,7 +11151,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55622730",
@@ -11181,7 +11185,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55735113",
@@ -11215,7 +11219,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55697573",
@@ -11250,7 +11254,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55730289",
@@ -11284,7 +11288,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "saramin:55806991",
@@ -11318,7 +11322,7 @@
           "url": "https://www.saramin.co.kr/zf_user/search?searchword=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&recruitPage=1&recruitPageCount=40"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50300906",
@@ -11350,7 +11354,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50394125",
@@ -11382,7 +11386,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50388929",
@@ -11414,7 +11418,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50412189",
@@ -11446,7 +11450,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50552938",
@@ -11478,7 +11482,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50560280",
@@ -11510,7 +11514,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50422258",
@@ -11542,7 +11546,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50586188",
@@ -11574,7 +11578,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50573365",
@@ -11606,7 +11610,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50374072",
@@ -11638,7 +11642,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50443951",
@@ -11670,7 +11674,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50424653",
@@ -11702,7 +11706,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50423372",
@@ -11734,7 +11738,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50243192",
@@ -11766,7 +11770,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50565026",
@@ -11798,7 +11802,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50513322",
@@ -11830,7 +11834,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50302435",
@@ -11862,7 +11866,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50583686",
@@ -11894,7 +11898,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50535842",
@@ -11926,7 +11930,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50586614",
@@ -11958,7 +11962,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50270839",
@@ -11990,7 +11994,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50563168",
@@ -12022,7 +12026,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50564900",
@@ -12054,7 +12058,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50013475",
@@ -12086,7 +12090,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50282740",
@@ -12118,7 +12122,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50572110",
@@ -12150,7 +12154,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50354072",
@@ -12182,7 +12186,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50551382",
@@ -12214,7 +12218,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50302382",
@@ -12246,7 +12250,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50466722",
@@ -12278,7 +12282,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50560354",
@@ -12310,7 +12314,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50497581",
@@ -12342,7 +12346,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50404690",
@@ -12374,7 +12378,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50559613",
@@ -12406,7 +12410,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50265714",
@@ -12438,7 +12442,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EB%B0%A9%EA%B3%BC%ED%9B%84&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324081",
@@ -12470,7 +12474,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324079",
@@ -12502,7 +12506,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50551102",
@@ -12534,7 +12538,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50323950",
@@ -12566,7 +12570,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50565850",
@@ -12598,7 +12602,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324026",
@@ -12630,7 +12634,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50547566",
@@ -12662,7 +12666,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50571331",
@@ -12694,7 +12698,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50474132",
@@ -12726,7 +12730,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50478529",
@@ -12758,7 +12762,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324188",
@@ -12790,7 +12794,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324186",
@@ -12822,7 +12826,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324182",
@@ -12854,7 +12858,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324184",
@@ -12886,7 +12890,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324180",
@@ -12918,7 +12922,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324035",
@@ -12950,7 +12954,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50409438",
@@ -12982,7 +12986,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324172",
@@ -13014,7 +13018,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324171",
@@ -13046,7 +13050,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50323949",
@@ -13078,7 +13082,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324177",
@@ -13110,7 +13114,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324176",
@@ -13142,7 +13146,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324055",
@@ -13174,7 +13178,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324052",
@@ -13206,7 +13210,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324173",
@@ -13238,7 +13242,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50593395",
@@ -13270,7 +13274,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50490904",
@@ -13302,7 +13306,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50490903",
@@ -13334,7 +13338,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324049",
@@ -13366,7 +13370,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324163",
@@ -13398,7 +13402,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50324162",
@@ -13430,7 +13434,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50488559",
@@ -13462,7 +13466,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50488527",
@@ -13494,7 +13498,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50488489",
@@ -13526,7 +13530,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50567061",
@@ -13558,7 +13562,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50258377",
@@ -13590,7 +13594,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50368009",
@@ -13622,7 +13626,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50507564",
@@ -13654,7 +13658,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50512261",
@@ -13686,7 +13690,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50471916",
@@ -13718,7 +13722,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50571425",
@@ -13750,7 +13754,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50264104",
@@ -13782,7 +13786,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50440802",
@@ -13814,7 +13818,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50575804",
@@ -13846,7 +13850,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50507554",
@@ -13878,7 +13882,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50542210",
@@ -13910,7 +13914,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50481998",
@@ -13942,7 +13946,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "jobkorea:50561593",
@@ -13974,7 +13978,7 @@
           "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%BD%94%EB%94%A9%EA%B0%95%EC%82%AC&Page_No=1"
         }
       ],
-      "stale": false
+      "stale": true
     }
   ],
   "scope": "서울·경기 근무지역으로 표시된 공고만 제공합니다. 전국 키워드 검색의 앞 3페이지에서 선별하며, 인천·그 밖의 지역·지역 미확인 공고는 제외합니다. 전체 공고 목록은 아닙니다."

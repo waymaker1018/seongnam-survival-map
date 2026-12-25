@@ -1,20 +1,8 @@
 {
-  "generatedAt": "2026-12-24T12:54:35.189Z",
-  "hitCount": 44,
+  "generatedAt": "2026-12-25T05:12:47.555Z",
+  "hitCount": 43,
   "errors": [],
   "items": [
-    {
-      "id": "seoul:dgedu:10375",
-      "schoolId": "sen-7132086",
-      "schoolName": "서울남부초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 동작관악 구인",
-      "boardUrl": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2026-12-24T00:00:00+09:00",
-      "title": "2027학년도 서울남부초 1인1악기 협력수업 강사 채용 공고 (기간제근로자)",
-      "url": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
     {
       "id": "seoul:nbedu:11649",
       "schoolId": "sen-7041132",
