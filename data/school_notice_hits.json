@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-27T04:50:00.151Z",
+  "generatedAt": "2026-12-27T12:13:02.433Z",
   "lookbackDays": 30,
   "schoolCount": 73,
-  "hitCount": 112,
+  "hitCount": 111,
   "keywords": [
     "AI",
     "인공지능",
@@ -1129,18 +1129,6 @@
       "deadline": null,
       "title": "2027학년도 영어회화 전문강사 채용 공고",
       "url": "https://bokjeong-e.goesn.kr/bokjeong-e/na/ntt/selectNttInfo.do?mi=12310&bbsId=11211&nttSn=1972786"
-    },
-    {
-      "id": "sanun-e:sanun-e:1972926",
-      "schoolId": "sanun-e",
-      "schoolName": "산운초등학교",
-      "schoolHomepage": "https://sanun-e.goesn.kr",
-      "boardLabel": "공지사항",
-      "boardUrl": "https://sanun-e.goesn.kr/sanun-e/na/ntt/selectNttList.do?mi=12592&bbsId=11368&listCo=50&currPage=1",
-      "postedAt": "2026-11-30T15:00:00.000Z",
-      "deadline": null,
-      "title": "2027학년도 돌봄교실 특기적성강사 채용공고",
-      "url": "https://sanun-e.goesn.kr/sanun-e/na/ntt/selectNttInfo.do?mi=12592&bbsId=11368&nttSn=1972926"
     },
     {
       "id": "snms-e:snms-e:1972755",
