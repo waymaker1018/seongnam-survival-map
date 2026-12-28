@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-28T05:16:40.238Z",
+  "generatedAt": "2026-12-28T14:56:28.769Z",
   "lookbackDays": 30,
   "schoolCount": 73,
-  "hitCount": 112,
+  "hitCount": 106,
   "keywords": [
     "AI",
     "인공지능",
@@ -49,6 +49,18 @@
       "deadline": null,
       "title": "2027 상원초 방과후(요리)프로그램 외부강사 채용 공고",
       "url": "https://sangwon-e.goesn.kr/sangwon-e/na/ntt/selectNttInfo.do?mi=25176&bbsId=11555&nttSn=1978647"
+    },
+    {
+      "id": "office:goesn:1978914",
+      "schoolId": null,
+      "schoolName": "성남교육지원청 구인",
+      "schoolHomepage": "https://www.goesn.kr",
+      "boardLabel": "성남교육지원청 구인",
+      "boardUrl": "https://www.goesn.kr/goesn/na/ntt/selectNttList.do?bbsId=17872&mi=23603&listCo=50&currPage=1",
+      "postedAt": "2026-12-27T15:00:00.000Z",
+      "deadline": "2026-12-30T15:00:00.000Z",
+      "title": "2027학년도 수익자 방과후 개인위탁 외부강사 공개 채용(재공고)",
+      "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1978914"
     },
     {
       "id": "office:goesn:1978643",
@@ -193,90 +205,6 @@
       "deadline": "2026-12-27T15:00:00.000Z",
       "title": "2027학년도 초1~2맞춤형 책놀이(독서논술) 개인위탁강사 채용 재공고",
       "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1977933"
-    },
-    {
-      "id": "office:goesn:1977834",
-      "schoolId": null,
-      "schoolName": "성남교육지원청 구인",
-      "schoolHomepage": "https://www.goesn.kr",
-      "boardLabel": "성남교육지원청 구인",
-      "boardUrl": "https://www.goesn.kr/goesn/na/ntt/selectNttList.do?bbsId=17872&mi=23603&listCo=50&currPage=1",
-      "postedAt": "2026-12-21T15:00:00.000Z",
-      "deadline": "2026-12-27T15:00:00.000Z",
-      "title": "(금상초) 2027학년도 초등돌보교실 특기적성 프로그램 강사 채용 재공고",
-      "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1977834"
-    },
-    {
-      "id": "office:goesn:1977783",
-      "schoolId": null,
-      "schoolName": "성남교육지원청 구인",
-      "schoolHomepage": "https://www.goesn.kr",
-      "boardLabel": "성남교육지원청 구인",
-      "boardUrl": "https://www.goesn.kr/goesn/na/ntt/selectNttList.do?bbsId=17872&mi=23603&listCo=50&currPage=1",
-      "postedAt": "2026-12-21T15:00:00.000Z",
-      "deadline": "2026-12-27T15:00:00.000Z",
-      "title": "[대일초] 2027학년도 개인위탁 외부강사 모집 공고(클레이&쿠키, 창의미술)",
-      "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1977783"
-    },
-    {
-      "id": "office:goesn:1977782",
-      "schoolId": null,
-      "schoolName": "성남교육지원청 구인",
-      "schoolHomepage": "https://www.goesn.kr",
-      "boardLabel": "성남교육지원청 구인",
-      "boardUrl": "https://www.goesn.kr/goesn/na/ntt/selectNttList.do?bbsId=17872&mi=23603&listCo=50&currPage=1",
-      "postedAt": "2026-12-21T15:00:00.000Z",
-      "deadline": "2026-12-27T15:00:00.000Z",
-      "title": "[대일초] 2026학년도 개인위탁 외부강사 모집 공고(클레이&쿠키, 창의미술) - 2027년 1~2월 운영",
-      "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1977782"
-    },
-    {
-      "id": "office:goesn:1977779",
-      "schoolId": null,
-      "schoolName": "성남교육지원청 구인",
-      "schoolHomepage": "https://www.goesn.kr",
-      "boardLabel": "성남교육지원청 구인",
-      "boardUrl": "https://www.goesn.kr/goesn/na/ntt/selectNttList.do?bbsId=17872&mi=23603&listCo=50&currPage=1",
-      "postedAt": "2026-12-21T15:00:00.000Z",
-      "deadline": "2026-12-27T15:00:00.000Z",
-      "title": "2027학년도 돌봄교실 단체활동 프로그램 개인위탁 강사채용 재공고",
-      "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1977779"
-    },
-    {
-      "id": "office:goesn:1977770",
-      "schoolId": null,
-      "schoolName": "성남교육지원청 구인",
-      "schoolHomepage": "https://www.goesn.kr",
-      "boardLabel": "성남교육지원청 구인",
-      "boardUrl": "https://www.goesn.kr/goesn/na/ntt/selectNttList.do?bbsId=17872&mi=23603&listCo=50&currPage=1",
-      "postedAt": "2026-12-21T15:00:00.000Z",
-      "deadline": "2026-12-27T15:00:00.000Z",
-      "title": "2027학년도 초1~2 맞춤형 프로그램 및 수익자 방과후 개인위탁 외부강사 공개 채용",
-      "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1977770"
-    },
-    {
-      "id": "office:goesn:1977758",
-      "schoolId": null,
-      "schoolName": "성남교육지원청 구인",
-      "schoolHomepage": "https://www.goesn.kr",
-      "boardLabel": "성남교육지원청 구인",
-      "boardUrl": "https://www.goesn.kr/goesn/na/ntt/selectNttList.do?bbsId=17872&mi=23603&listCo=50&currPage=1",
-      "postedAt": "2026-12-21T15:00:00.000Z",
-      "deadline": "2026-12-27T15:00:00.000Z",
-      "title": "2027학년도 도촌초등학교 방과후·맞춤형·아침돌봄 개인위탁 외부강사 공고",
-      "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1977758"
-    },
-    {
-      "id": "office:goesn:1977710",
-      "schoolId": null,
-      "schoolName": "성남교육지원청 구인",
-      "schoolHomepage": "https://www.goesn.kr",
-      "boardLabel": "성남교육지원청 구인",
-      "boardUrl": "https://www.goesn.kr/goesn/na/ntt/selectNttList.do?bbsId=17872&mi=23603&listCo=50&currPage=1",
-      "postedAt": "2026-12-21T15:00:00.000Z",
-      "deadline": "2026-12-25T15:00:00.000Z",
-      "title": "2027학년도 서현초 돌봄교실 특기적성 프로그램 강사 채용 공고",
-      "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1977710"
     },
     {
       "id": "pangyodaejang-e:pangyodaejang-e:1977940",

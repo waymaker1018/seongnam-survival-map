@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T05:22:04.315Z",
-  "hitCount": 45,
+  "generatedAt": "2026-12-28T14:58:31.475Z",
+  "hitCount": 44,
   "errors": [],
   "items": [
     {
@@ -337,18 +337,6 @@
       "postedAt": null,
       "deadline": null,
       "title": "방과후교실 강사 맞춤형교실 강사",
-      "url": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
-      "id": "seoul:gsycedu:15292",
-      "schoolId": null,
-      "schoolName": "서울내발산초등학교병설유치원",
-      "schoolHomepage": null,
-      "boardLabel": "서울 강서양천 구인",
-      "boardUrl": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": null,
-      "title": "에듀케어 육아시간 대체강사",
       "url": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do"
     },
     {
