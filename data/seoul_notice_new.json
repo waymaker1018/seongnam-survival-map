@@ -1,42 +1,18 @@
 {
-  "generatedAt": "2026-12-29T06:28:24.574Z",
-  "newCount": 3,
+  "generatedAt": "2026-12-29T14:10:53.272Z",
+  "newCount": 1,
   "items": [
     {
-      "id": "seoul:nbedu:11652",
-      "schoolId": "sen-7041146",
-      "schoolName": "서울영등포초등학교",
+      "id": "seoul:sbedu:5619",
+      "schoolId": "sen-7031278",
+      "schoolName": "서울가재울초등학교",
       "schoolHomepage": null,
-      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
-      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
+      "boardLabel": "서울 서부(은평·서대문·마포) 구인",
+      "boardUrl": "https://sbedu.sen.go.kr/FUS/JO/JOL11.do",
       "postedAt": null,
       "deadline": "2027-01-04T00:00:00+09:00",
-      "title": "2027학년도 영등포초 방과후교실 개인위탁 외부강사 공개 모집",
-      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
-      "id": "seoul:nbedu:11653",
-      "schoolId": "sen-7041103",
-      "schoolName": "서울개웅초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
-      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2027-01-06T00:00:00+09:00",
-      "title": "서울개웅초등학교 2027학년도 특수학급 방과후교실(체육) 개인위탁 외부강사 채용 공고",
-      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
-    },
-    {
-      "id": "seoul:nbedu:11651",
-      "schoolId": null,
-      "schoolName": "개웅초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 남부(영등포·구로·금천) 구인",
-      "boardUrl": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": "2027-01-06T00:00:00+09:00",
-      "title": "서울개웅초등학교 2027학년도 맞춤형교실 및 방과후교실 개인위탁 외부강사 채용 공고",
-      "url": "https://nbedu.sen.go.kr/FUS/JO/JOL11.do"
+      "title": "방과후교실 개인위탁 외부강사(스마트코딩) (시간제)",
+      "url": "https://sbedu.sen.go.kr/FUS/JO/JOL11.do"
     }
   ]
 }
