@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-29T14:10:53.272Z",
+  "generatedAt": "2026-12-30T05:35:54.901Z",
   "newCount": 1,
   "items": [
     {
-      "id": "seoul:sbedu:5619",
-      "schoolId": "sen-7031278",
-      "schoolName": "서울가재울초등학교",
+      "id": "seoul:gsycedu:15298",
+      "schoolId": "sen-7081478",
+      "schoolName": "서울치현초등학교",
       "schoolHomepage": null,
-      "boardLabel": "서울 서부(은평·서대문·마포) 구인",
-      "boardUrl": "https://sbedu.sen.go.kr/FUS/JO/JOL11.do",
+      "boardLabel": "서울 강서양천 구인",
+      "boardUrl": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do",
       "postedAt": null,
-      "deadline": "2027-01-04T00:00:00+09:00",
-      "title": "방과후교실 개인위탁 외부강사(스마트코딩) (시간제)",
-      "url": "https://sbedu.sen.go.kr/FUS/JO/JOL11.do"
+      "deadline": null,
+      "title": "놀이체육 협력강사",
+      "url": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do"
     }
   ]
 }
