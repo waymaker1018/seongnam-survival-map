@@ -1,18 +1,5 @@
 {
-  "generatedAt": "2026-12-30T05:35:54.901Z",
-  "newCount": 1,
-  "items": [
-    {
-      "id": "seoul:gsycedu:15298",
-      "schoolId": "sen-7081478",
-      "schoolName": "서울치현초등학교",
-      "schoolHomepage": null,
-      "boardLabel": "서울 강서양천 구인",
-      "boardUrl": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do",
-      "postedAt": null,
-      "deadline": null,
-      "title": "놀이체육 협력강사",
-      "url": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do"
-    }
-  ]
+  "generatedAt": "2026-12-30T13:19:13.150Z",
+  "newCount": 0,
+  "items": []
 }
