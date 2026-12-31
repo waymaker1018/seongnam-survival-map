@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31T05:29:59.103Z",
+  "generatedAt": "2026-12-31T13:34:00.754Z",
   "lookbackDays": 30,
   "schoolCount": 73,
-  "hitCount": 85,
+  "hitCount": 92,
   "keywords": [
     "AI",
     "인공지능",
@@ -195,18 +195,6 @@
       "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1979048"
     },
     {
-      "id": "office:goesn:1978954",
-      "schoolId": null,
-      "schoolName": "성남교육지원청 구인",
-      "schoolHomepage": "https://www.goesn.kr",
-      "boardLabel": "성남교육지원청 구인",
-      "boardUrl": "https://www.goesn.kr/goesn/na/ntt/selectNttList.do?bbsId=17872&mi=23603&listCo=50&currPage=1",
-      "postedAt": "2026-12-28T15:00:00.000Z",
-      "deadline": "2027-01-03T15:00:00.000Z",
-      "title": "2027학년 방과후돌봄 초1~2맞춤형[놀이스포츠] 채용 공고(위례한빛초)",
-      "url": "https://www.goesn.kr/goesn/na/ntt/selectNttInfo.do?bbsId=17872&mi=23603&nttSn=1978954"
-    },
-    {
       "id": "sn-e:sn-e:1979043",
       "schoolId": "sn-e",
       "schoolName": "성남초등학교",
@@ -301,6 +289,18 @@
       "deadline": null,
       "title": "2026학년도 개인위탁 외부강사 모집 공고(클레이&쿠키, 창의미술) - 2027년 1~2월 운영",
       "url": "https://daeil-e.goesn.kr/daeil-e/na/ntt/selectNttInfo.do?mi=11836&bbsId=10965&nttSn=1977785"
+    },
+    {
+      "id": "daeha-e:daeha-e:1977610",
+      "schoolId": "daeha-e",
+      "schoolName": "대하초등학교",
+      "schoolHomepage": "https://daeha-e.goesn.kr",
+      "boardLabel": "공지사항",
+      "boardUrl": "https://daeha-e.goesn.kr/daeha-e/na/ntt/selectNttList.do?mi=11904&bbsId=11001&listCo=50&currPage=1",
+      "postedAt": "2026-12-21T15:00:00.000Z",
+      "deadline": null,
+      "title": "2027학년도 RAS 교육 강사 (국악, 사회성놀이체육) 모집 공고",
+      "url": "https://daeha-e.goesn.kr/daeha-e/na/ntt/selectNttInfo.do?mi=11904&bbsId=11001&nttSn=1977610"
     },
     {
       "id": "sdc-e:sdc-e:1977759",
@@ -601,6 +601,78 @@
       "deadline": null,
       "title": "2027학년도 방과후 개인위탁 외부강사 채용 재공고 - 음악줄넘기",
       "url": "https://geumbit-e.goesn.kr/geumbit-e/na/ntt/selectNttInfo.do?mi=11068&bbsId=10530&nttSn=1975827"
+    },
+    {
+      "id": "daeha-e:daeha-e:1975821",
+      "schoolId": "daeha-e",
+      "schoolName": "대하초등학교",
+      "schoolHomepage": "https://daeha-e.goesn.kr",
+      "boardLabel": "공지사항",
+      "boardUrl": "https://daeha-e.goesn.kr/daeha-e/na/ntt/selectNttList.do?mi=11904&bbsId=11001&listCo=50&currPage=1",
+      "postedAt": "2026-12-10T15:00:00.000Z",
+      "deadline": null,
+      "title": "2027학년도 대하초 아침돌봄 프로그램 개인위탁 외부강사 공모",
+      "url": "https://daeha-e.goesn.kr/daeha-e/na/ntt/selectNttInfo.do?mi=11904&bbsId=11001&nttSn=1975821"
+    },
+    {
+      "id": "daeha-e:daeha-e:1975820",
+      "schoolId": "daeha-e",
+      "schoolName": "대하초등학교",
+      "schoolHomepage": "https://daeha-e.goesn.kr",
+      "boardLabel": "공지사항",
+      "boardUrl": "https://daeha-e.goesn.kr/daeha-e/na/ntt/selectNttList.do?mi=11904&bbsId=11001&listCo=50&currPage=1",
+      "postedAt": "2026-12-10T15:00:00.000Z",
+      "deadline": null,
+      "title": "2027학년도 대하초 초1~2 맞춤형 프로그램 개인위탁 외부강사 공모",
+      "url": "https://daeha-e.goesn.kr/daeha-e/na/ntt/selectNttInfo.do?mi=11904&bbsId=11001&nttSn=1975820"
+    },
+    {
+      "id": "daeha-e:daeha-e:1975816",
+      "schoolId": "daeha-e",
+      "schoolName": "대하초등학교",
+      "schoolHomepage": "https://daeha-e.goesn.kr",
+      "boardLabel": "공지사항",
+      "boardUrl": "https://daeha-e.goesn.kr/daeha-e/na/ntt/selectNttList.do?mi=11904&bbsId=11001&listCo=50&currPage=1",
+      "postedAt": "2026-12-10T15:00:00.000Z",
+      "deadline": null,
+      "title": "2027학년도 대하초 수익자 방과후 프로그램 개인위탁 외부강사 공모",
+      "url": "https://daeha-e.goesn.kr/daeha-e/na/ntt/selectNttInfo.do?mi=11904&bbsId=11001&nttSn=1975816"
+    },
+    {
+      "id": "daeha-e:daeha-e:1975826",
+      "schoolId": "daeha-e",
+      "schoolName": "대하초등학교",
+      "schoolHomepage": "https://daeha-e.goesn.kr",
+      "boardLabel": "공지사항",
+      "boardUrl": "https://daeha-e.goesn.kr/daeha-e/na/ntt/selectNttList.do?mi=11938&bbsId=11013&listCo=50&currPage=1",
+      "postedAt": "2026-12-10T15:00:00.000Z",
+      "deadline": null,
+      "title": "2027학년도 대하초 아침돌봄 프로그램 개인위탁 외부강사 공모",
+      "url": "https://daeha-e.goesn.kr/daeha-e/na/ntt/selectNttInfo.do?mi=11938&bbsId=11013&nttSn=1975826"
+    },
+    {
+      "id": "daeha-e:daeha-e:1975825",
+      "schoolId": "daeha-e",
+      "schoolName": "대하초등학교",
+      "schoolHomepage": "https://daeha-e.goesn.kr",
+      "boardLabel": "공지사항",
+      "boardUrl": "https://daeha-e.goesn.kr/daeha-e/na/ntt/selectNttList.do?mi=11938&bbsId=11013&listCo=50&currPage=1",
+      "postedAt": "2026-12-10T15:00:00.000Z",
+      "deadline": null,
+      "title": "2027학년도 대하초 초1~2 맞춤형 프로그램 개인위탁 외부강사 공모",
+      "url": "https://daeha-e.goesn.kr/daeha-e/na/ntt/selectNttInfo.do?mi=11938&bbsId=11013&nttSn=1975825"
+    },
+    {
+      "id": "daeha-e:daeha-e:1975823",
+      "schoolId": "daeha-e",
+      "schoolName": "대하초등학교",
+      "schoolHomepage": "https://daeha-e.goesn.kr",
+      "boardLabel": "공지사항",
+      "boardUrl": "https://daeha-e.goesn.kr/daeha-e/na/ntt/selectNttList.do?mi=11938&bbsId=11013&listCo=50&currPage=1",
+      "postedAt": "2026-12-10T15:00:00.000Z",
+      "deadline": null,
+      "title": "2027학년도 대하초 수익자 방과후 프로그램 개인위탁 외부강사 공모",
+      "url": "https://daeha-e.goesn.kr/daeha-e/na/ntt/selectNttInfo.do?mi=11938&bbsId=11013&nttSn=1975823"
     },
     {
       "id": "dolma-e:dolma-e:1975847",
@@ -913,6 +985,18 @@
       "deadline": null,
       "title": "2027학년도 방과후, 맞춤형 개인위탁 외부강사 선정자 최종 제출 서류 안내(2027학년도 교재교구 제안서 양식 추가)",
       "url": "https://naejeong-e.goesn.kr/naejeong-e/na/ntt/selectNttInfo.do?mi=11481&bbsId=10765&nttSn=1973990"
+    },
+    {
+      "id": "sangtap-e:sangtap-e:1973984",
+      "schoolId": "sangtap-e",
+      "schoolName": "상탑초등학교",
+      "schoolHomepage": "https://sangtap-e.goesn.kr",
+      "boardLabel": "공지사항",
+      "boardUrl": "https://sangtap-e.goesn.kr/sangtap-e/na/ntt/selectNttList.do?mi=13031&bbsId=11618&listCo=50&currPage=1",
+      "postedAt": "2026-12-03T15:00:00.000Z",
+      "deadline": null,
+      "title": "2027 상탑초 방과후 ˙ 돌봄 강사 채용 공고",
+      "url": "https://sangtap-e.goesn.kr/sangtap-e/na/ntt/selectNttInfo.do?mi=13031&bbsId=11618&nttSn=1973984"
     },
     {
       "id": "sangtap-e:sangtap-e:1973969",
