@@ -1,5 +1,42 @@
 {
-  "generatedAt": "2026-12-30T13:19:13.150Z",
-  "newCount": 0,
-  "items": []
+  "generatedAt": "2026-12-31T05:39:09.195Z",
+  "newCount": 3,
+  "items": [
+    {
+      "id": "seoul:dgedu:10387",
+      "schoolId": "sen-7132120",
+      "schoolName": "서울행림초등학교",
+      "schoolHomepage": null,
+      "boardLabel": "서울 동작관악 구인",
+      "boardUrl": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do",
+      "postedAt": null,
+      "deadline": "2027-01-06T00:00:00+09:00",
+      "title": "(행림초)2027학년도 방과후교실 개인위탁 외부강사 모집 공고[우쿨렐레&기타,독서논술,음악줄넘기,창의미술,바둑&체스] (강사)",
+      "url": "https://dgedu.sen.go.kr/FUS/JO/JOL11.do"
+    },
+    {
+      "id": "seoul:gsycedu:15302",
+      "schoolId": "sen-7081432",
+      "schoolName": "서울등명초등학교",
+      "schoolHomepage": null,
+      "boardLabel": "서울 강서양천 구인",
+      "boardUrl": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do",
+      "postedAt": null,
+      "deadline": null,
+      "title": "겨울방학 한자 캠프",
+      "url": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do"
+    },
+    {
+      "id": "seoul:gsycedu:15301",
+      "schoolId": "sen-7081432",
+      "schoolName": "서울등명초등학교",
+      "schoolHomepage": null,
+      "boardLabel": "서울 강서양천 구인",
+      "boardUrl": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do",
+      "postedAt": null,
+      "deadline": null,
+      "title": "2027학년도 방과후교실 8개 부서 방과후교실",
+      "url": "https://gsycedu.sen.go.kr/FUS/JO/JOL11.do"
+    }
+  ]
 }
