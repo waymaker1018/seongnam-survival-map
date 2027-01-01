@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31T13:34:00.754Z",
+  "generatedAt": "2027-01-01T05:51:21.678Z",
   "lookbackDays": 30,
   "schoolCount": 73,
-  "hitCount": 92,
+  "hitCount": 84,
   "keywords": [
     "AI",
     "인공지능",
@@ -483,18 +483,6 @@
       "url": "https://geumbit-e.goesn.kr/geumbit-e/na/ntt/selectNttInfo.do?mi=11068&bbsId=10530&nttSn=1976415"
     },
     {
-      "id": "snys-e:snys-e:1976396",
-      "schoolId": "snys-e",
-      "schoolName": "성남여수초등학교",
-      "schoolHomepage": "https://snys-e.goesn.kr",
-      "boardLabel": "공지사항",
-      "boardUrl": "https://snys-e.goesn.kr/snys-e/na/ntt/selectNttList.do?mi=13840&bbsId=12070&listCo=50&currPage=1",
-      "postedAt": "2026-12-14T15:00:00.000Z",
-      "deadline": null,
-      "title": "2027학년도 성남여수초등학교 초1~2 맞춤형 강사 채용 공고-3차",
-      "url": "https://snys-e.goesn.kr/snys-e/na/ntt/selectNttInfo.do?mi=13840&bbsId=12070&nttSn=1976396"
-    },
-    {
       "id": "wrjungang-e:wrjungang-e:1976416",
       "schoolId": "wrjungang-e",
       "schoolName": "위례중앙초등학교",
@@ -783,18 +771,6 @@
       "url": "https://bp-e.goesn.kr/bp-e/na/ntt/selectNttInfo.do?mi=12220&bbsId=11157&nttSn=1975597"
     },
     {
-      "id": "snys-e:snys-e:1975556",
-      "schoolId": "snys-e",
-      "schoolName": "성남여수초등학교",
-      "schoolHomepage": "https://snys-e.goesn.kr",
-      "boardLabel": "공지사항",
-      "boardUrl": "https://snys-e.goesn.kr/snys-e/na/ntt/selectNttList.do?mi=13840&bbsId=12070&listCo=50&currPage=1",
-      "postedAt": "2026-12-09T15:00:00.000Z",
-      "deadline": null,
-      "title": "2027학년도 성남여수초등학교 초1~2 맞춤형 강사 채용 공고-2차",
-      "url": "https://snys-e.goesn.kr/snys-e/na/ntt/selectNttInfo.do?mi=13840&bbsId=12070&nttSn=1975556"
-    },
-    {
       "id": "snji-e:snji-e:1975346",
       "schoolId": "snji-e",
       "schoolName": "성남제일초등학교",
@@ -1069,78 +1045,6 @@
       "deadline": null,
       "title": "2027학년도 방과후 과정 특성화 프로그램 강사 채용 공고",
       "url": "https://whb-e.goesn.kr/whb-e/na/ntt/selectNttInfo.do?mi=10955&bbsId=10458&nttSn=1973764"
-    },
-    {
-      "id": "daeil-e:daeil-e:1973295",
-      "schoolId": "daeil-e",
-      "schoolName": "대일초등학교",
-      "schoolHomepage": "https://daeil-e.goesn.kr",
-      "boardLabel": "공지사항",
-      "boardUrl": "https://daeil-e.goesn.kr/daeil-e/na/ntt/selectNttList.do?mi=11836&bbsId=10965&listCo=50&currPage=1",
-      "postedAt": "2026-12-01T15:00:00.000Z",
-      "deadline": null,
-      "title": "2027학년도 수익자 방과후 개인위탁 외부강사 재공고(로봇과학)",
-      "url": "https://daeil-e.goesn.kr/daeil-e/na/ntt/selectNttInfo.do?mi=11836&bbsId=10965&nttSn=1973295"
-    },
-    {
-      "id": "bulgok-e:bulgok-e:1973314",
-      "schoolId": "bulgok-e",
-      "schoolName": "불곡초등학교",
-      "schoolHomepage": "https://bulgok-e.goesn.kr",
-      "boardLabel": "방과후,돌봄",
-      "boardUrl": "https://bulgok-e.goesn.kr/bulgok-e/na/ntt/selectNttList.do?mi=12318&bbsId=11218&listCo=50&currPage=1",
-      "postedAt": "2026-12-01T15:00:00.000Z",
-      "deadline": null,
-      "title": "2027 불곡초 방과후강사 채용 공고 안내(2차)",
-      "url": "https://bulgok-e.goesn.kr/bulgok-e/na/ntt/selectNttInfo.do?mi=12318&bbsId=11218&nttSn=1973314"
-    },
-    {
-      "id": "uj-e:uj-e:1973251",
-      "schoolId": "uj-e",
-      "schoolName": "운중초등학교",
-      "schoolHomepage": "https://uj-e.goesn.kr",
-      "boardLabel": "공지사항",
-      "boardUrl": "https://uj-e.goesn.kr/uj-e/na/ntt/selectNttList.do?mi=16488&bbsId=13574&listCo=50&currPage=1",
-      "postedAt": "2026-12-01T15:00:00.000Z",
-      "deadline": null,
-      "title": "2027년 방과후(초1~2맞춤형) 개인위탁 외부강사 공고문",
-      "url": "https://uj-e.goesn.kr/uj-e/na/ntt/selectNttInfo.do?mi=16488&bbsId=13574&nttSn=1973251"
-    },
-    {
-      "id": "uj-e:uj-e:1973240",
-      "schoolId": "uj-e",
-      "schoolName": "운중초등학교",
-      "schoolHomepage": "https://uj-e.goesn.kr",
-      "boardLabel": "공지사항",
-      "boardUrl": "https://uj-e.goesn.kr/uj-e/na/ntt/selectNttList.do?mi=16488&bbsId=13574&listCo=50&currPage=1",
-      "postedAt": "2026-12-01T15:00:00.000Z",
-      "deadline": null,
-      "title": "2027년 방과후(수익자 방과후) 개인위탁 외부강사 공고",
-      "url": "https://uj-e.goesn.kr/uj-e/na/ntt/selectNttInfo.do?mi=16488&bbsId=13574&nttSn=1973240"
-    },
-    {
-      "id": "chorim-e:chorim-e:1973418",
-      "schoolId": "chorim-e",
-      "schoolName": "초림초등학교",
-      "schoolHomepage": "https://chorim-e.goesn.kr",
-      "boardLabel": "공지사항",
-      "boardUrl": "https://chorim-e.goesn.kr/chorim-e/na/ntt/selectNttList.do?mi=16882&bbsId=13780&listCo=50&currPage=1",
-      "postedAt": "2026-12-01T15:00:00.000Z",
-      "deadline": null,
-      "title": "2027학년도 초림초 초등돌봄교실 프로그램 강사 채용 공고",
-      "url": "https://chorim-e.goesn.kr/chorim-e/na/ntt/selectNttInfo.do?mi=16882&bbsId=13780&nttSn=1973418"
-    },
-    {
-      "id": "chorim-e:chorim-e:1973334",
-      "schoolId": "chorim-e",
-      "schoolName": "초림초등학교",
-      "schoolHomepage": "https://chorim-e.goesn.kr",
-      "boardLabel": "공지사항",
-      "boardUrl": "https://chorim-e.goesn.kr/chorim-e/na/ntt/selectNttList.do?mi=16882&bbsId=13780&listCo=50&currPage=1",
-      "postedAt": "2026-12-01T15:00:00.000Z",
-      "deadline": null,
-      "title": "2027 방과후·돌봄 개인위탁 외부강사 채용 공고",
-      "url": "https://chorim-e.goesn.kr/chorim-e/na/ntt/selectNttInfo.do?mi=16882&bbsId=13780&nttSn=1973334"
     }
   ]
 }
