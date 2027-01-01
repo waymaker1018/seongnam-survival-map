@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01T05:51:21.678Z",
+  "generatedAt": "2027-01-01T14:01:10.572Z",
   "lookbackDays": 30,
   "schoolCount": 73,
-  "hitCount": 84,
+  "hitCount": 86,
   "keywords": [
     "AI",
     "인공지능",
@@ -483,6 +483,18 @@
       "url": "https://geumbit-e.goesn.kr/geumbit-e/na/ntt/selectNttInfo.do?mi=11068&bbsId=10530&nttSn=1976415"
     },
     {
+      "id": "snys-e:snys-e:1976396",
+      "schoolId": "snys-e",
+      "schoolName": "성남여수초등학교",
+      "schoolHomepage": "https://snys-e.goesn.kr",
+      "boardLabel": "공지사항",
+      "boardUrl": "https://snys-e.goesn.kr/snys-e/na/ntt/selectNttList.do?mi=13840&bbsId=12070&listCo=50&currPage=1",
+      "postedAt": "2026-12-14T15:00:00.000Z",
+      "deadline": null,
+      "title": "2027학년도 성남여수초등학교 초1~2 맞춤형 강사 채용 공고-3차",
+      "url": "https://snys-e.goesn.kr/snys-e/na/ntt/selectNttInfo.do?mi=13840&bbsId=12070&nttSn=1976396"
+    },
+    {
       "id": "wrjungang-e:wrjungang-e:1976416",
       "schoolId": "wrjungang-e",
       "schoolName": "위례중앙초등학교",
@@ -769,6 +781,18 @@
       "deadline": null,
       "title": "2027 보평초 아뜰리에 강사 채용 공고",
       "url": "https://bp-e.goesn.kr/bp-e/na/ntt/selectNttInfo.do?mi=12220&bbsId=11157&nttSn=1975597"
+    },
+    {
+      "id": "snys-e:snys-e:1975556",
+      "schoolId": "snys-e",
+      "schoolName": "성남여수초등학교",
+      "schoolHomepage": "https://snys-e.goesn.kr",
+      "boardLabel": "공지사항",
+      "boardUrl": "https://snys-e.goesn.kr/snys-e/na/ntt/selectNttList.do?mi=13840&bbsId=12070&listCo=50&currPage=1",
+      "postedAt": "2026-12-09T15:00:00.000Z",
+      "deadline": null,
+      "title": "2027학년도 성남여수초등학교 초1~2 맞춤형 강사 채용 공고-2차",
+      "url": "https://snys-e.goesn.kr/snys-e/na/ntt/selectNttInfo.do?mi=13840&bbsId=12070&nttSn=1975556"
     },
     {
       "id": "snji-e:snji-e:1975346",
