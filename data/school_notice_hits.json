@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01T14:01:10.572Z",
+  "generatedAt": "2027-01-02T05:18:24.227Z",
   "lookbackDays": 30,
   "schoolCount": 73,
-  "hitCount": 86,
+  "hitCount": 83,
   "keywords": [
     "AI",
     "인공지능",
@@ -1033,42 +1033,6 @@
       "deadline": null,
       "title": "2027학년도 성남중앙초 초등돌봄교실 프로그램 강사 채용 공고",
       "url": "https://snjungang-e.goesn.kr/snjungang-e/na/ntt/selectNttInfo.do?mi=14719&bbsId=12583&nttSn=1974094"
-    },
-    {
-      "id": "naejeong-e:naejeong-e:1973744",
-      "schoolId": "naejeong-e",
-      "schoolName": "내정초등학교",
-      "schoolHomepage": "https://naejeong-e.goesn.kr",
-      "boardLabel": "강사알림방",
-      "boardUrl": "https://naejeong-e.goesn.kr/naejeong-e/na/ntt/selectNttList.do?mi=11481&bbsId=10765&listCo=50&currPage=1",
-      "postedAt": "2026-12-02T15:00:00.000Z",
-      "deadline": null,
-      "title": "2027학년도 방과후, 맞춤형 개인위탁 외부강사 선정자 최종 제출 서류 안내",
-      "url": "https://naejeong-e.goesn.kr/naejeong-e/na/ntt/selectNttInfo.do?mi=11481&bbsId=10765&nttSn=1973744"
-    },
-    {
-      "id": "snjj-e:snjj-e:1973613",
-      "schoolId": "snjj-e",
-      "schoolName": "성남정자초등학교",
-      "schoolHomepage": "https://snjj-e.goesn.kr",
-      "boardLabel": "공지사항",
-      "boardUrl": "https://snjj-e.goesn.kr/snjj-e/na/ntt/selectNttList.do?mi=14296&bbsId=12354&listCo=50&currPage=1",
-      "postedAt": "2026-12-02T15:00:00.000Z",
-      "deadline": null,
-      "title": "방과후(초1~2맞춤형) 개인위탁 외부강사 공고문 [재공고]",
-      "url": "https://snjj-e.goesn.kr/snjj-e/na/ntt/selectNttInfo.do?mi=14296&bbsId=12354&nttSn=1973613"
-    },
-    {
-      "id": "whb-e:whb-e:1973764",
-      "schoolId": "whb-e",
-      "schoolName": "위례한빛초등학교",
-      "schoolHomepage": "https://whb-e.goesn.kr",
-      "boardLabel": "공지사항",
-      "boardUrl": "https://whb-e.goesn.kr/whb-e/na/ntt/selectNttList.do?mi=10955&bbsId=10458&listCo=50&currPage=1",
-      "postedAt": "2026-12-02T15:00:00.000Z",
-      "deadline": null,
-      "title": "2027학년도 방과후 과정 특성화 프로그램 강사 채용 공고",
-      "url": "https://whb-e.goesn.kr/whb-e/na/ntt/selectNttInfo.do?mi=10955&bbsId=10458&nttSn=1973764"
     }
   ]
 }
